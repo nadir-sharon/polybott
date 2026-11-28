@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-28T18:33:45+00:00 UTC_
+_Updated 2026-11-28T19:03:51+00:00 UTC_
 
 ## Scoreboard
 
@@ -73,9 +73,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-28T13:01:52+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
-2026-11-28T13:02:11+00:00  === run start (paper mode) cash $16.23, 2 open ===
-2026-11-28T13:02:14+00:00  [scan] 31 markets pass filters, 28 not recently researched
 2026-11-28T13:02:14+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
 2026-11-28T13:32:16+00:00  === run start (paper mode) cash $16.23, 2 open ===
 2026-11-28T13:32:20+00:00  [scan] 35 markets pass filters, 32 not recently researched
@@ -113,4 +110,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-28T18:33:41+00:00  === run start (paper mode) cash $16.23, 2 open ===
 2026-11-28T18:33:45+00:00  [scan] 46 markets pass filters, 43 not recently researched
 2026-11-28T18:33:45+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
+2026-11-28T19:03:47+00:00  === run start (paper mode) cash $16.23, 2 open ===
+2026-11-28T19:03:51+00:00  [scan] 47 markets pass filters, 44 not recently researched
+2026-11-28T19:03:51+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
 ```
