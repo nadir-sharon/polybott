@@ -2774,9 +2774,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-24T00:52:46+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T00:52:50+00:00  [scan] 43 markets pass filters, 40 not recently researched",
-  "2026-11-24T00:52:50+00:00  [research] Will Puma Shen win the next Taipei Mayor election?",
   "2026-11-24T00:53:05+00:00  [decide] AI 0.39 (medium) vs market 0.32 -> skip: AI 0.39 vs market 0.32: agrees with market",
   "2026-11-24T00:53:05+00:00  [research] Will Trump speak to Emmanuel Macron by November 30?",
   "2026-11-24T00:53:21+00:00  [decide] AI 0.33 (low) vs market 0.22 -> skip: AI confidence low: not trading on it",
@@ -3573,6 +3570,9 @@
   "2026-11-28T20:04:04+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
   "2026-11-28T20:34:06+00:00  === run start (paper mode) cash $16.23, 2 open ===",
   "2026-11-28T20:34:10+00:00  [scan] 51 markets pass filters, 48 not recently researched",
-  "2026-11-28T20:34:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)"
+  "2026-11-28T20:34:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
+  "2026-11-28T21:04:12+00:00  === run start (paper mode) cash $16.23, 2 open ===",
+  "2026-11-28T21:04:17+00:00  [scan] 50 markets pass filters, 47 not recently researched",
+  "2026-11-28T21:04:17+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)"
  ]
 }
