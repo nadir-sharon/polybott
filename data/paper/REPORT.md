@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-29T06:08:25+00:00 UTC_
+_Updated 2026-11-29T06:38:31+00:00 UTC_
 
 ## Scoreboard
 
@@ -74,9 +74,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-29T00:36:35+00:00  [research] Will PSOE win the most seats in the 2026 Spanish general election?
-2026-11-29T00:36:44+00:00  [decide] AI 0.20 (medium) vs market 0.27 -> skip: AI 0.20 vs market 0.27: agrees with market
-2026-11-29T00:36:44+00:00  [research] Will Elon Musk post 240-259 tweets from November 24 to December 1, 2026?
 2026-11-29T00:37:05+00:00  [decide] AI 0.30 (low) vs market 0.12 -> skip: AI confidence low: not trading on it
 2026-11-29T01:07:06+00:00  === run start (paper mode) cash $14.10, 3 open ===
 2026-11-29T01:07:10+00:00  [scan] 46 markets pass filters, 36 not recently researched
@@ -114,4 +111,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-29T06:08:21+00:00  === run start (paper mode) cash $14.10, 3 open ===
 2026-11-29T06:08:25+00:00  [scan] 50 markets pass filters, 41 not recently researched
 2026-11-29T06:08:25+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
+2026-11-29T06:38:27+00:00  === run start (paper mode) cash $14.10, 3 open ===
+2026-11-29T06:38:31+00:00  [scan] 50 markets pass filters, 42 not recently researched
+2026-11-29T06:38:31+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
 ```
