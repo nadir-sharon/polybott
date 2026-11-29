@@ -1489,7 +1489,8 @@
    "cost": 0.2688,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-16T00:29:58+00:00",
@@ -1554,7 +1555,8 @@
    "cost": 0.3564,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-17T00:09:03+00:00",
@@ -1575,7 +1577,8 @@
    "cost": 0.1325,
    "decision": "AI 0.37 vs market 0.41: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
+   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-17T00:09:20+00:00",
@@ -1638,7 +1641,8 @@
    "cost": 0.157,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-17T00:40:11+00:00",
@@ -1680,7 +1684,8 @@
    "cost": 0.1529,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-18T00:20:00+00:00",
@@ -1745,7 +1750,8 @@
    "cost": 0.2605,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-18T00:51:24+00:00",
@@ -1810,7 +1816,8 @@
    "cost": 0.1572,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-19T00:30:57+00:00",
@@ -1852,7 +1859,8 @@
    "cost": 0.1474,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-20T00:11:11+00:00",
@@ -1958,7 +1966,8 @@
    "cost": 0.1546,
    "decision": "AI 0.45 vs market 0.40: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-21T00:21:23+00:00",
@@ -1979,7 +1988,8 @@
    "cost": 0.1439,
    "decision": "AI 0.58 vs market 0.65: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-21T00:21:40+00:00",
@@ -2044,7 +2054,8 @@
    "cost": 0.2915,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/kai-cenat-finishes-gta-vi-marathon-by"
+   "url": "https://polymarket.com/event/kai-cenat-finishes-gta-vi-marathon-by",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-22T00:29:40+00:00",
@@ -2087,7 +2098,8 @@
    "cost": 0.2548,
    "decision": "AI 0.41 vs market 0.35: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-22T00:30:24+00:00",
@@ -2129,7 +2141,8 @@
    "cost": 0.142,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-23T00:06:50+00:00",
@@ -2211,7 +2224,8 @@
    "cost": 0.1374,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-23T00:37:58+00:00",
@@ -2253,7 +2267,8 @@
    "cost": 0.1462,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-24T00:22:25+00:00",
@@ -2316,7 +2331,8 @@
    "cost": 0.1494,
    "decision": "AI 0.39 vs market 0.32: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-24T00:53:21+00:00",
@@ -2440,7 +2456,8 @@
    "cost": 0.1457,
    "decision": "AI 0.63 vs market 0.64: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-25T00:32:02+00:00",
@@ -2483,7 +2500,8 @@
    "cost": 0.2357,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
+   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-26T00:09:54+00:00",
@@ -2504,7 +2522,8 @@
    "cost": 0.2294,
    "decision": "AI 0.39 vs market 0.43: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-26T00:10:09+00:00",
@@ -2566,7 +2585,8 @@
    "cost": 0.1404,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-26T00:41:02+00:00",
@@ -2631,7 +2651,8 @@
    "cost": 0.266,
    "decision": "AI 0.40 vs market 0.39: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-27T00:19:36+00:00",
@@ -2654,7 +2675,8 @@
    "cost": 0.2438,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
+   "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-27T00:19:54+00:00",
@@ -2696,7 +2718,8 @@
    "cost": 0.3854,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-28T00:28:07+00:00",
@@ -2758,7 +2781,8 @@
    "cost": 0.2961,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+   "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-29T00:05:33+00:00",
@@ -2919,9 +2943,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-24T09:56:16+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T09:56:21+00:00  [scan] 45 markets pass filters, 40 not recently researched",
-  "2026-11-24T09:56:21+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
   "2026-11-24T10:26:23+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-24T10:26:27+00:00  [scan] 41 markets pass filters, 36 not recently researched",
   "2026-11-24T10:26:27+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
@@ -3718,6 +3739,9 @@
   "2026-11-29T04:08:01+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
   "2026-11-29T04:38:03+00:00  === run start (paper mode) cash $14.10, 3 open ===",
   "2026-11-29T04:38:07+00:00  [scan] 52 markets pass filters, 42 not recently researched",
-  "2026-11-29T04:38:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)"
+  "2026-11-29T04:38:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
+  "2026-11-29T05:08:09+00:00  === run start (paper mode) cash $14.10, 3 open ===",
+  "2026-11-29T05:08:14+00:00  [scan] 51 markets pass filters, 41 not recently researched",
+  "2026-11-29T05:08:14+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)"
  ]
 }

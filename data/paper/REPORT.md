@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-29T04:38:07+00:00 UTC_
+_Updated 2026-11-29T05:08:14+00:00 UTC_
 
 ## Scoreboard
 
@@ -19,9 +19,9 @@ _Updated 2026-11-29T04:38:07+00:00 UTC_
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **69**
-- AI Brier: **0.195**
-- Market Brier: **0.180**
+- Resolved forecasts: **93**
+- AI Brier: **0.198**
+- Market Brier: **0.177**
 
 ## Open bets
 
@@ -74,9 +74,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-29T00:05:33+00:00  [research] Will Alberto Núñez Feijóo be the next Prime Minister of Spain?
-2026-11-29T00:05:50+00:00  [decide] AI 0.73 (medium) vs market 0.88 -> skip: NO edge +0.040 after fees < 0.05
-2026-11-29T00:05:50+00:00  [research] Will voter turnout be 70% or higher in the 2026 Spanish general election?
 2026-11-29T00:06:16+00:00  [decide] AI 0.17 (medium) vs market 0.59 -> TRADE NO: edge found
 2026-11-29T00:06:16+00:00  [order] PAPER BUY NO 5.05 sh @ 0.410 = $2.13  (edge +0.132)  Will voter turnout be 70% or higher in the 2026 Spanish gene
 2026-11-29T00:36:17+00:00  === run start (paper mode) cash $14.10, 3 open ===
@@ -114,4 +111,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-29T04:38:03+00:00  === run start (paper mode) cash $14.10, 3 open ===
 2026-11-29T04:38:07+00:00  [scan] 52 markets pass filters, 42 not recently researched
 2026-11-29T04:38:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
+2026-11-29T05:08:09+00:00  === run start (paper mode) cash $14.10, 3 open ===
+2026-11-29T05:08:14+00:00  [scan] 51 markets pass filters, 41 not recently researched
+2026-11-29T05:08:14+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
 ```
