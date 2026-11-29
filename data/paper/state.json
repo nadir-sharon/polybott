@@ -1318,7 +1318,8 @@
    "cost": 0.1021,
    "decision": "AI 0.68 vs market 0.76: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026"
+   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-14T00:10:50+00:00",
@@ -1405,7 +1406,8 @@
    "cost": 0.3447,
    "decision": "AI 0.68 vs market 0.74: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026"
+   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-15T00:20:49+00:00",
@@ -1467,7 +1469,8 @@
    "cost": 0.1374,
    "decision": "AI 0.25 vs market 0.26: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026"
+   "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-16T00:29:42+00:00",
@@ -2943,9 +2946,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-25T02:02:39+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-11-25T02:32:41+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-25T02:32:46+00:00  [scan] 43 markets pass filters, 38 not recently researched",
   "2026-11-25T02:32:46+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-11-25T03:02:48+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-25T03:02:53+00:00  [scan] 45 markets pass filters, 39 not recently researched",
@@ -3742,6 +3742,9 @@
   "2026-11-29T22:12:11+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
   "2026-11-29T22:42:13+00:00  === run start (paper mode) cash $14.10, 3 open ===",
   "2026-11-29T22:42:17+00:00  [scan] 24 markets pass filters, 23 not recently researched",
-  "2026-11-29T22:42:17+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)"
+  "2026-11-29T22:42:17+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
+  "2026-11-29T23:12:19+00:00  === run start (paper mode) cash $14.10, 3 open ===",
+  "2026-11-29T23:12:22+00:00  [scan] 17 markets pass filters, 16 not recently researched",
+  "2026-11-29T23:12:22+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)"
  ]
 }
