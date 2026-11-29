@@ -2821,6 +2821,66 @@
    "decision": "edge found",
    "traded": true,
    "url": "https://polymarket.com/event/spain-general-election-turnout"
+  },
+  {
+   "ts": "2026-11-29T00:36:35+00:00",
+   "market_id": "2695678",
+   "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "ai_prob": 0.13,
+   "confidence": "medium",
+   "market_mid": 0.118,
+   "summary": "Spain votes on 29 November 2026, and nearly all polls show the PP ahead with a likely PP\u2013Vox majority, which would make Feij\u00f3o the next PM. S\u00e1nchez would need a polling miss plus a successful investiture vote, and I assume a re-investiture would count as 'next'.",
+   "sources": [
+    "https://www.euronews.com/2026/11/22/polls-put-spains-pp-ahead-of-psoe-a-week-before-29-november-election",
+    "https://vote-scope.com/en/spain/",
+    "https://www.wsws.org/en/articles/2026/11/27/fjgb-n27.html",
+    "https://www.infobae.com/espana/2026/10/05/pedro-sanchez-adelanta-las-elecciones-generales-al-29-de-noviembre-debemos-movilizarnos-y-que-el-parlamento-nos-dote-con-una-mayoria/"
+   ],
+   "cost": 0.0823,
+   "decision": "AI 0.13 vs market 0.12: agrees with market",
+   "traded": false,
+   "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
+  },
+  {
+   "ts": "2026-11-29T00:36:44+00:00",
+   "market_id": "5336560",
+   "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "ai_prob": 0.2,
+   "confidence": "medium",
+   "market_mid": 0.265,
+   "summary": "The election is today, and no results were available. Nearly all polls show the PP ahead of PSOE by about 2\u20133 points and 10\u201315 seats. PSOE was closing the gap, and polls overstated the PP in 2023, so an upset is plausible but not the base case.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+    "https://clashreport.com/world/articles/spain-election-2026-polls-pp-vox-8vgvtsakyeq",
+    "https://mlq.ai/news/spain-votes-sunday-as-polls-show-pp-and-vox-on-course-for-a-majority/",
+    "https://www.byteseu.com/2553927/"
+   ],
+   "cost": 0.0647,
+   "decision": "AI 0.20 vs market 0.27: agrees with market",
+   "traded": false,
+   "url": "https://polymarket.com/event/spain-general-election-winner"
+  },
+  {
+   "ts": "2026-11-29T00:37:05+00:00",
+   "market_id": "7217536",
+   "question": "Will Elon Musk post 240-259 tweets from November 24 to December 1, 2026?",
+   "end_date": "2026-12-01T17:00:00+00:00",
+   "ai_prob": 0.3,
+   "confidence": "low",
+   "market_mid": 0.125,
+   "summary": "I couldn't find a live tracker count for this window. Estimates from the November pace (about 35\u201340 a day, with a Thanksgiving-week slowdown) center the weekly total near 250\u2013260, so the 240\u2013259 bucket is plausible but far from certain.",
+   "sources": [
+    "https://tweetstream.io/elon/stats",
+    "https://nvdium.com/en/articles/484650360",
+    "https://www.youtube.com/watch?v=Ob8_1bQEzD8",
+    "https://predictiontape.com/markets/tech/elon-musk-tweet-count/"
+   ],
+   "cost": 0.2933,
+   "decision": "AI confidence low: not trading on it",
+   "traded": false,
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
   }
  ],
  "ai_spend": {
@@ -2851,7 +2911,7 @@
   "2026-11-26": 1.035078,
   "2026-11-27": 0.901438,
   "2026-11-28": 1.085366,
-  "2026-11-29": 0.621536
+  "2026-11-29": 1.061846
  },
  "realized_by_day": {
   "2026-11-16": -1.4649,
@@ -2859,14 +2919,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-24T04:24:42+00:00  [scan] 38 markets pass filters, 32 not recently researched",
-  "2026-11-24T04:24:42+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
-  "2026-11-24T04:54:44+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T04:54:48+00:00  [scan] 42 markets pass filters, 35 not recently researched",
-  "2026-11-24T04:54:48+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
-  "2026-11-24T05:24:51+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T05:24:55+00:00  [scan] 41 markets pass filters, 35 not recently researched",
-  "2026-11-24T05:24:55+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
   "2026-11-24T05:54:57+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-24T05:55:02+00:00  [scan] 40 markets pass filters, 34 not recently researched",
   "2026-11-24T05:55:02+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
@@ -3658,6 +3710,14 @@
   "2026-11-29T00:05:50+00:00  [decide] AI 0.73 (medium) vs market 0.88 -> skip: NO edge +0.040 after fees < 0.05",
   "2026-11-29T00:05:50+00:00  [research] Will voter turnout be 70% or higher in the 2026 Spanish general election?",
   "2026-11-29T00:06:16+00:00  [decide] AI 0.17 (medium) vs market 0.59 -> TRADE NO: edge found",
-  "2026-11-29T00:06:16+00:00  [order] PAPER BUY NO 5.05 sh @ 0.410 = $2.13  (edge +0.132)  Will voter turnout be 70% or higher in the 2026 Spanish gene"
+  "2026-11-29T00:06:16+00:00  [order] PAPER BUY NO 5.05 sh @ 0.410 = $2.13  (edge +0.132)  Will voter turnout be 70% or higher in the 2026 Spanish gene",
+  "2026-11-29T00:36:17+00:00  === run start (paper mode) cash $14.10, 3 open ===",
+  "2026-11-29T00:36:21+00:00  [scan] 47 markets pass filters, 40 not recently researched",
+  "2026-11-29T00:36:21+00:00  [research] Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+  "2026-11-29T00:36:35+00:00  [decide] AI 0.13 (medium) vs market 0.12 -> skip: AI 0.13 vs market 0.12: agrees with market",
+  "2026-11-29T00:36:35+00:00  [research] Will PSOE win the most seats in the 2026 Spanish general election?",
+  "2026-11-29T00:36:44+00:00  [decide] AI 0.20 (medium) vs market 0.27 -> skip: AI 0.20 vs market 0.27: agrees with market",
+  "2026-11-29T00:36:44+00:00  [research] Will Elon Musk post 240-259 tweets from November 24 to December 1, 2026?",
+  "2026-11-29T00:37:05+00:00  [decide] AI 0.30 (low) vs market 0.12 -> skip: AI confidence low: not trading on it"
  ]
 }
