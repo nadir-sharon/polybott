@@ -1,17 +1,17 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-28T23:35:15+00:00 UTC_
+_Updated 2026-11-29T00:06:16+00:00 UTC_
 
 ## Scoreboard
 
 | | |
 |---|---|
 | Starting bankroll | $20.00 |
-| Cash now | $16.23 |
-| In open bets (at cost) | $4.42 (2 bets) |
+| Cash now | $14.10 |
+| In open bets (at cost) | $6.55 (3 bets) |
 | Realized profit/loss | **$0.64** |
-| AI research spent | $25.31 |
-| Profit after AI costs | **-$24.66** |
+| AI research spent | $25.93 |
+| Profit after AI costs | **-$25.28** |
 | Settled bets | 2 (1 won, win rate 50%) |
 
 ## Is the AI better than the market?
@@ -27,6 +27,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 | Opened | Side | Cost | Price | AI / market | Ends | Market |
 |---|---|---|---|---|---|---|
+| 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
 | 2026-11-27T00:19 | YES | $1.38 | 0.19 | 0.80 / 0.19 | 2026-12-01 | [Will it be confirmed that a software or configuration error caused the](https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop) |
 | 2026-11-18T00:20 | NO | $3.04 | 0.59 | 0.07 / 0.41 | 2026-11-22 | [US x Iran Effective Ceasefire by November 22?](https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108) |
 
@@ -39,6 +40,15 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **Will voter turnout be 70% or higher in the 2026 Spanish general election?**  
+  AI 0.17 (medium) vs market 0.59 → edge found  
+  _The official figure is votes cast over all registered voters, including Spaniards abroad, and was 66.59% in 2023. With a larger, low-turnout CERA roll, reaching 70% needs resident turnout of about 74–74.5%, versus a poll-based projection of_
+- **Will Alberto Núñez Feijóo be the next Prime Minister of Spain?**  
+  AI 0.73 (medium) vs market 0.88 → NO edge +0.040 after fees < 0.05  
+  _Spain votes on 29 Nov 2026 and most polls show the PP ahead, with PP plus Vox at about 187–195 seats against the 176 needed. Feijóo would almost certainly need Vox's support, and the 2023 polls overstated the right, so a Sánchez comeback is_
+- **Will PP win the most seats in the 2026 Spanish general election?**  
+  AI 0.82 (medium) vs market 0.73 → AI 0.82 vs market 0.73: agrees with market  
+  _The election is today and no results are in. Most private polls give PP a lead of several points and a seat advantage, while the CIS and a near-tie 40dB poll leave a real chance PSOE finishes first. I estimate PP wins the most seats at abou_
 - **Will Puma Shen win the next Taipei Mayor election?**  
   AI 0.40 (low) vs market 0.44 → AI confidence low: not trading on it  
   _No results were available at the time of searching. Final pre-blackout polls were split, with Shen ahead in four and Chiang ahead in three, mostly within the margin of error. Chiang's incumbency and Taipei's KMT lean, plus TPP support, give_
@@ -60,28 +70,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Will Puma Shen win the next Taipei Mayor election?**  
   AI 0.40 (medium) vs market 0.39 → AI 0.40 vs market 0.39: agrees with market  
   _Taipei's mayoral race is a near toss-up. The final pre-blackout polls split 3-3 between Shen and Chiang, with the larger Shen leads coming from pollsters who tend to favor the DPP. Chiang has incumbency, the Ko Wen-je/TPP endorsement and th_
-- **Will Elon Musk post 240-259 tweets from November 20 to November 27, 2026?**  
-  AI 0.20 (low) vs market 0.12 → AI confidence low: not trading on it  
-  _I couldn't find the live tracker count for Nov 20–27. Musk's recent pace of about 30–40 posts a day implies a total of roughly 210–280, and 240–259 sits near the center but is only a 20-post-wide bucket._
-- **Will Alberto Núñez Feijóo be the next Prime Minister of Spain?**  
-  AI 0.78 (medium) vs market 0.89 → NO edge +0.026 after fees < 0.05  
-  _Spain votes on 29 Nov 2026, and most polls show the PP well ahead, with PP+Vox+UPN above or near the 176-seat majority. The risks are a polling miss like 2023, a PP–Vox deadlock over entering government, or the left pulling off a coalition._
-- **Will Chiang Wan-an win the next Taipei Mayor election?**  
-  AI 0.58 (low) vs market 0.57 → AI confidence low: not trading on it  
-  _Taipei's mayoral race is a genuine toss-up. Final pre-blackout polls split 3-3 between Chiang and Shen, and Shen had momentum earlier. Chiang gets a modest edge from the city's blue-white structural majority, TPP voters consolidating behind_
 
 ## Activity log (latest 40)
 
 ```
-2026-11-28T18:03:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
-2026-11-28T18:03:35+00:00  === run start (paper mode) cash $16.23, 2 open ===
-2026-11-28T18:03:39+00:00  [scan] 39 markets pass filters, 37 not recently researched
-2026-11-28T18:03:39+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
-2026-11-28T18:33:41+00:00  === run start (paper mode) cash $16.23, 2 open ===
-2026-11-28T18:33:45+00:00  [scan] 46 markets pass filters, 43 not recently researched
-2026-11-28T18:33:45+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
-2026-11-28T19:03:47+00:00  === run start (paper mode) cash $16.23, 2 open ===
-2026-11-28T19:03:51+00:00  [scan] 47 markets pass filters, 44 not recently researched
 2026-11-28T19:03:51+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
 2026-11-28T19:33:53+00:00  === run start (paper mode) cash $16.23, 2 open ===
 2026-11-28T19:33:58+00:00  [scan] 42 markets pass filters, 39 not recently researched
@@ -113,4 +105,13 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-28T23:35:11+00:00  === run start (paper mode) cash $16.23, 2 open ===
 2026-11-28T23:35:15+00:00  [scan] 43 markets pass filters, 40 not recently researched
 2026-11-28T23:35:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
+2026-11-29T00:05:17+00:00  === run start (paper mode) cash $16.23, 2 open ===
+2026-11-29T00:05:20+00:00  [scan] 45 markets pass filters, 42 not recently researched
+2026-11-29T00:05:20+00:00  [research] Will PP win the most seats in the 2026 Spanish general election?
+2026-11-29T00:05:33+00:00  [decide] AI 0.82 (medium) vs market 0.73 -> skip: AI 0.82 vs market 0.73: agrees with market
+2026-11-29T00:05:33+00:00  [research] Will Alberto Núñez Feijóo be the next Prime Minister of Spain?
+2026-11-29T00:05:50+00:00  [decide] AI 0.73 (medium) vs market 0.88 -> skip: NO edge +0.040 after fees < 0.05
+2026-11-29T00:05:50+00:00  [research] Will voter turnout be 70% or higher in the 2026 Spanish general election?
+2026-11-29T00:06:16+00:00  [decide] AI 0.17 (medium) vs market 0.59 -> TRADE NO: edge found
+2026-11-29T00:06:16+00:00  [order] PAPER BUY NO 5.05 sh @ 0.410 = $2.13  (edge +0.132)  Will voter turnout be 70% or higher in the 2026 Spanish gene
 ```

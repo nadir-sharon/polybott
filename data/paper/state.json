@@ -1,7 +1,7 @@
 {
  "created": "2026-11-02T17:29:00+00:00",
  "starting_bankroll": 20.0,
- "cash": 16.2271,
+ "cash": 14.09552,
  "positions": {
   "5ea5d69299": {
    "id": "5ea5d69299",
@@ -44,6 +44,28 @@
    "ai_prob": 0.8,
    "confidence": "medium",
    "market_mid": 0.1875,
+   "order_id": "paper",
+   "mode": "paper"
+  },
+  "0045d022c7": {
+   "id": "0045d022c7",
+   "opened_at": "2026-11-29T00:06:16+00:00",
+   "market_id": "5622719",
+   "event_id": "1178460",
+   "condition_id": "0x41db441fd76d4352e2cf9d063bb89633c083abbf624632ae653d0c29fdb3c664",
+   "question": "Will voter turnout be 70% or higher in the 2026 Spanish general election?",
+   "url": "https://polymarket.com/event/spain-general-election-turnout",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "side": "NO",
+   "token_id": "41800815417121901577159918746856521487674229751472265129302881143170811538147",
+   "shares": 5.05,
+   "avg_price": 0.41,
+   "cost": 2.1316,
+   "fair_prob": 0.5537,
+   "edge": 0.1317,
+   "ai_prob": 0.17,
+   "confidence": "medium",
+   "market_mid": 0.595,
    "order_id": "paper",
    "mode": "paper"
   }
@@ -2737,6 +2759,68 @@
    "decision": "AI confidence low: not trading on it",
    "traded": false,
    "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
+  },
+  {
+   "ts": "2026-11-29T00:05:33+00:00",
+   "market_id": "5336561",
+   "question": "Will PP win the most seats in the 2026 Spanish general election?",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "ai_prob": 0.82,
+   "confidence": "medium",
+   "market_mid": 0.735,
+   "summary": "The election is today and no results are in. Most private polls give PP a lead of several points and a seat advantage, while the CIS and a near-tie 40dB poll leave a real chance PSOE finishes first. I estimate PP wins the most seats at about 82%.",
+   "sources": [
+    "https://larepublica.pe/mundo/2026/11/28/encuestas-espana-2026-como-llegan-el-psoe-pp-y-vox-a-las-elecciones-del-29n-2142420",
+    "https://www.ceutaactualidad.com/politica/cis-noviembre-psoe-ventaja-pp-elecciones-29n/20261123130700289394.html",
+    "https://www.electografica.com/2026/11/encuesta-40db-261121.html",
+    "https://www.vozpopuli.com/espana/encuestas-elecciones-generales-del-29-n-resultado-de-psoe-pp-vox-y-frente-amplio-y-ganador-segun-los-ultimos-sondeos.html"
+   ],
+   "cost": 0.1434,
+   "decision": "AI 0.82 vs market 0.73: agrees with market",
+   "traded": false,
+   "url": "https://polymarket.com/event/spain-general-election-winner"
+  },
+  {
+   "ts": "2026-11-29T00:05:50+00:00",
+   "market_id": "2695686",
+   "question": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "ai_prob": 0.73,
+   "confidence": "medium",
+   "market_mid": 0.875,
+   "summary": "Spain votes on 29 Nov 2026 and most polls show the PP ahead, with PP plus Vox at about 187\u2013195 seats against the 176 needed. Feij\u00f3o would almost certainly need Vox's support, and the 2023 polls overstated the right, so a S\u00e1nchez comeback is possible. The long window to March 2028 helps him get invested.",
+   "sources": [
+    "https://www.democrata.es/en/general-elections-spain/the-definitive-survey-of-surveys-feijoo-would-beat-sanchez-on-29n-and-would-add-191-seats-with-vox/",
+    "https://www.elespanol.com/espana/politica/20261123/ultimo-sondeo-feijoo-sanchez-alza-puntos-escanos-favor-pp-mayoria-absoluta-derecha/1003744469260_0.html",
+    "https://www.ex-ante.cl/internacional/elecciones-espana-encuestas-finales/",
+    "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    "https://www.democrata.es/en/general-elections-spain/the-pp-rises-to-28-9-but-vox-falls-to-16-5-and-the-right-wing-still-does-not-have-a-majority-according-to-the-daily-tracking-by-sw-demoscopia/"
+   ],
+   "cost": 0.1898,
+   "decision": "NO edge +0.040 after fees < 0.05",
+   "traded": false,
+   "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
+  },
+  {
+   "ts": "2026-11-29T00:06:16+00:00",
+   "market_id": "5622719",
+   "question": "Will voter turnout be 70% or higher in the 2026 Spanish general election?",
+   "end_date": "2026-11-30T04:59:00+00:00",
+   "ai_prob": 0.17,
+   "confidence": "medium",
+   "market_mid": 0.595,
+   "summary": "The official figure is votes cast over all registered voters, including Spaniards abroad, and was 66.59% in 2023. With a larger, low-turnout CERA roll, reaching 70% needs resident turnout of about 74\u201374.5%, versus a poll-based projection of 73.1%. That is possible in a polarised snap election but would be a clear overshoot.",
+   "sources": [
+    "https://mapaelectoral.es/actualidad/",
+    "https://politicheck.es/29n-resultados",
+    "https://bilbaohiria.com/actualidad/participacion-elecciones-generales-29n-sanchez-70-75",
+    "https://www.democrata.es/elecciones-generales-espana/elecciones-generales-espana-voto-correo-29n-caida-participacion-electoral/",
+    "https://mapaelectoral.es/actualidad/a-que-hora-resultados-elecciones-generales-29n/"
+   ],
+   "cost": 0.2883,
+   "decision": "edge found",
+   "traded": true,
+   "url": "https://polymarket.com/event/spain-general-election-turnout"
   }
  ],
  "ai_spend": {
@@ -2766,7 +2850,8 @@
   "2026-11-25": 0.95326,
   "2026-11-26": 1.035078,
   "2026-11-27": 0.901438,
-  "2026-11-28": 1.085366
+  "2026-11-28": 1.085366,
+  "2026-11-29": 0.621536
  },
  "realized_by_day": {
   "2026-11-16": -1.4649,
@@ -2774,15 +2859,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-24T03:24:05+00:00  [scan] 37 markets pass filters, 30 not recently researched",
-  "2026-11-24T03:24:05+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
-  "2026-11-24T03:24:24+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T03:24:28+00:00  [scan] 37 markets pass filters, 30 not recently researched",
-  "2026-11-24T03:24:28+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
-  "2026-11-24T03:54:30+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-24T03:54:35+00:00  [scan] 39 markets pass filters, 33 not recently researched",
-  "2026-11-24T03:54:35+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
-  "2026-11-24T04:24:37+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-24T04:24:42+00:00  [scan] 38 markets pass filters, 32 not recently researched",
   "2026-11-24T04:24:42+00:00  [budget] daily AI budget $1.00 reached (spent $0.98)",
   "2026-11-24T04:54:44+00:00  === run start (paper mode) cash $17.60, 1 open ===",
@@ -3573,6 +3649,15 @@
   "2026-11-28T23:05:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
   "2026-11-28T23:35:11+00:00  === run start (paper mode) cash $16.23, 2 open ===",
   "2026-11-28T23:35:15+00:00  [scan] 43 markets pass filters, 40 not recently researched",
-  "2026-11-28T23:35:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)"
+  "2026-11-28T23:35:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
+  "2026-11-29T00:05:17+00:00  === run start (paper mode) cash $16.23, 2 open ===",
+  "2026-11-29T00:05:20+00:00  [scan] 45 markets pass filters, 42 not recently researched",
+  "2026-11-29T00:05:20+00:00  [research] Will PP win the most seats in the 2026 Spanish general election?",
+  "2026-11-29T00:05:33+00:00  [decide] AI 0.82 (medium) vs market 0.73 -> skip: AI 0.82 vs market 0.73: agrees with market",
+  "2026-11-29T00:05:33+00:00  [research] Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+  "2026-11-29T00:05:50+00:00  [decide] AI 0.73 (medium) vs market 0.88 -> skip: NO edge +0.040 after fees < 0.05",
+  "2026-11-29T00:05:50+00:00  [research] Will voter turnout be 70% or higher in the 2026 Spanish general election?",
+  "2026-11-29T00:06:16+00:00  [decide] AI 0.17 (medium) vs market 0.59 -> TRADE NO: edge found",
+  "2026-11-29T00:06:16+00:00  [order] PAPER BUY NO 5.05 sh @ 0.410 = $2.13  (edge +0.132)  Will voter turnout be 70% or higher in the 2026 Spanish gene"
  ]
 }
