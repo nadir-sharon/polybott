@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-29T04:07:40+00:00 UTC_
+_Updated 2026-11-29T04:08:01+00:00 UTC_
 
 ## Scoreboard
 
@@ -74,9 +74,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-28T23:35:15+00:00  [scan] 43 markets pass filters, 40 not recently researched
-2026-11-28T23:35:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)
-2026-11-29T00:05:17+00:00  === run start (paper mode) cash $16.23, 2 open ===
 2026-11-29T00:05:20+00:00  [scan] 45 markets pass filters, 42 not recently researched
 2026-11-29T00:05:20+00:00  [research] Will PP win the most seats in the 2026 Spanish general election?
 2026-11-29T00:05:33+00:00  [decide] AI 0.82 (medium) vs market 0.73 -> skip: AI 0.82 vs market 0.73: agrees with market
@@ -114,4 +111,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-29T04:07:36+00:00  === run start (paper mode) cash $14.10, 3 open ===
 2026-11-29T04:07:40+00:00  [scan] 50 markets pass filters, 40 not recently researched
 2026-11-29T04:07:40+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
+2026-11-29T04:07:57+00:00  === run start (paper mode) cash $14.10, 3 open ===
+2026-11-29T04:08:01+00:00  [scan] 50 markets pass filters, 40 not recently researched
+2026-11-29T04:08:01+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
 ```
