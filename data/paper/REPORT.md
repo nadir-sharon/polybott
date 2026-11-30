@@ -1,34 +1,33 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-30T18:48:50+00:00 UTC_
+_Updated 2026-11-30T19:18:55+00:00 UTC_
 
 ## Scoreboard
 
 | | |
 |---|---|
 | Starting bankroll | $20.00 |
-| Cash now | $6.75 |
-| In open bets (at cost) | $13.89 (5 bets) |
-| Realized profit/loss | **$0.64** |
+| Cash now | $11.80 |
+| In open bets (at cost) | $10.14 (4 bets) |
+| Realized profit/loss | **$1.94** |
 | AI research spent | $27.34 |
-| Profit after AI costs | **-$26.69** |
-| Settled bets | 2 (1 won, win rate 50%) |
+| Profit after AI costs | **-$25.39** |
+| Settled bets | 3 (2 won, win rate 67%) |
 
 ## Is the AI better than the market?
 
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **101**
-- AI Brier: **0.199**
-- Market Brier: **0.182**
+- Resolved forecasts: **102**
+- AI Brier: **0.197**
+- Market Brier: **0.181**
 
 ## Open bets
 
 | Opened | Side | Cost | Price | AI / market | Ends | Market |
 |---|---|---|---|---|---|---|
 | 2026-11-30T00:14 | NO | $3.59 | 0.70 | 0.04 / 0.31 | 2026-12-01 | [Will Elon Musk post 340-359 tweets from November 24 to December 1, 202](https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026) |
-| 2026-11-30T00:13 | NO | $3.75 | 0.73 | 0.03 / 0.27 | 2026-11-30 | [Will Elon Musk post 140-164 tweets from November 28 to November 30, 20](https://polymarket.com/event/elon-musk-of-tweets-november-28-november-30-2026) |
 | 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
 | 2026-11-27T00:19 | YES | $1.38 | 0.19 | 0.80 / 0.19 | 2026-12-01 | [Will it be confirmed that a software or configuration error caused the](https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop) |
 | 2026-11-18T00:20 | NO | $3.04 | 0.59 | 0.07 / 0.41 | 2026-11-22 | [US x Iran Effective Ceasefire by November 22?](https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108) |
@@ -37,6 +36,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 | Closed | Side | Cost | P/L | Market |
 |---|---|---|---|---|
+| 2026-11-30T19:18 | NO | $3.75 | $1.30 | Will Elon Musk post 140-164 tweets from November 28 to November 30, 20 |
 | 2026-11-17T21:48 | NO | $2.94 | $2.11 | US x Iran Effective Ceasefire by November 15? |
 | 2026-11-16T05:02 | NO | $1.46 | -$1.46 | Will Gemini Carbon be released between November 9 and November 15, 202 |
 
@@ -76,10 +76,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-30T12:47:16+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
-2026-11-30T13:17:18+00:00  === run start (paper mode) cash $6.75, 5 open ===
-2026-11-30T13:17:22+00:00  [scan] 25 markets pass filters, 20 not recently researched
-2026-11-30T13:17:22+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 2026-11-30T13:47:24+00:00  === run start (paper mode) cash $6.75, 5 open ===
 2026-11-30T13:47:28+00:00  [scan] 32 markets pass filters, 27 not recently researched
 2026-11-30T13:47:28+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
@@ -116,4 +112,8 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-30T18:48:46+00:00  === run start (paper mode) cash $6.75, 5 open ===
 2026-11-30T18:48:50+00:00  [scan] 32 markets pass filters, 28 not recently researched
 2026-11-30T18:48:50+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
+2026-11-30T19:18:52+00:00  === run start (paper mode) cash $6.75, 5 open ===
+2026-11-30T19:18:52+00:00  [settle] WON  +1.30  NO Will Elon Musk post 140-164 tweets from November 28 to Novem
+2026-11-30T19:18:55+00:00  [scan] 33 markets pass filters, 29 not recently researched
+2026-11-30T19:18:55+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 ```
