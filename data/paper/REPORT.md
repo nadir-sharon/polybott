@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-30T04:44:58+00:00 UTC_
+_Updated 2026-11-30T05:15:03+00:00 UTC_
 
 ## Scoreboard
 
@@ -76,9 +76,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-30T00:12:34+00:00  [research] Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?
-2026-11-30T00:12:54+00:00  [decide] AI 0.12 (low) vs market 0.12 -> skip: AI confidence low: not trading on it
-2026-11-30T00:12:54+00:00  [research] Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?
 2026-11-30T00:13:09+00:00  [decide] AI 0.03 (medium) vs market 0.27 -> TRADE NO: edge found
 2026-11-30T00:13:09+00:00  [order] PAPER BUY NO 5.05 sh @ 0.733 = $3.75  (edge +0.071)  Will Elon Musk post 140-164 tweets from November 28 to Novem
 2026-11-30T00:13:09+00:00  [research] Next Israeli government formed by December 6, 2026?
@@ -116,4 +113,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-30T04:44:54+00:00  === run start (paper mode) cash $6.75, 5 open ===
 2026-11-30T04:44:58+00:00  [scan] 32 markets pass filters, 24 not recently researched
 2026-11-30T04:44:58+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
+2026-11-30T05:14:59+00:00  === run start (paper mode) cash $6.75, 5 open ===
+2026-11-30T05:15:03+00:00  [scan] 29 markets pass filters, 22 not recently researched
+2026-11-30T05:15:03+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 ```
