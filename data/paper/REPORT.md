@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-30T05:15:24+00:00 UTC_
+_Updated 2026-11-30T05:45:29+00:00 UTC_
 
 ## Scoreboard
 
@@ -19,9 +19,9 @@ _Updated 2026-11-30T05:15:24+00:00 UTC_
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **96**
-- AI Brier: **0.208**
-- Market Brier: **0.189**
+- Resolved forecasts: **100**
+- AI Brier: **0.200**
+- Market Brier: **0.184**
 
 ## Open bets
 
@@ -76,9 +76,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-11-30T00:13:36+00:00  [decide] AI 0.55 (medium) vs market 0.33 -> skip: YES edge +0.049 after fees < 0.05
-2026-11-30T00:13:53+00:00  === run start (paper mode) cash $10.34, 4 open ===
-2026-11-30T00:13:56+00:00  [scan] 23 markets pass filters, 18 not recently researched
 2026-11-30T00:13:56+00:00  [research] Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?
 2026-11-30T00:14:13+00:00  [decide] AI 0.04 (medium) vs market 0.31 -> TRADE NO: edge found
 2026-11-30T00:14:13+00:00  [order] PAPER BUY NO 5.05 sh @ 0.701 = $3.59  (edge +0.075)  Will Elon Musk post 340-359 tweets from November 24 to Decem
@@ -116,4 +113,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-30T05:15:19+00:00  === run start (paper mode) cash $6.75, 5 open ===
 2026-11-30T05:15:24+00:00  [scan] 29 markets pass filters, 22 not recently researched
 2026-11-30T05:15:24+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
+2026-11-30T05:45:25+00:00  === run start (paper mode) cash $6.75, 5 open ===
+2026-11-30T05:45:29+00:00  [scan] 29 markets pass filters, 22 not recently researched
+2026-11-30T05:45:29+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 ```
