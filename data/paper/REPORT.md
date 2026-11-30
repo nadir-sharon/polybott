@@ -1,17 +1,17 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-30T00:13:36+00:00 UTC_
+_Updated 2026-11-30T00:14:13+00:00 UTC_
 
 ## Scoreboard
 
 | | |
 |---|---|
 | Starting bankroll | $20.00 |
-| Cash now | $10.34 |
-| In open bets (at cost) | $10.30 (4 bets) |
+| Cash now | $6.75 |
+| In open bets (at cost) | $13.89 (5 bets) |
 | Realized profit/loss | **$0.64** |
-| AI research spent | $27.15 |
-| Profit after AI costs | **-$26.50** |
+| AI research spent | $27.34 |
+| Profit after AI costs | **-$26.69** |
 | Settled bets | 2 (1 won, win rate 50%) |
 
 ## Is the AI better than the market?
@@ -27,6 +27,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 | Opened | Side | Cost | Price | AI / market | Ends | Market |
 |---|---|---|---|---|---|---|
+| 2026-11-30T00:14 | NO | $3.59 | 0.70 | 0.04 / 0.31 | 2026-12-01 | [Will Elon Musk post 340-359 tweets from November 24 to December 1, 202](https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026) |
 | 2026-11-30T00:13 | NO | $3.75 | 0.73 | 0.03 / 0.27 | 2026-11-30 | [Will Elon Musk post 140-164 tweets from November 28 to November 30, 20](https://polymarket.com/event/elon-musk-of-tweets-november-28-november-30-2026) |
 | 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
 | 2026-11-27T00:19 | YES | $1.38 | 0.19 | 0.80 / 0.19 | 2026-12-01 | [Will it be confirmed that a software or configuration error caused the](https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop) |
@@ -41,6 +42,9 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?**  
+  AI 0.04 (medium) vs market 0.31 → edge found  
+  _Recent windows overlapping Nov 24–Dec 1 point to a pace of about 35–40 posts per day, or roughly 240–290 for the week. Reaching 340–359 would need about 50 per day, which would take a large burst in the last day and a half. I found no live _
 - **Next Israeli government formed by December 6, 2026?**  
   AI 0.55 (medium) vs market 0.34 → YES edge +0.049 after fees < 0.05  
   _Eisenkot holds the mandate (expires Dec 6) and is pushing hard for a swearing-in this week. He has signed deals with Yisrael Beytenu and the Democrats but still lacks B'Yachad and UTJ, and the Knesset vote could slip to Dec 7 or later, outs_
@@ -68,19 +72,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Will PP win the most seats in the 2026 Spanish general election?**  
   AI 0.82 (medium) vs market 0.73 → AI 0.82 vs market 0.73: agrees with market  
   _The election is today and no results are in. Most private polls give PP a lead of several points and a seat advantage, while the CIS and a near-tie 40dB poll leave a real chance PSOE finishes first. I estimate PP wins the most seats at abou_
-- **Will Puma Shen win the next Taipei Mayor election?**  
-  AI 0.40 (low) vs market 0.44 → AI confidence low: not trading on it  
-  _No results were available at the time of searching. Final pre-blackout polls were split, with Shen ahead in four and Chiang ahead in three, mostly within the margin of error. Chiang's incumbency and Taipei's KMT lean, plus TPP support, give_
 
 ## Activity log (latest 40)
 
 ```
-2026-11-29T19:11:13+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
-2026-11-29T19:11:32+00:00  === run start (paper mode) cash $14.10, 3 open ===
-2026-11-29T19:11:35+00:00  [scan] 19 markets pass filters, 17 not recently researched
-2026-11-29T19:11:35+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
-2026-11-29T19:41:37+00:00  === run start (paper mode) cash $14.10, 3 open ===
-2026-11-29T19:41:41+00:00  [scan] 24 markets pass filters, 23 not recently researched
 2026-11-29T19:41:41+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)
 2026-11-29T20:11:43+00:00  === run start (paper mode) cash $14.10, 3 open ===
 2026-11-29T20:11:47+00:00  [scan] 24 markets pass filters, 23 not recently researched
@@ -115,4 +110,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-30T00:13:09+00:00  [order] PAPER BUY NO 5.05 sh @ 0.733 = $3.75  (edge +0.071)  Will Elon Musk post 140-164 tweets from November 28 to Novem
 2026-11-30T00:13:09+00:00  [research] Next Israeli government formed by December 6, 2026?
 2026-11-30T00:13:36+00:00  [decide] AI 0.55 (medium) vs market 0.33 -> skip: YES edge +0.049 after fees < 0.05
+2026-11-30T00:13:53+00:00  === run start (paper mode) cash $10.34, 4 open ===
+2026-11-30T00:13:56+00:00  [scan] 23 markets pass filters, 18 not recently researched
+2026-11-30T00:13:56+00:00  [research] Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?
+2026-11-30T00:14:13+00:00  [decide] AI 0.04 (medium) vs market 0.31 -> TRADE NO: edge found
+2026-11-30T00:14:13+00:00  [order] PAPER BUY NO 5.05 sh @ 0.701 = $3.59  (edge +0.075)  Will Elon Musk post 340-359 tweets from November 24 to Decem
+2026-11-30T00:14:13+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 ```
