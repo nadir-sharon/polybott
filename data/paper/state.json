@@ -1,7 +1,7 @@
 {
  "created": "2026-11-02T17:29:00+00:00",
  "starting_bankroll": 20.0,
- "cash": 14.09552,
+ "cash": 10.344503,
  "positions": {
   "5ea5d69299": {
    "id": "5ea5d69299",
@@ -66,6 +66,28 @@
    "ai_prob": 0.17,
    "confidence": "medium",
    "market_mid": 0.595,
+   "order_id": "paper",
+   "mode": "paper"
+  },
+  "d185d7c210": {
+   "id": "d185d7c210",
+   "opened_at": "2026-11-30T00:13:09+00:00",
+   "market_id": "7372504",
+   "event_id": "1464442",
+   "condition_id": "0xbf927f3052694f79755b7228603ec13572c1c3629012856a0873fb03e373abc0",
+   "question": "Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?",
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-28-november-30-2026",
+   "end_date": "2026-11-30T17:00:00+00:00",
+   "side": "NO",
+   "token_id": "95760609516305049994753661919496897018027977219836924943868973842268525018671",
+   "shares": 5.05,
+   "avg_price": 0.733,
+   "cost": 3.751,
+   "fair_prob": 0.8134,
+   "edge": 0.0706,
+   "ai_prob": 0.03,
+   "confidence": "medium",
+   "market_mid": 0.271,
    "order_id": "paper",
    "mode": "paper"
   }
@@ -2908,6 +2930,67 @@
    "decision": "AI confidence low: not trading on it",
    "traded": false,
    "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
+  },
+  {
+   "ts": "2026-11-30T00:12:54+00:00",
+   "market_id": "7217539",
+   "question": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+   "end_date": "2026-12-01T17:00:00+00:00",
+   "ai_prob": 0.12,
+   "confidence": "low",
+   "market_mid": 0.1235,
+   "summary": "I found no live count for the Nov 24\u2013Dec 1 window. Recent weekly totals were about 250\u2013285 and the November average is about 34\u201340 posts a day. The 300\u2013319 bracket needs roughly 43\u201346 a day, so it is possible but unlikely.",
+   "sources": [
+    "https://www.xtracker.io/",
+    "https://tweetstream.io/elon/stats",
+    "https://www.chaincatcher.com/en/article/2308571",
+    "https://www.chaincatcher.com/en/article/2308666"
+   ],
+   "cost": 0.2225,
+   "decision": "AI confidence low: not trading on it",
+   "traded": false,
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
+  },
+  {
+   "ts": "2026-11-30T00:13:09+00:00",
+   "market_id": "7372504",
+   "question": "Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?",
+   "end_date": "2026-11-30T17:00:00+00:00",
+   "ai_prob": 0.03,
+   "confidence": "medium",
+   "market_mid": 0.271,
+   "summary": "Musk's recent pace is about 35\u201345 tracked posts a day, so a 48-hour window should land near 70\u2013100. The 140\u2013164 range would need roughly 70\u201382 posts a day, about double his usual rate. I couldn't find the live count for this window.",
+   "sources": [
+    "https://www.xtracker.io/",
+    "https://tweetstream.io/elon/stats",
+    "https://www.chaincatcher.com/en/article/2308666",
+    "https://www.chaincatcher.com/en/article/2307391"
+   ],
+   "cost": 0.1623,
+   "decision": "edge found",
+   "traded": true,
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-28-november-30-2026"
+  },
+  {
+   "ts": "2026-11-30T00:13:36+00:00",
+   "market_id": "7350592",
+   "question": "Next Israeli government formed by December 6, 2026?",
+   "end_date": "2026-12-07T04:59:00+00:00",
+   "ai_prob": 0.55,
+   "confidence": "medium",
+   "market_mid": 0.335,
+   "summary": "Eisenkot holds the mandate (expires Dec 6) and is pushing hard for a swearing-in this week. He has signed deals with Yisrael Beytenu and the Democrats but still lacks B'Yachad and UTJ, and the Knesset vote could slip to Dec 7 or later, outside the market window.",
+   "sources": [
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
+    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
+    "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/",
+    "https://worldisraelnews.com/unity-government-talks-collapse-as-eisenkot-rejects-netanyahus-offer/"
+   ],
+   "cost": 0.3978,
+   "decision": "YES edge +0.049 after fees < 0.05",
+   "traded": false,
+   "url": "https://polymarket.com/event/next-israeli-government-formed-by"
   }
  ],
  "ai_spend": {
@@ -2938,7 +3021,8 @@
   "2026-11-26": 1.035078,
   "2026-11-27": 0.901438,
   "2026-11-28": 1.085366,
-  "2026-11-29": 1.061846
+  "2026-11-29": 1.061846,
+  "2026-11-30": 0.782544
  },
  "realized_by_day": {
   "2026-11-16": -1.4649,
@@ -2946,15 +3030,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-25T03:02:53+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-11-25T03:32:55+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-25T03:33:00+00:00  [scan] 46 markets pass filters, 40 not recently researched",
-  "2026-11-25T03:33:00+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-11-25T04:03:02+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-25T04:03:07+00:00  [scan] 44 markets pass filters, 38 not recently researched",
-  "2026-11-25T04:03:07+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-11-25T04:33:08+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-25T04:33:13+00:00  [scan] 41 markets pass filters, 35 not recently researched",
   "2026-11-25T04:33:13+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-11-25T04:33:32+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-25T04:33:37+00:00  [scan] 41 markets pass filters, 35 not recently researched",
@@ -3745,6 +3820,15 @@
   "2026-11-29T23:12:22+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
   "2026-11-29T23:42:24+00:00  === run start (paper mode) cash $14.10, 3 open ===",
   "2026-11-29T23:42:28+00:00  [scan] 23 markets pass filters, 22 not recently researched",
-  "2026-11-29T23:42:28+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)"
+  "2026-11-29T23:42:28+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
+  "2026-11-30T00:12:30+00:00  === run start (paper mode) cash $14.10, 3 open ===",
+  "2026-11-30T00:12:34+00:00  [scan] 24 markets pass filters, 22 not recently researched",
+  "2026-11-30T00:12:34+00:00  [research] Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+  "2026-11-30T00:12:54+00:00  [decide] AI 0.12 (low) vs market 0.12 -> skip: AI confidence low: not trading on it",
+  "2026-11-30T00:12:54+00:00  [research] Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?",
+  "2026-11-30T00:13:09+00:00  [decide] AI 0.03 (medium) vs market 0.27 -> TRADE NO: edge found",
+  "2026-11-30T00:13:09+00:00  [order] PAPER BUY NO 5.05 sh @ 0.733 = $3.75  (edge +0.071)  Will Elon Musk post 140-164 tweets from November 28 to Novem",
+  "2026-11-30T00:13:09+00:00  [research] Next Israeli government formed by December 6, 2026?",
+  "2026-11-30T00:13:36+00:00  [decide] AI 0.55 (medium) vs market 0.33 -> skip: YES edge +0.049 after fees < 0.05"
  ]
 }
