@@ -1,7 +1,7 @@
 {
  "created": "2026-11-02T17:29:00+00:00",
  "starting_bankroll": 20.0,
- "cash": 11.801579,
+ "cash": 16.851579,
  "positions": {
   "5ea5d69299": {
    "id": "5ea5d69299",
@@ -44,28 +44,6 @@
    "ai_prob": 0.17,
    "confidence": "medium",
    "market_mid": 0.595,
-   "order_id": "paper",
-   "mode": "paper"
-  },
-  "5cac40b80d": {
-   "id": "5cac40b80d",
-   "opened_at": "2026-11-30T00:14:13+00:00",
-   "market_id": "7217541",
-   "event_id": "1435244",
-   "condition_id": "0x7a7380115b562a756667a8db91fab016b46c634df9cabbe855f75189df6ac406",
-   "question": "Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?",
-   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026",
-   "end_date": "2026-12-01T17:00:00+00:00",
-   "side": "NO",
-   "token_id": "48964903829608803209869574987065484685359520643779661136930664750510786282734",
-   "shares": 5.05,
-   "avg_price": 0.701,
-   "cost": 3.5929,
-   "fair_prob": 0.7868,
-   "edge": 0.0753,
-   "ai_prob": 0.04,
-   "confidence": "medium",
-   "market_mid": 0.3065,
    "order_id": "paper",
    "mode": "paper"
   }
@@ -177,6 +155,33 @@
    "payout": 0.0,
    "pnl": -1.377,
    "won": false,
+   "yes_payout": 0.0
+  },
+  {
+   "id": "5cac40b80d",
+   "opened_at": "2026-11-30T00:14:13+00:00",
+   "market_id": "7217541",
+   "event_id": "1435244",
+   "condition_id": "0x7a7380115b562a756667a8db91fab016b46c634df9cabbe855f75189df6ac406",
+   "question": "Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?",
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026",
+   "end_date": "2026-12-01T17:00:00+00:00",
+   "side": "NO",
+   "token_id": "48964903829608803209869574987065484685359520643779661136930664750510786282734",
+   "shares": 5.05,
+   "avg_price": 0.701,
+   "cost": 3.5929,
+   "fair_prob": 0.7868,
+   "edge": 0.0753,
+   "ai_prob": 0.04,
+   "confidence": "medium",
+   "market_mid": 0.3065,
+   "order_id": "paper",
+   "mode": "paper",
+   "closed_at": "2026-12-01T19:27:20+00:00",
+   "payout": 5.05,
+   "pnl": 1.4571,
+   "won": true,
    "yes_payout": 0.0
   }
  ],
@@ -3055,7 +3060,8 @@
    "cost": 0.1858,
    "decision": "edge found",
    "traded": true,
-   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-12-01T00:20:53+00:00",
@@ -3179,14 +3185,10 @@
   "2026-11-16": -1.4649,
   "2026-11-17": 2.1096,
   "2026-11-30": 1.299,
-  "2026-12-01": -1.377
+  "2026-12-01": 0.0801
  },
  "halted": null,
  "log": [
-  "2026-11-26T23:48:56+00:00  [scan] 51 markets pass filters, 46 not recently researched",
-  "2026-11-26T23:48:56+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-27T00:18:58+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-27T00:19:05+00:00  [scan] 58 markets pass filters, 55 not recently researched",
   "2026-11-27T00:19:05+00:00  [research] Will Puma Shen win the next Taipei Mayor election?",
   "2026-11-27T00:19:20+00:00  [decide] AI 0.40 (medium) vs market 0.39 -> skip: AI 0.40 vs market 0.39: agrees with market",
   "2026-11-27T00:19:20+00:00  [research] Will Lee Shu-chuan win the next New Taipei Mayor election?",
@@ -3982,6 +3984,10 @@
   "2026-12-01T18:27:12+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T18:57:14+00:00  === run start (paper mode) cash $11.80, 3 open ===",
   "2026-12-01T18:57:18+00:00  [scan] 33 markets pass filters, 29 not recently researched",
-  "2026-12-01T18:57:18+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
+  "2026-12-01T18:57:18+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
+  "2026-12-01T19:27:19+00:00  === run start (paper mode) cash $11.80, 3 open ===",
+  "2026-12-01T19:27:20+00:00  [settle] WON  +1.46  NO Will Elon Musk post 340-359 tweets from November 24 to Decem",
+  "2026-12-01T19:27:24+00:00  [scan] 31 markets pass filters, 27 not recently researched",
+  "2026-12-01T19:27:24+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
  ]
 }
