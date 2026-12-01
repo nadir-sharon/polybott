@@ -3181,9 +3181,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-26T19:17:26+00:00  [scan] 52 markets pass filters, 47 not recently researched",
-  "2026-11-26T19:17:26+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T19:47:28+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-26T19:47:32+00:00  [scan] 57 markets pass filters, 53 not recently researched",
   "2026-11-26T19:47:32+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-11-26T20:17:34+00:00  === run start (paper mode) cash $17.60, 1 open ===",
@@ -3980,6 +3977,9 @@
   "2026-12-01T13:55:50+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T14:25:53+00:00  === run start (paper mode) cash $11.80, 3 open ===",
   "2026-12-01T14:25:58+00:00  [scan] 30 markets pass filters, 26 not recently researched",
-  "2026-12-01T14:25:58+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
+  "2026-12-01T14:25:58+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
+  "2026-12-01T14:56:00+00:00  === run start (paper mode) cash $11.80, 3 open ===",
+  "2026-12-01T14:56:05+00:00  [scan] 30 markets pass filters, 27 not recently researched",
+  "2026-12-01T14:56:05+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
  ]
 }
