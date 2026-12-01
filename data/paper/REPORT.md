@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-01T04:53:12+00:00 UTC_
+_Updated 2026-12-01T05:23:20+00:00 UTC_
 
 ## Scoreboard
 
@@ -19,8 +19,8 @@ _Updated 2026-12-01T04:53:12+00:00 UTC_
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **102**
-- AI Brier: **0.197**
+- Resolved forecasts: **103**
+- AI Brier: **0.196**
 - Market Brier: **0.181**
 
 ## Open bets
@@ -76,9 +76,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-01T00:20:29+00:00  === run start (paper mode) cash $11.80, 4 open ===
-2026-12-01T00:20:34+00:00  [scan] 29 markets pass filters, 26 not recently researched
-2026-12-01T00:20:34+00:00  [research] Next Israeli government formed by December 6, 2026?
 2026-12-01T00:20:53+00:00  [decide] AI 0.07 (medium) vs market 0.17 -> skip: NO edge +0.025 after fees < 0.05
 2026-12-01T00:20:53+00:00  [research] Government shutdown by December 12?
 2026-12-01T00:21:11+00:00  [decide] AI 0.15 (medium) vs market 0.26 -> skip: NO edge +0.022 after fees < 0.05
@@ -116,4 +113,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-01T04:53:08+00:00  === run start (paper mode) cash $11.80, 4 open ===
 2026-12-01T04:53:12+00:00  [scan] 17 markets pass filters, 11 not recently researched
 2026-12-01T04:53:12+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
+2026-12-01T05:23:15+00:00  === run start (paper mode) cash $11.80, 4 open ===
+2026-12-01T05:23:20+00:00  [scan] 19 markets pass filters, 16 not recently researched
+2026-12-01T05:23:20+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
 ```

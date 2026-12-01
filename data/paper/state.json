@@ -2062,7 +2062,8 @@
    "cost": 0.1481,
    "decision": "AI 0.58 vs market 0.57: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/what-price-will-wti-hit-in-november-2026"
+   "url": "https://polymarket.com/event/what-price-will-wti-hit-in-november-2026",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-11-21T00:22:05+00:00",
@@ -3171,9 +3172,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-26T09:44:15+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-26T09:44:19+00:00  [scan] 38 markets pass filters, 33 not recently researched",
-  "2026-11-26T09:44:19+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-11-26T10:14:21+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-26T10:14:25+00:00  [scan] 45 markets pass filters, 40 not recently researched",
   "2026-11-26T10:14:25+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
@@ -3970,6 +3968,9 @@
   "2026-12-01T04:23:05+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T04:53:08+00:00  === run start (paper mode) cash $11.80, 4 open ===",
   "2026-12-01T04:53:12+00:00  [scan] 17 markets pass filters, 11 not recently researched",
-  "2026-12-01T04:53:12+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
+  "2026-12-01T04:53:12+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
+  "2026-12-01T05:23:15+00:00  === run start (paper mode) cash $11.80, 4 open ===",
+  "2026-12-01T05:23:20+00:00  [scan] 19 markets pass filters, 16 not recently researched",
+  "2026-12-01T05:23:20+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
  ]
 }
