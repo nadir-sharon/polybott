@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-01T00:21:31+00:00 UTC_
+_Updated 2026-12-01T00:51:51+00:00 UTC_
 
 ## Scoreboard
 
@@ -10,8 +10,8 @@ _Updated 2026-12-01T00:21:31+00:00 UTC_
 | Cash now | $11.80 |
 | In open bets (at cost) | $10.14 (4 bets) |
 | Realized profit/loss | **$1.94** |
-| AI research spent | $28.17 |
-| Profit after AI costs | **-$26.23** |
+| AI research spent | $28.28 |
+| Profit after AI costs | **-$26.34** |
 | Settled bets | 3 (2 won, win rate 67%) |
 
 ## Is the AI better than the market?
@@ -42,6 +42,9 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?**  
+  AI 0.17 (medium) vs market 0.26 → AI 0.17 vs market 0.26: agrees with market  
+  _Musk's recent pace is about 40 or more posts a day, with a spike around Nov 29, so a 48-hour total near 80–90 is most likely. The 40–64 bucket needs a quiet stretch below about 32 a day, which is possible but unlikely._
 - **Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?**  
   AI 0.17 (low) vs market 0.14 → AI confidence low: not trading on it  
   _The window began Nov 27 at noon ET. I estimate about 190 posts so far, based on daily reports (about 30, 40 and 85 on Nov 27–29), though I couldn't find the live tracker figure. At 42–50 posts a day for the remaining ~3.7 days, the total la_
@@ -69,18 +72,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Will PSOE win the most seats in the 2026 Spanish general election?**  
   AI 0.20 (medium) vs market 0.27 → AI 0.20 vs market 0.27: agrees with market  
   _The election is today, and no results were available. Nearly all polls show the PP ahead of PSOE by about 2–3 points and 10–15 seats. PSOE was closing the gap, and polls overstated the PP in 2023, so an upset is plausible but not the base c_
-- **Will Pedro Sánchez be the next Prime Minister of Spain?**  
-  AI 0.13 (medium) vs market 0.12 → AI 0.13 vs market 0.12: agrees with market  
-  _Spain votes on 29 November 2026, and nearly all polls show the PP ahead with a likely PP–Vox majority, which would make Feijóo the next PM. Sánchez would need a polling miss plus a successful investiture vote, and I assume a re-investiture _
 
 ## Activity log (latest 40)
 
 ```
-2026-11-30T19:18:55+00:00  [scan] 33 markets pass filters, 29 not recently researched
-2026-11-30T19:18:55+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
-2026-11-30T19:48:57+00:00  === run start (paper mode) cash $11.80, 4 open ===
-2026-11-30T19:49:01+00:00  [scan] 39 markets pass filters, 35 not recently researched
-2026-11-30T19:49:01+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 2026-11-30T20:19:03+00:00  === run start (paper mode) cash $11.80, 4 open ===
 2026-11-30T20:19:07+00:00  [scan] 39 markets pass filters, 35 not recently researched
 2026-11-30T20:19:07+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
@@ -116,4 +111,9 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-01T00:21:11+00:00  [decide] AI 0.15 (medium) vs market 0.26 -> skip: NO edge +0.022 after fees < 0.05
 2026-12-01T00:21:11+00:00  [research] Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?
 2026-12-01T00:21:31+00:00  [decide] AI 0.17 (low) vs market 0.14 -> skip: AI confidence low: not trading on it
+2026-12-01T00:51:34+00:00  === run start (paper mode) cash $11.80, 4 open ===
+2026-12-01T00:51:38+00:00  [scan] 25 markets pass filters, 19 not recently researched
+2026-12-01T00:51:38+00:00  [research] Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?
+2026-12-01T00:51:51+00:00  [decide] AI 0.17 (medium) vs market 0.26 -> skip: AI 0.17 vs market 0.26: agrees with market
+2026-12-01T00:51:51+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
 ```

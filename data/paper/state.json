@@ -3109,6 +3109,27 @@
    "decision": "AI confidence low: not trading on it",
    "traded": false,
    "url": "https://polymarket.com/event/elon-musk-of-tweets-november-27-december-4-2026"
+  },
+  {
+   "ts": "2026-12-01T00:51:51+00:00",
+   "market_id": "7425352",
+   "question": "Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?",
+   "end_date": "2026-12-02T17:00:00+00:00",
+   "ai_prob": 0.17,
+   "confidence": "medium",
+   "market_mid": 0.26,
+   "summary": "Musk's recent pace is about 40 or more posts a day, with a spike around Nov 29, so a 48-hour total near 80\u201390 is most likely. The 40\u201364 bucket needs a quiet stretch below about 32 a day, which is possible but unlikely.",
+   "sources": [
+    "https://tweetstream.io/elon/stats",
+    "https://nvdium.com/en/articles/382623599",
+    "https://nvdium.com/en/articles/240410817",
+    "https://www.xtracker.io/",
+    "https://www.motherjones.com/politics/2026/11/elon-musk-x-twitter-rant-usaid-congress-texas-democrats/"
+   ],
+   "cost": 0.1132,
+   "decision": "AI 0.17 vs market 0.26: agrees with market",
+   "traded": false,
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026"
   }
  ],
  "ai_spend": {
@@ -3141,7 +3162,7 @@
   "2026-11-28": 1.085366,
   "2026-11-29": 1.061846,
   "2026-11-30": 0.968384,
-  "2026-12-01": 0.835416
+  "2026-12-01": 0.94862
  },
  "realized_by_day": {
   "2026-11-16": -1.4649,
@@ -3150,11 +3171,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-26T04:42:50+00:00  [scan] 50 markets pass filters, 43 not recently researched",
-  "2026-11-26T04:42:50+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T05:12:52+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-26T05:12:58+00:00  [scan] 47 markets pass filters, 40 not recently researched",
-  "2026-11-26T05:12:58+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-11-26T05:43:00+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-26T05:43:07+00:00  [scan] 52 markets pass filters, 45 not recently researched",
   "2026-11-26T05:43:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
@@ -3949,6 +3965,11 @@
   "2026-12-01T00:20:53+00:00  [research] Government shutdown by December 12?",
   "2026-12-01T00:21:11+00:00  [decide] AI 0.15 (medium) vs market 0.26 -> skip: NO edge +0.022 after fees < 0.05",
   "2026-12-01T00:21:11+00:00  [research] Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",
-  "2026-12-01T00:21:31+00:00  [decide] AI 0.17 (low) vs market 0.14 -> skip: AI confidence low: not trading on it"
+  "2026-12-01T00:21:31+00:00  [decide] AI 0.17 (low) vs market 0.14 -> skip: AI confidence low: not trading on it",
+  "2026-12-01T00:51:34+00:00  === run start (paper mode) cash $11.80, 4 open ===",
+  "2026-12-01T00:51:38+00:00  [scan] 25 markets pass filters, 19 not recently researched",
+  "2026-12-01T00:51:38+00:00  [research] Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?",
+  "2026-12-01T00:51:51+00:00  [decide] AI 0.17 (medium) vs market 0.26 -> skip: AI 0.17 vs market 0.26: agrees with market",
+  "2026-12-01T00:51:51+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
  ]
 }
