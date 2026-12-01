@@ -25,28 +25,6 @@
    "order_id": "paper",
    "mode": "paper"
   },
-  "e9a8268321": {
-   "id": "e9a8268321",
-   "opened_at": "2026-11-27T00:19:54+00:00",
-   "market_id": "7023983",
-   "event_id": "1382473",
-   "condition_id": "0x44317caf2a759734ed21c83f569376f592b1d06777fc8ce55685e36b5506d73f",
-   "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?",
-   "url": "https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop",
-   "end_date": "2026-12-01T04:59:00+00:00",
-   "side": "YES",
-   "token_id": "6787766512998346377451974700677212188765886875764320186356560064222996847211",
-   "shares": 7.039057,
-   "avg_price": 0.188,
-   "cost": 1.377,
-   "fair_prob": 0.4019,
-   "edge": 0.2062,
-   "ai_prob": 0.8,
-   "confidence": "medium",
-   "market_mid": 0.1875,
-   "order_id": "paper",
-   "mode": "paper"
-  },
   "0045d022c7": {
    "id": "0045d022c7",
    "opened_at": "2026-11-29T00:06:16+00:00",
@@ -172,6 +150,33 @@
    "payout": 5.05,
    "pnl": 1.299,
    "won": true,
+   "yes_payout": 0.0
+  },
+  {
+   "id": "e9a8268321",
+   "opened_at": "2026-11-27T00:19:54+00:00",
+   "market_id": "7023983",
+   "event_id": "1382473",
+   "condition_id": "0x44317caf2a759734ed21c83f569376f592b1d06777fc8ce55685e36b5506d73f",
+   "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?",
+   "url": "https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop",
+   "end_date": "2026-12-01T04:59:00+00:00",
+   "side": "YES",
+   "token_id": "6787766512998346377451974700677212188765886875764320186356560064222996847211",
+   "shares": 7.039057,
+   "avg_price": 0.188,
+   "cost": 1.377,
+   "fair_prob": 0.4019,
+   "edge": 0.2062,
+   "ai_prob": 0.8,
+   "confidence": "medium",
+   "market_mid": 0.1875,
+   "order_id": "paper",
+   "mode": "paper",
+   "closed_at": "2026-12-01T07:24:03+00:00",
+   "payout": 0.0,
+   "pnl": -1.377,
+   "won": false,
    "yes_payout": 0.0
   }
  ],
@@ -1976,7 +1981,8 @@
    "cost": 0.2662,
    "decision": "AI 0.22 vs market 0.16: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/next-press-secretary-announced-byptptpt"
+   "url": "https://polymarket.com/event/next-press-secretary-announced-byptptpt",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-20T00:42:14+00:00",
@@ -2259,7 +2265,8 @@
    "cost": 0.2803,
    "decision": "AI 0.09 vs market 0.15: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/next-press-secretary-announced-byptptpt"
+   "url": "https://polymarket.com/event/next-press-secretary-announced-byptptpt",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-23T00:37:33+00:00",
@@ -2753,7 +2760,8 @@
    "cost": 0.3917,
    "decision": "edge found",
    "traded": true,
-   "url": "https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop"
+   "url": "https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-28T00:27:54+00:00",
@@ -3168,14 +3176,11 @@
  "realized_by_day": {
   "2026-11-16": -1.4649,
   "2026-11-17": 2.1096,
-  "2026-11-30": 1.299
+  "2026-11-30": 1.299,
+  "2026-12-01": -1.377
  },
  "halted": null,
  "log": [
-  "2026-11-26T11:45:04+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-26T11:45:10+00:00  [scan] 47 markets pass filters, 41 not recently researched",
-  "2026-11-26T11:45:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T12:15:12+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-26T12:15:17+00:00  [scan] 47 markets pass filters, 41 not recently researched",
   "2026-11-26T12:15:17+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-11-26T12:45:20+00:00  === run start (paper mode) cash $17.60, 1 open ===",
@@ -3971,6 +3976,10 @@
   "2026-12-01T06:23:55+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T06:53:57+00:00  === run start (paper mode) cash $11.80, 4 open ===",
   "2026-12-01T06:54:01+00:00  [scan] 29 markets pass filters, 25 not recently researched",
-  "2026-12-01T06:54:01+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
+  "2026-12-01T06:54:01+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
+  "2026-12-01T07:24:02+00:00  === run start (paper mode) cash $11.80, 4 open ===",
+  "2026-12-01T07:24:03+00:00  [settle] LOST -1.38  YES Will it be confirmed that a software or configuration error ",
+  "2026-12-01T07:24:06+00:00  [scan] 27 markets pass filters, 23 not recently researched",
+  "2026-12-01T07:24:06+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)"
  ]
 }
