@@ -3045,6 +3045,70 @@
    "decision": "edge found",
    "traded": true,
    "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
+  },
+  {
+   "ts": "2026-12-01T00:20:53+00:00",
+   "market_id": "7350592",
+   "question": "Next Israeli government formed by December 6, 2026?",
+   "end_date": "2026-12-07T04:59:00+00:00",
+   "ai_prob": 0.07,
+   "confidence": "medium",
+   "market_mid": 0.175,
+   "summary": "Eisenkot holds the mandate (expires Dec 6) and is close to a deal, but his bloc's stated target for swearing in the government is Monday Dec 7, which falls after the market cutoff of 11:59 PM ET Dec 6. Coalition deals with Bennett and UTJ are still unsigned, so a swearing-in by Dec 6 is unlikely.",
+   "sources": [
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://www.ynetnews.com/article/r1lp1u5k7l",
+    "https://www.israel.com/news/bennett-tells-eisenkot-he-will-see-the-utj-deal-before-signing-anything",
+    "https://www.spokesman.com/stories/2026/nov/30/eisenkot-seeks-to-clear-final-hurdle-in-israel-pow/",
+    "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264"
+   ],
+   "cost": 0.3455,
+   "decision": "NO edge +0.025 after fees < 0.05",
+   "traded": false,
+   "url": "https://polymarket.com/event/next-israeli-government-formed-by"
+  },
+  {
+   "ts": "2026-12-01T00:21:11+00:00",
+   "market_id": "6364436",
+   "question": "Government shutdown by December 12?",
+   "end_date": "2026-12-13T04:59:00+00:00",
+   "ai_prob": 0.15,
+   "confidence": "medium",
+   "market_mid": 0.255,
+   "summary": "Funding expires end of Dec 11, so a lapse beginning Dec 12 would count. A stopgap through about March is the widely expected outcome and the lame-duck base rate strongly favors one. Iran-war leverage fights, an unfinished deal, and recent repeated shutdowns raise the risk above normal.",
+   "sources": [
+    "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991",
+    "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/",
+    "https://governmentshutdowntracker.com/funding-deadline/",
+    "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/",
+    "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/",
+    "https://rollcall.com/2026/11/30/this-week-senate-democrats-elect-a-leader-nvidia-ceo-testifies"
+   ],
+   "cost": 0.2797,
+   "decision": "NO edge +0.022 after fees < 0.05",
+   "traded": false,
+   "url": "https://polymarket.com/event/government-shutdown-by"
+  },
+  {
+   "ts": "2026-12-01T00:21:31+00:00",
+   "market_id": "7301946",
+   "question": "Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",
+   "end_date": "2026-12-04T17:00:00+00:00",
+   "ai_prob": 0.17,
+   "confidence": "low",
+   "market_mid": 0.1355,
+   "summary": "The window began Nov 27 at noon ET. I estimate about 190 posts so far, based on daily reports (about 30, 40 and 85 on Nov 27\u201329), though I couldn't find the live tracker figure. At 42\u201350 posts a day for the remaining ~3.7 days, the total lands around 340\u2013370, so 380\u2013399 needs an above-average pace.",
+   "sources": [
+    "https://tweetstream.io/elon/stats",
+    "https://nvdium.com/en/articles/240410817",
+    "https://nvdium.com/en/articles/382623599",
+    "https://www.youtube.com/watch?v=6YIctZOAdbY",
+    "https://weirapp.io/blog/how-often-does-elon-musk-tweet"
+   ],
+   "cost": 0.2102,
+   "decision": "AI confidence low: not trading on it",
+   "traded": false,
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-27-december-4-2026"
   }
  ],
  "ai_spend": {
@@ -3076,7 +3140,8 @@
   "2026-11-27": 0.901438,
   "2026-11-28": 1.085366,
   "2026-11-29": 1.061846,
-  "2026-11-30": 0.968384
+  "2026-11-30": 0.968384,
+  "2026-12-01": 0.835416
  },
  "realized_by_day": {
   "2026-11-16": -1.4649,
@@ -3085,14 +3150,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-26T03:12:28+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T03:42:31+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-26T03:42:35+00:00  [scan] 46 markets pass filters, 40 not recently researched",
-  "2026-11-26T03:42:35+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T04:12:37+00:00  === run start (paper mode) cash $17.60, 1 open ===",
-  "2026-11-26T04:12:42+00:00  [scan] 46 markets pass filters, 39 not recently researched",
-  "2026-11-26T04:12:42+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-11-26T04:42:44+00:00  === run start (paper mode) cash $17.60, 1 open ===",
   "2026-11-26T04:42:50+00:00  [scan] 50 markets pass filters, 43 not recently researched",
   "2026-11-26T04:42:50+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-11-26T05:12:52+00:00  === run start (paper mode) cash $17.60, 1 open ===",
@@ -3884,6 +3941,14 @@
   "2026-11-30T23:20:21+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)",
   "2026-11-30T23:50:23+00:00  === run start (paper mode) cash $11.80, 4 open ===",
   "2026-11-30T23:50:27+00:00  [scan] 31 markets pass filters, 27 not recently researched",
-  "2026-11-30T23:50:27+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)"
+  "2026-11-30T23:50:27+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)",
+  "2026-12-01T00:20:29+00:00  === run start (paper mode) cash $11.80, 4 open ===",
+  "2026-12-01T00:20:34+00:00  [scan] 29 markets pass filters, 26 not recently researched",
+  "2026-12-01T00:20:34+00:00  [research] Next Israeli government formed by December 6, 2026?",
+  "2026-12-01T00:20:53+00:00  [decide] AI 0.07 (medium) vs market 0.17 -> skip: NO edge +0.025 after fees < 0.05",
+  "2026-12-01T00:20:53+00:00  [research] Government shutdown by December 12?",
+  "2026-12-01T00:21:11+00:00  [decide] AI 0.15 (medium) vs market 0.26 -> skip: NO edge +0.022 after fees < 0.05",
+  "2026-12-01T00:21:11+00:00  [research] Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",
+  "2026-12-01T00:21:31+00:00  [decide] AI 0.17 (low) vs market 0.14 -> skip: AI confidence low: not trading on it"
  ]
 }

@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-11-30T23:50:27+00:00 UTC_
+_Updated 2026-12-01T00:21:31+00:00 UTC_
 
 ## Scoreboard
 
@@ -10,8 +10,8 @@ _Updated 2026-11-30T23:50:27+00:00 UTC_
 | Cash now | $11.80 |
 | In open bets (at cost) | $10.14 (4 bets) |
 | Realized profit/loss | **$1.94** |
-| AI research spent | $27.34 |
-| Profit after AI costs | **-$25.39** |
+| AI research spent | $28.17 |
+| Profit after AI costs | **-$26.23** |
 | Settled bets | 3 (2 won, win rate 67%) |
 
 ## Is the AI better than the market?
@@ -42,6 +42,15 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?**  
+  AI 0.17 (low) vs market 0.14 → AI confidence low: not trading on it  
+  _The window began Nov 27 at noon ET. I estimate about 190 posts so far, based on daily reports (about 30, 40 and 85 on Nov 27–29), though I couldn't find the live tracker figure. At 42–50 posts a day for the remaining ~3.7 days, the total la_
+- **Government shutdown by December 12?**  
+  AI 0.15 (medium) vs market 0.26 → NO edge +0.022 after fees < 0.05  
+  _Funding expires end of Dec 11, so a lapse beginning Dec 12 would count. A stopgap through about March is the widely expected outcome and the lame-duck base rate strongly favors one. Iran-war leverage fights, an unfinished deal, and recent r_
+- **Next Israeli government formed by December 6, 2026?**  
+  AI 0.07 (medium) vs market 0.17 → NO edge +0.025 after fees < 0.05  
+  _Eisenkot holds the mandate (expires Dec 6) and is close to a deal, but his bloc's stated target for swearing in the government is Monday Dec 7, which falls after the market cutoff of 11:59 PM ET Dec 6. Coalition deals with Bennett and UTJ a_
 - **Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?**  
   AI 0.04 (medium) vs market 0.31 → edge found  
   _Recent windows overlapping Nov 24–Dec 1 point to a pace of about 35–40 posts per day, or roughly 240–290 for the week. Reaching 340–359 would need about 50 per day, which would take a large burst in the last day and a half. I found no live _
@@ -63,27 +72,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Will Pedro Sánchez be the next Prime Minister of Spain?**  
   AI 0.13 (medium) vs market 0.12 → AI 0.13 vs market 0.12: agrees with market  
   _Spain votes on 29 November 2026, and nearly all polls show the PP ahead with a likely PP–Vox majority, which would make Feijóo the next PM. Sánchez would need a polling miss plus a successful investiture vote, and I assume a re-investiture _
-- **Will voter turnout be 70% or higher in the 2026 Spanish general election?**  
-  AI 0.17 (medium) vs market 0.59 → edge found  
-  _The official figure is votes cast over all registered voters, including Spaniards abroad, and was 66.59% in 2023. With a larger, low-turnout CERA roll, reaching 70% needs resident turnout of about 74–74.5%, versus a poll-based projection of_
-- **Will Alberto Núñez Feijóo be the next Prime Minister of Spain?**  
-  AI 0.73 (medium) vs market 0.88 → NO edge +0.040 after fees < 0.05  
-  _Spain votes on 29 Nov 2026 and most polls show the PP ahead, with PP plus Vox at about 187–195 seats against the 176 needed. Feijóo would almost certainly need Vox's support, and the 2023 polls overstated the right, so a Sánchez comeback is_
-- **Will PP win the most seats in the 2026 Spanish general election?**  
-  AI 0.82 (medium) vs market 0.73 → AI 0.82 vs market 0.73: agrees with market  
-  _The election is today and no results are in. Most private polls give PP a lead of several points and a seat advantage, while the CIS and a near-tie 40dB poll leave a real chance PSOE finishes first. I estimate PP wins the most seats at abou_
 
 ## Activity log (latest 40)
 
 ```
-2026-11-30T18:18:40+00:00  === run start (paper mode) cash $6.75, 5 open ===
-2026-11-30T18:18:44+00:00  [scan] 30 markets pass filters, 26 not recently researched
-2026-11-30T18:18:44+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
-2026-11-30T18:48:46+00:00  === run start (paper mode) cash $6.75, 5 open ===
-2026-11-30T18:48:50+00:00  [scan] 32 markets pass filters, 28 not recently researched
-2026-11-30T18:48:50+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
-2026-11-30T19:18:52+00:00  === run start (paper mode) cash $6.75, 5 open ===
-2026-11-30T19:18:52+00:00  [settle] WON  +1.30  NO Will Elon Musk post 140-164 tweets from November 28 to Novem
 2026-11-30T19:18:55+00:00  [scan] 33 markets pass filters, 29 not recently researched
 2026-11-30T19:18:55+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
 2026-11-30T19:48:57+00:00  === run start (paper mode) cash $11.80, 4 open ===
@@ -116,4 +108,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-11-30T23:50:23+00:00  === run start (paper mode) cash $11.80, 4 open ===
 2026-11-30T23:50:27+00:00  [scan] 31 markets pass filters, 27 not recently researched
 2026-11-30T23:50:27+00:00  [budget] daily AI budget $1.00 reached (spent $0.97)
+2026-12-01T00:20:29+00:00  === run start (paper mode) cash $11.80, 4 open ===
+2026-12-01T00:20:34+00:00  [scan] 29 markets pass filters, 26 not recently researched
+2026-12-01T00:20:34+00:00  [research] Next Israeli government formed by December 6, 2026?
+2026-12-01T00:20:53+00:00  [decide] AI 0.07 (medium) vs market 0.17 -> skip: NO edge +0.025 after fees < 0.05
+2026-12-01T00:20:53+00:00  [research] Government shutdown by December 12?
+2026-12-01T00:21:11+00:00  [decide] AI 0.15 (medium) vs market 0.26 -> skip: NO edge +0.022 after fees < 0.05
+2026-12-01T00:21:11+00:00  [research] Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?
+2026-12-01T00:21:31+00:00  [decide] AI 0.17 (low) vs market 0.14 -> skip: AI confidence low: not trading on it
 ```
