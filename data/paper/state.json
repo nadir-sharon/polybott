@@ -3320,9 +3320,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-28T00:58:49+00:00  [decide] AI 0.40 (low) vs market 0.44 -> skip: AI confidence low: not trading on it",
-  "2026-11-28T00:58:49+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
-  "2026-11-28T01:28:51+00:00  === run start (paper mode) cash $16.23, 2 open ===",
   "2026-11-28T01:28:55+00:00  [scan] 67 markets pass filters, 61 not recently researched",
   "2026-11-28T01:28:55+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
   "2026-11-28T01:58:57+00:00  === run start (paper mode) cash $16.23, 2 open ===",
@@ -4119,6 +4116,9 @@
   "2026-12-02T20:06:04+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-12-02T20:36:07+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-02T20:36:13+00:00  [scan] 38 markets pass filters, 33 not recently researched",
-  "2026-12-02T20:36:13+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
+  "2026-12-02T20:36:13+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
+  "2026-12-02T21:06:16+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-02T21:06:20+00:00  [scan] 34 markets pass filters, 32 not recently researched",
+  "2026-12-02T21:06:20+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
  ]
 }
