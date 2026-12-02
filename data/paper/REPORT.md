@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-02T00:29:47+00:00 UTC_
+_Updated 2026-12-02T01:00:10+00:00 UTC_
 
 ## Scoreboard
 
@@ -10,8 +10,8 @@ _Updated 2026-12-02T00:29:47+00:00 UTC_
 | Cash now | $13.51 |
 | In open bets (at cost) | $8.51 (4 bets) |
 | Realized profit/loss | **$2.02** |
-| AI research spent | $29.07 |
-| Profit after AI costs | **-$27.05** |
+| AI research spent | $29.32 |
+| Profit after AI costs | **-$27.30** |
 | Settled bets | 5 (3 won, win rate 60%) |
 
 ## Is the AI better than the market?
@@ -44,6 +44,9 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?**  
+  AI 0.17 (low) vs market 0.41 → AI confidence low: not trading on it  
+  _Musk's recent rate of about 42 posts a day implies roughly 80–90 posts over the 48-hour window, which is above the 40–64 bracket. I couldn't find the live tracker count, so this rests on rate data and daily variance._
 - **US x Iran effective ceasefire continues through December 15, 2026?**  
   AI 0.33 (medium) vs market 0.58 → edge found  
   _The ceasefire is nominal, and the US struck Iranian soil (Qeshm Island) on Nov 2, Nov 6 and Nov 17 in 'defensive' strikes. Trump is signalling no interest in a deal, tanker attacks are rising, and a third carrier has arrived. A recent two-w_
@@ -71,18 +74,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Next Israeli government formed by December 6, 2026?**  
   AI 0.55 (medium) vs market 0.34 → YES edge +0.049 after fees < 0.05  
   _Eisenkot holds the mandate (expires Dec 6) and is pushing hard for a swearing-in this week. He has signed deals with Yisrael Beytenu and the Democrats but still lacks B'Yachad and UTJ, and the Knesset vote could slip to Dec 7 or later, outs_
-- **Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?**  
-  AI 0.03 (medium) vs market 0.27 → edge found  
-  _Musk's recent pace is about 35–45 tracked posts a day, so a 48-hour window should land near 70–100. The 140–164 range would need roughly 70–82 posts a day, about double his usual rate. I couldn't find the live count for this window._
 
 ## Activity log (latest 40)
 
 ```
-2026-12-01T19:57:26+00:00  === run start (paper mode) cash $16.85, 2 open ===
-2026-12-01T19:57:29+00:00  [scan] 34 markets pass filters, 30 not recently researched
-2026-12-01T19:57:29+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
-2026-12-01T20:27:31+00:00  === run start (paper mode) cash $16.85, 2 open ===
-2026-12-01T20:27:34+00:00  [scan] 34 markets pass filters, 30 not recently researched
 2026-12-01T20:27:34+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
 2026-12-01T20:57:36+00:00  === run start (paper mode) cash $16.85, 2 open ===
 2026-12-01T20:57:39+00:00  [scan] 33 markets pass filters, 29 not recently researched
@@ -118,4 +113,9 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-02T00:29:29+00:00  [research] US x Iran effective ceasefire continues through December 15, 2026?
 2026-12-02T00:29:47+00:00  [decide] AI 0.33 (medium) vs market 0.58 -> TRADE NO: edge found
 2026-12-02T00:29:47+00:00  [order] PAPER BUY NO 5.05 sh @ 0.420 = $2.18  (edge +0.072)  US x Iran effective ceasefire continues through December 15,
+2026-12-02T00:59:49+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-02T00:59:54+00:00  [scan] 27 markets pass filters, 23 not recently researched
+2026-12-02T00:59:54+00:00  [research] Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?
+2026-12-02T01:00:10+00:00  [decide] AI 0.17 (low) vs market 0.41 -> skip: AI confidence low: not trading on it
+2026-12-02T01:00:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 ```
