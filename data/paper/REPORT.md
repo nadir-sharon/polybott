@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-02T22:37:07+00:00 UTC_
+_Updated 2026-12-02T23:07:15+00:00 UTC_
 
 ## Scoreboard
 
@@ -19,9 +19,9 @@ _Updated 2026-12-02T22:37:07+00:00 UTC_
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **111**
-- AI Brier: **0.190**
-- Market Brier: **0.172**
+- Resolved forecasts: **116**
+- AI Brier: **0.184**
+- Market Brier: **0.166**
 
 ## Open bets
 
@@ -78,9 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-02T17:04:53+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
-2026-12-02T17:34:55+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-02T17:34:59+00:00  [scan] 30 markets pass filters, 26 not recently researched
 2026-12-02T17:34:59+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 2026-12-02T17:35:18+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-02T17:35:23+00:00  [scan] 30 markets pass filters, 26 not recently researched
@@ -118,4 +115,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-02T22:37:02+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-02T22:37:07+00:00  [scan] 39 markets pass filters, 33 not recently researched
 2026-12-02T22:37:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
+2026-12-02T23:07:10+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-02T23:07:15+00:00  [scan] 34 markets pass filters, 31 not recently researched
+2026-12-02T23:07:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 ```
