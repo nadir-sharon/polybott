@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-02T05:01:23+00:00 UTC_
+_Updated 2026-12-02T05:31:29+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,9 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-02T00:28:59+00:00  [research] Next Israeli government formed by December 6, 2026?
-2026-12-02T00:29:15+00:00  [decide] AI 0.66 (medium) vs market 0.21 -> TRADE YES: edge found
-2026-12-02T00:29:15+00:00  [order] PAPER BUY YES 5.05 sh @ 0.220 = $1.15  (edge +0.139)  Next Israeli government formed by December 6, 2026?
 2026-12-02T00:29:15+00:00  [research] Government shutdown by December 12?
 2026-12-02T00:29:29+00:00  [decide] AI 0.14 (medium) vs market 0.20 -> skip: AI 0.14 vs market 0.20: agrees with market
 2026-12-02T00:29:29+00:00  [research] US x Iran effective ceasefire continues through December 15, 2026?
@@ -118,4 +115,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-02T05:01:19+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-02T05:01:23+00:00  [scan] 22 markets pass filters, 17 not recently researched
 2026-12-02T05:01:23+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
+2026-12-02T05:31:25+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-02T05:31:29+00:00  [scan] 32 markets pass filters, 28 not recently researched
+2026-12-02T05:31:29+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 ```
