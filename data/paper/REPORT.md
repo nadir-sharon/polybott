@@ -1,17 +1,17 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-01T23:58:53+00:00 UTC_
+_Updated 2026-12-02T00:29:47+00:00 UTC_
 
 ## Scoreboard
 
 | | |
 |---|---|
 | Starting bankroll | $20.00 |
-| Cash now | $16.85 |
-| In open bets (at cost) | $5.17 (2 bets) |
+| Cash now | $13.51 |
+| In open bets (at cost) | $8.51 (4 bets) |
 | Realized profit/loss | **$2.02** |
-| AI research spent | $28.28 |
-| Profit after AI costs | **-$26.26** |
+| AI research spent | $29.07 |
+| Profit after AI costs | **-$27.05** |
 | Settled bets | 5 (3 won, win rate 60%) |
 
 ## Is the AI better than the market?
@@ -27,6 +27,8 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 | Opened | Side | Cost | Price | AI / market | Ends | Market |
 |---|---|---|---|---|---|---|
+| 2026-12-02T00:29 | NO | $2.18 | 0.42 | 0.33 / 0.58 | 2026-12-15 | [US x Iran effective ceasefire continues through December 15, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130) |
+| 2026-12-02T00:29 | YES | $1.15 | 0.22 | 0.66 / 0.21 | 2026-12-07 | [Next Israeli government formed by December 6, 2026?](https://polymarket.com/event/next-israeli-government-formed-by) |
 | 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
 | 2026-11-18T00:20 | NO | $3.04 | 0.59 | 0.07 / 0.41 | 2026-11-22 | [US x Iran Effective Ceasefire by November 22?](https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108) |
 
@@ -42,6 +44,15 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 
 ## Latest AI research (10)
 
+- **US x Iran effective ceasefire continues through December 15, 2026?**  
+  AI 0.33 (medium) vs market 0.58 → edge found  
+  _The ceasefire is nominal, and the US struck Iranian soil (Qeshm Island) on Nov 2, Nov 6 and Nov 17 in 'defensive' strikes. Trump is signalling no interest in a deal, tanker attacks are rising, and a third carrier has arrived. A recent two-w_
+- **Government shutdown by December 12?**  
+  AI 0.14 (medium) vs market 0.20 → AI 0.14 vs market 0.20: agrees with market  
+  _Funding expires end of Dec 11, so a lapse would begin Dec 12, inside the window. Bipartisan Senate negotiators reported on Dec 1 that they were closing in on a CR into early next year with Iran-war funding limits. The remaining risk is Iran_
+- **Next Israeli government formed by December 6, 2026?**  
+  AI 0.66 (medium) vs market 0.21 → edge found  
+  _Eisenkot has signed deals with all four "change bloc" parties, and Ra'am says it will back his government. He is expected to tell Herzog on Dec 2 that he has formed a government, and his camp is targeting a swearing-in around Dec 3–4. The m_
 - **Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?**  
   AI 0.17 (medium) vs market 0.26 → AI 0.17 vs market 0.26: agrees with market  
   _Musk's recent pace is about 40 or more posts a day, with a spike around Nov 29, so a 48-hour total near 80–90 is most likely. The 40–64 bucket needs a quiet stretch below about 32 a day, which is possible but unlikely._
@@ -63,29 +74,10 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 - **Will Elon Musk post 140-164 tweets from November 28 to November 30, 2026?**  
   AI 0.03 (medium) vs market 0.27 → edge found  
   _Musk's recent pace is about 35–45 tracked posts a day, so a 48-hour window should land near 70–100. The 140–164 range would need roughly 70–82 posts a day, about double his usual rate. I couldn't find the live count for this window._
-- **Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?**  
-  AI 0.12 (low) vs market 0.12 → AI confidence low: not trading on it  
-  _I found no live count for the Nov 24–Dec 1 window. Recent weekly totals were about 250–285 and the November average is about 34–40 posts a day. The 300–319 bracket needs roughly 43–46 a day, so it is possible but unlikely._
-- **Will Elon Musk post 240-259 tweets from November 24 to December 1, 2026?**  
-  AI 0.30 (low) vs market 0.12 → AI confidence low: not trading on it  
-  _I couldn't find a live tracker count for this window. Estimates from the November pace (about 35–40 a day, with a Thanksgiving-week slowdown) center the weekly total near 250–260, so the 240–259 bucket is plausible but far from certain._
-- **Will PSOE win the most seats in the 2026 Spanish general election?**  
-  AI 0.20 (medium) vs market 0.27 → AI 0.20 vs market 0.27: agrees with market  
-  _The election is today, and no results were available. Nearly all polls show the PP ahead of PSOE by about 2–3 points and 10–15 seats. PSOE was closing the gap, and polls overstated the PP in 2023, so an upset is plausible but not the base c_
 
 ## Activity log (latest 40)
 
 ```
-2026-12-01T18:27:09+00:00  === run start (paper mode) cash $11.80, 3 open ===
-2026-12-01T18:27:12+00:00  [scan] 29 markets pass filters, 26 not recently researched
-2026-12-01T18:27:12+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
-2026-12-01T18:57:14+00:00  === run start (paper mode) cash $11.80, 3 open ===
-2026-12-01T18:57:18+00:00  [scan] 33 markets pass filters, 29 not recently researched
-2026-12-01T18:57:18+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
-2026-12-01T19:27:19+00:00  === run start (paper mode) cash $11.80, 3 open ===
-2026-12-01T19:27:20+00:00  [settle] WON  +1.46  NO Will Elon Musk post 340-359 tweets from November 24 to Decem
-2026-12-01T19:27:24+00:00  [scan] 31 markets pass filters, 27 not recently researched
-2026-12-01T19:27:24+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
 2026-12-01T19:57:26+00:00  === run start (paper mode) cash $16.85, 2 open ===
 2026-12-01T19:57:29+00:00  [scan] 34 markets pass filters, 30 not recently researched
 2026-12-01T19:57:29+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
@@ -116,4 +108,14 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-01T23:58:48+00:00  === run start (paper mode) cash $16.85, 2 open ===
 2026-12-01T23:58:53+00:00  [scan] 30 markets pass filters, 26 not recently researched
 2026-12-01T23:58:53+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)
+2026-12-02T00:28:55+00:00  === run start (paper mode) cash $16.85, 2 open ===
+2026-12-02T00:28:59+00:00  [scan] 28 markets pass filters, 27 not recently researched
+2026-12-02T00:28:59+00:00  [research] Next Israeli government formed by December 6, 2026?
+2026-12-02T00:29:15+00:00  [decide] AI 0.66 (medium) vs market 0.21 -> TRADE YES: edge found
+2026-12-02T00:29:15+00:00  [order] PAPER BUY YES 5.05 sh @ 0.220 = $1.15  (edge +0.139)  Next Israeli government formed by December 6, 2026?
+2026-12-02T00:29:15+00:00  [research] Government shutdown by December 12?
+2026-12-02T00:29:29+00:00  [decide] AI 0.14 (medium) vs market 0.20 -> skip: AI 0.14 vs market 0.20: agrees with market
+2026-12-02T00:29:29+00:00  [research] US x Iran effective ceasefire continues through December 15, 2026?
+2026-12-02T00:29:47+00:00  [decide] AI 0.33 (medium) vs market 0.58 -> TRADE NO: edge found
+2026-12-02T00:29:47+00:00  [order] PAPER BUY NO 5.05 sh @ 0.420 = $2.18  (edge +0.072)  US x Iran effective ceasefire continues through December 15,
 ```
