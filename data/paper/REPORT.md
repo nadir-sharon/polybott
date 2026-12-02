@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-02T06:31:40+00:00 UTC_
+_Updated 2026-12-02T07:01:47+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,9 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-02T00:59:54+00:00  [scan] 27 markets pass filters, 23 not recently researched
-2026-12-02T00:59:54+00:00  [research] Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?
-2026-12-02T01:00:10+00:00  [decide] AI 0.17 (low) vs market 0.41 -> skip: AI confidence low: not trading on it
 2026-12-02T01:00:10+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 2026-12-02T01:30:12+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-02T01:30:17+00:00  [scan] 28 markets pass filters, 23 not recently researched
@@ -118,4 +115,7 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-02T06:31:37+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-02T06:31:40+00:00  [scan] 29 markets pass filters, 24 not recently researched
 2026-12-02T06:31:40+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
+2026-12-02T07:01:42+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-02T07:01:47+00:00  [scan] 23 markets pass filters, 18 not recently researched
+2026-12-02T07:01:47+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 ```
