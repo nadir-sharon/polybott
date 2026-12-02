@@ -3190,7 +3190,8 @@
    "cost": 0.1132,
    "decision": "AI 0.17 vs market 0.26: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026"
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-12-02T00:29:15+00:00",
@@ -3274,7 +3275,8 @@
    "cost": 0.2503,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026"
+   "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026",
+   "yes_payout": 0.0
   }
  ],
  "ai_spend": {
@@ -3318,9 +3320,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-27T22:57:17+00:00  [budget] daily AI budget $1.00 reached (spent $0.90)",
-  "2026-11-27T23:27:19+00:00  === run start (paper mode) cash $16.23, 2 open ===",
-  "2026-11-27T23:27:23+00:00  [scan] 64 markets pass filters, 60 not recently researched",
   "2026-11-27T23:27:23+00:00  [budget] daily AI budget $1.00 reached (spent $0.90)",
   "2026-11-27T23:57:24+00:00  === run start (paper mode) cash $16.23, 2 open ===",
   "2026-11-27T23:57:29+00:00  [scan] 67 markets pass filters, 63 not recently researched",
@@ -4117,6 +4116,9 @@
   "2026-12-02T17:34:59+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-12-02T17:35:18+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-02T17:35:23+00:00  [scan] 30 markets pass filters, 26 not recently researched",
-  "2026-12-02T17:35:23+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
+  "2026-12-02T17:35:23+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
+  "2026-12-02T18:05:25+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-02T18:05:29+00:00  [scan] 39 markets pass filters, 34 not recently researched",
+  "2026-12-02T18:05:29+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
  ]
 }
