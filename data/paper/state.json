@@ -3320,9 +3320,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-28T00:27:35+00:00  [research] Will Chiang Wan-an win the next Taipei Mayor election?",
-  "2026-11-28T00:27:54+00:00  [decide] AI 0.57 (low) vs market 0.56 -> skip: AI confidence low: not trading on it",
-  "2026-11-28T00:27:54+00:00  [research] Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
   "2026-11-28T00:28:07+00:00  [decide] AI 0.08 (medium) vs market 0.12 -> skip: AI 0.08 vs market 0.12: agrees with market",
   "2026-11-28T00:28:07+00:00  [research] Will Puma Shen win the 2026 Taipei Mayoral Election by 8% or more?",
   "2026-11-28T00:28:23+00:00  [decide] AI 0.07 (medium) vs market 0.13 -> skip: AI 0.07 vs market 0.13: agrees with market",
@@ -4119,6 +4116,9 @@
   "2026-12-02T18:35:37+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-12-02T19:05:42+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-02T19:05:46+00:00  [scan] 41 markets pass filters, 36 not recently researched",
-  "2026-12-02T19:05:46+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
+  "2026-12-02T19:05:46+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
+  "2026-12-02T19:35:50+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-02T19:35:56+00:00  [scan] 40 markets pass filters, 36 not recently researched",
+  "2026-12-02T19:35:56+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)"
  ]
 }
