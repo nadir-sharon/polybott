@@ -3325,14 +3325,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-28T23:35:11+00:00  === run start (paper mode) cash $16.23, 2 open ===",
-  "2026-11-28T23:35:15+00:00  [scan] 43 markets pass filters, 40 not recently researched",
-  "2026-11-28T23:35:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.09)",
-  "2026-11-29T00:05:17+00:00  === run start (paper mode) cash $16.23, 2 open ===",
-  "2026-11-29T00:05:20+00:00  [scan] 45 markets pass filters, 42 not recently researched",
-  "2026-11-29T00:05:20+00:00  [research] Will PP win the most seats in the 2026 Spanish general election?",
-  "2026-11-29T00:05:33+00:00  [decide] AI 0.82 (medium) vs market 0.73 -> skip: AI 0.82 vs market 0.73: agrees with market",
-  "2026-11-29T00:05:33+00:00  [research] Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
   "2026-11-29T00:05:50+00:00  [decide] AI 0.73 (medium) vs market 0.88 -> skip: NO edge +0.040 after fees < 0.05",
   "2026-11-29T00:05:50+00:00  [research] Will voter turnout be 70% or higher in the 2026 Spanish general election?",
   "2026-11-29T00:06:16+00:00  [decide] AI 0.17 (medium) vs market 0.59 -> TRADE NO: edge found",
@@ -4124,6 +4116,14 @@
   "2026-12-03T07:09:50+00:00  [research] Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
   "2026-12-03T07:09:50+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheNcwDTF9xbKcLh68MeR'}",
   "2026-12-03T07:09:50+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?",
-  "2026-12-03T07:09:50+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheNcwXo7JG7ZNXko6UPQ'}"
+  "2026-12-03T07:09:50+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheNcwXo7JG7ZNXko6UPQ'}",
+  "2026-12-03T07:39:52+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-03T07:39:57+00:00  [scan] 36 markets pass filters, 32 not recently researched",
+  "2026-12-03T07:39:57+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-03T07:39:58+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheQvE1hQL23mN4huM3t8'}",
+  "2026-12-03T07:39:58+00:00  [research] Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
+  "2026-12-03T07:39:58+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheQvERVnWNP73iW9R4Be'}",
+  "2026-12-03T07:39:58+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?",
+  "2026-12-03T07:39:58+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheQvEkMTA3TNhbBgAect'}"
  ]
 }
