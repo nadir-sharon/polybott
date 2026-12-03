@@ -3325,14 +3325,6 @@
  },
  "halted": null,
  "log": [
-  "2026-11-29T16:10:45+00:00  [scan] 44 markets pass filters, 40 not recently researched",
-  "2026-11-29T16:10:45+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
-  "2026-11-29T16:40:46+00:00  === run start (paper mode) cash $14.10, 3 open ===",
-  "2026-11-29T16:40:49+00:00  [scan] 44 markets pass filters, 40 not recently researched",
-  "2026-11-29T16:40:49+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
-  "2026-11-29T17:10:51+00:00  === run start (paper mode) cash $14.10, 3 open ===",
-  "2026-11-29T17:10:54+00:00  [scan] 23 markets pass filters, 21 not recently researched",
-  "2026-11-29T17:10:54+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
   "2026-11-29T17:40:56+00:00  === run start (paper mode) cash $14.10, 3 open ===",
   "2026-11-29T17:40:59+00:00  [scan] 28 markets pass filters, 26 not recently researched",
   "2026-11-29T17:40:59+00:00  [budget] daily AI budget $1.00 reached (spent $1.06)",
@@ -4124,6 +4116,14 @@
   "2026-12-03T13:42:24+00:00  [research] Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
   "2026-12-03T13:42:24+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChetZDQQbrKkfaYpS7L1C'}",
   "2026-12-03T13:42:24+00:00  [research] Government shutdown by December 12?",
-  "2026-12-03T13:42:24+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChetZDiGG2fFd73DsRP4b'}"
+  "2026-12-03T13:42:24+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChetZDiGG2fFd73DsRP4b'}",
+  "2026-12-03T14:12:26+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-03T14:12:30+00:00  [scan] 36 markets pass filters, 33 not recently researched",
+  "2026-12-03T14:12:30+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-03T14:12:31+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChevrQCziFNcD4wzJhPS8'}",
+  "2026-12-03T14:12:31+00:00  [research] Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
+  "2026-12-03T14:12:31+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChevrQapwoUJ1bfmHtCQf'}",
+  "2026-12-03T14:12:31+00:00  [research] Government shutdown by December 12?",
+  "2026-12-03T14:12:31+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChevrQvASpWFoYKU2vsck'}"
  ]
 }
