@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-03T01:37:55+00:00 UTC_
+_Updated 2026-12-03T02:08:03+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-02T22:37:07+00:00  [scan] 39 markets pass filters, 33 not recently researched
-2026-12-02T22:37:07+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
-2026-12-02T23:07:10+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-02T23:07:15+00:00  [scan] 34 markets pass filters, 31 not recently researched
-2026-12-02T23:07:15+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
-2026-12-02T23:37:17+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-02T23:37:22+00:00  [scan] 26 markets pass filters, 23 not recently researched
-2026-12-02T23:37:22+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)
 2026-12-03T00:07:24+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-03T00:07:29+00:00  [scan] 33 markets pass filters, 28 not recently researched
 2026-12-03T00:07:29+00:00  [research] Israel x Iran ceasefire continues through December 15?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-03T01:37:55+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdwJunDheWDN3Z5FxdMH'}
 2026-12-03T01:37:55+00:00  [research] Government shutdown by December 12?
 2026-12-03T01:37:55+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdwJv7ZQ1zSpiEcufb9V'}
+2026-12-03T02:07:57+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-03T02:08:02+00:00  [scan] 38 markets pass filters, 35 not recently researched
+2026-12-03T02:08:02+00:00  [research] Israel x Iran ceasefire continues through December 15?
+2026-12-03T02:08:03+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdycCL5UP7R2D6QFNq1D'}
+2026-12-03T02:08:03+00:00  [research] Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?
+2026-12-03T02:08:03+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdycCoNAQRxusa1gZhdJ'}
+2026-12-03T02:08:03+00:00  [research] Government shutdown by December 12?
+2026-12-03T02:08:03+00:00  [research] failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdycD9gzToYEkJDcFHhQ'}
 ```
