@@ -2682,7 +2682,8 @@
    "cost": 0.1471,
    "decision": "AI 0.10 vs market 0.13: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870"
+   "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-26T00:40:42+00:00",
@@ -2879,7 +2880,8 @@
    "cost": 0.3083,
    "decision": "AI 0.07 vs market 0.13: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870"
+   "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-28T00:58:49+00:00",
@@ -3326,14 +3328,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-01T20:27:31+00:00  === run start (paper mode) cash $16.85, 2 open ===",
-  "2026-12-01T20:27:34+00:00  [scan] 34 markets pass filters, 30 not recently researched",
-  "2026-12-01T20:27:34+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T20:57:36+00:00  === run start (paper mode) cash $16.85, 2 open ===",
-  "2026-12-01T20:57:39+00:00  [scan] 33 markets pass filters, 29 not recently researched",
-  "2026-12-01T20:57:39+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T21:27:41+00:00  === run start (paper mode) cash $16.85, 2 open ===",
-  "2026-12-01T21:27:45+00:00  [scan] 32 markets pass filters, 28 not recently researched",
   "2026-12-01T21:27:45+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T21:28:13+00:00  === run start (paper mode) cash $16.85, 2 open ===",
   "2026-12-01T21:28:18+00:00  [scan] 34 markets pass filters, 30 not recently researched",
@@ -4125,6 +4119,14 @@
   "2026-12-04T10:19:15+00:00  [research] Government shutdown by December 12?",
   "2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWse4vvmgZPHCTbUwCb, path: /v1/messages, type: authentication_error)",
   "2026-12-04T10:19:15+00:00  [research] Netanyahu out by December 13, 2026?",
-  "2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWsePmWf4koqtd4YCwm, path: /v1/messages, type: authentication_error)"
+  "2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWsePmWf4koqtd4YCwm, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T10:49:18+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-04T10:49:23+00:00  [scan] 26 markets pass filters, 23 not recently researched",
+  "2026-12-04T10:49:23+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?",
+  "2026-12-04T10:49:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgZAxLVChUCWoCbBXfk9, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T10:49:24+00:00  [research] Government shutdown by December 12?",
+  "2026-12-04T10:49:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgZAxm2QUWU5igebeKYm, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T10:49:24+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-04T10:49:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgZAy6Ntu5KFx8CPryYX, path: /v1/messages, type: authentication_error)"
  ]
 }
