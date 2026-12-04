@@ -3326,14 +3326,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-01T16:26:48+00:00  [scan] 32 markets pass filters, 29 not recently researched",
-  "2026-12-01T16:26:48+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T16:56:49+00:00  === run start (paper mode) cash $11.80, 3 open ===",
-  "2026-12-01T16:56:53+00:00  [scan] 26 markets pass filters, 24 not recently researched",
-  "2026-12-01T16:56:53+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T17:26:56+00:00  === run start (paper mode) cash $11.80, 3 open ===",
-  "2026-12-01T17:27:00+00:00  [scan] 33 markets pass filters, 29 not recently researched",
-  "2026-12-01T17:27:00+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T17:57:02+00:00  === run start (paper mode) cash $11.80, 3 open ===",
   "2026-12-01T17:57:06+00:00  [scan] 34 markets pass filters, 30 not recently researched",
   "2026-12-01T17:57:06+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
@@ -4125,6 +4117,14 @@
   "2026-12-04T09:18:34+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?",
   "2026-12-04T09:18:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgSFDWbCuudLU5FSHo2K, path: /v1/messages, type: authentication_error)",
   "2026-12-04T09:18:34+00:00  [research] Netanyahu out by December 13, 2026?",
-  "2026-12-04T09:18:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgSFDoCuu66i53MFTV6j, path: /v1/messages, type: authentication_error)"
+  "2026-12-04T09:18:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgSFDoCuu66i53MFTV6j, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T09:48:36+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-04T09:48:41+00:00  [scan] 29 markets pass filters, 26 not recently researched",
+  "2026-12-04T09:48:41+00:00  [research] Government shutdown by December 12?",
+  "2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYSoFutHy6gBpvrPcN, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T09:48:41+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?",
+  "2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYTBZjFtnxyuW3G1He, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T09:48:41+00:00  [research] Netanyahu out by December 13, 2026?",
+  "2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYTWuk9YM5rDQZLJYW, path: /v1/messages, type: authentication_error)"
  ]
 }

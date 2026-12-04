@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-04T09:18:34+00:00 UTC_
+_Updated 2026-12-04T09:48:41+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-04T07:18:01+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-04T07:18:06+00:00  [scan] 27 markets pass filters, 25 not recently researched
-2026-12-04T07:18:06+00:00  [research] Israel x Iran ceasefire continues through December 15?
-2026-12-04T07:18:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4SzMd5VuNSokEHP1U, path: /v1/messages, type: authentication_error)
-2026-12-04T07:18:06+00:00  [research] Government shutdown by December 12?
-2026-12-04T07:18:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4TPuXr992Qo2GRJ6d, path: /v1/messages, type: authentication_error)
-2026-12-04T07:18:07+00:00  [research] Will Spirit Win the PGL Major Singapore 2026?
-2026-12-04T07:18:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4ThWR8SnWcgrf1yMB, path: /v1/messages, type: authentication_error)
 2026-12-04T07:48:09+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-04T07:48:13+00:00  [scan] 29 markets pass filters, 26 not recently researched
 2026-12-04T07:48:13+00:00  [research] Israel x Iran ceasefire continues through December 15?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-04T09:18:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgSFDWbCuudLU5FSHo2K, path: /v1/messages, type: authentication_error)
 2026-12-04T09:18:34+00:00  [research] Netanyahu out by December 13, 2026?
 2026-12-04T09:18:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgSFDoCuu66i53MFTV6j, path: /v1/messages, type: authentication_error)
+2026-12-04T09:48:36+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-04T09:48:41+00:00  [scan] 29 markets pass filters, 26 not recently researched
+2026-12-04T09:48:41+00:00  [research] Government shutdown by December 12?
+2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYSoFutHy6gBpvrPcN, path: /v1/messages, type: authentication_error)
+2026-12-04T09:48:41+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?
+2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYTBZjFtnxyuW3G1He, path: /v1/messages, type: authentication_error)
+2026-12-04T09:48:41+00:00  [research] Netanyahu out by December 13, 2026?
+2026-12-04T09:48:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgUYTWuk9YM5rDQZLJYW, path: /v1/messages, type: authentication_error)
 ```
