@@ -3326,14 +3326,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-01T11:25:14+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T11:55:16+00:00  === run start (paper mode) cash $11.80, 3 open ===",
-  "2026-12-01T11:55:21+00:00  [scan] 31 markets pass filters, 27 not recently researched",
-  "2026-12-01T11:55:21+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T12:25:24+00:00  === run start (paper mode) cash $11.80, 3 open ===",
-  "2026-12-01T12:25:29+00:00  [scan] 37 markets pass filters, 33 not recently researched",
-  "2026-12-01T12:25:29+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T12:55:32+00:00  === run start (paper mode) cash $11.80, 3 open ===",
   "2026-12-01T12:55:37+00:00  [scan] 30 markets pass filters, 27 not recently researched",
   "2026-12-01T12:55:37+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T13:25:39+00:00  === run start (paper mode) cash $11.80, 3 open ===",
@@ -4125,6 +4117,14 @@
   "2026-12-04T07:18:06+00:00  [research] Government shutdown by December 12?",
   "2026-12-04T07:18:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4TPuXr992Qo2GRJ6d, path: /v1/messages, type: authentication_error)",
   "2026-12-04T07:18:07+00:00  [research] Will Spirit Win the PGL Major Singapore 2026?",
-  "2026-12-04T07:18:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4ThWR8SnWcgrf1yMB, path: /v1/messages, type: authentication_error)"
+  "2026-12-04T07:18:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgH4ThWR8SnWcgrf1yMB, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T07:48:09+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-04T07:48:13+00:00  [scan] 29 markets pass filters, 26 not recently researched",
+  "2026-12-04T07:48:13+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-04T07:48:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgKMfA3UxvtsUGfWvfzP, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T07:48:14+00:00  [research] Government shutdown by December 12?",
+  "2026-12-04T07:48:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgKMfa6d4FSTF7VKjxY8, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T07:48:14+00:00  [research] Will Spirit Win the PGL Major Singapore 2026?",
+  "2026-12-04T07:48:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgKMfsTDF2UwfvHKsPW5, path: /v1/messages, type: authentication_error)"
  ]
 }
