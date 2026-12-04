@@ -3325,14 +3325,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-01T01:52:30+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T02:22:32+00:00  === run start (paper mode) cash $11.80, 4 open ===",
-  "2026-12-01T02:22:37+00:00  [scan] 24 markets pass filters, 18 not recently researched",
-  "2026-12-01T02:22:37+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T02:52:40+00:00  === run start (paper mode) cash $11.80, 4 open ===",
-  "2026-12-01T02:52:44+00:00  [scan] 24 markets pass filters, 19 not recently researched",
-  "2026-12-01T02:52:44+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
-  "2026-12-01T03:22:46+00:00  === run start (paper mode) cash $11.80, 4 open ===",
   "2026-12-01T03:22:51+00:00  [scan] 14 markets pass filters, 9 not recently researched",
   "2026-12-01T03:22:51+00:00  [budget] daily AI budget $1.00 reached (spent $0.95)",
   "2026-12-01T03:52:53+00:00  === run start (paper mode) cash $11.80, 4 open ===",
@@ -4124,6 +4116,14 @@
   "2026-12-04T03:46:54+00:00  [research] Israel x Iran ceasefire continues through December 15?",
   "2026-12-04T03:46:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChfzxHHAxGf8pCLiPMbZL, path: /v1/messages, type: authentication_error)",
   "2026-12-04T03:46:54+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
-  "2026-12-04T03:46:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChfzxHbGStcTJe5JEooiy, path: /v1/messages, type: authentication_error)"
+  "2026-12-04T03:46:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChfzxHbGStcTJe5JEooiy, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T04:16:56+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-04T04:17:00+00:00  [scan] 31 markets pass filters, 28 not recently researched",
+  "2026-12-04T04:17:00+00:00  [research] Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
+  "2026-12-04T04:17:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg3FVrAiYeduPdqctDS3, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T04:17:01+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-04T04:17:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg3FWEVHVK9SdM61Vnhf, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T04:17:01+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
+  "2026-12-04T04:17:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg3FWXrNU5Ro569Ucd3L, path: /v1/messages, type: authentication_error)"
  ]
 }
