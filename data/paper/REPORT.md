@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-04T12:19:47+00:00 UTC_
+_Updated 2026-12-04T12:49:56+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-04T10:19:10+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-04T10:19:14+00:00  [scan] 26 markets pass filters, 23 not recently researched
-2026-12-04T10:19:14+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?
-2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWsddsrWJ1WbJtQKbon, path: /v1/messages, type: authentication_error)
-2026-12-04T10:19:15+00:00  [research] Government shutdown by December 12?
-2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWse4vvmgZPHCTbUwCb, path: /v1/messages, type: authentication_error)
-2026-12-04T10:19:15+00:00  [research] Netanyahu out by December 13, 2026?
-2026-12-04T10:19:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgWsePmWf4koqtd4YCwm, path: /v1/messages, type: authentication_error)
 2026-12-04T10:49:18+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-04T10:49:23+00:00  [scan] 26 markets pass filters, 23 not recently researched
 2026-12-04T10:49:23+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-04T12:19:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chgg4kDNgrdGtqvPCrYjq, path: /v1/messages, type: authentication_error)
 2026-12-04T12:19:47+00:00  [research] Israel x Iran ceasefire continues through December 15?
 2026-12-04T12:19:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chgg4kZDAEnkXA5M65hxL, path: /v1/messages, type: authentication_error)
+2026-12-04T12:49:50+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-04T12:49:54+00:00  [scan] 26 markets pass filters, 24 not recently researched
+2026-12-04T12:49:54+00:00  [research] Government shutdown by December 12?
+2026-12-04T12:49:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgiN2uBDGHfhpBgyoDwz, path: /v1/messages, type: authentication_error)
+2026-12-04T12:49:56+00:00  [research] Will MOUZ Win the PGL Major Singapore 2026?
+2026-12-04T12:49:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgiN3LDw5BZx8UziA6RT, path: /v1/messages, type: authentication_error)
+2026-12-04T12:49:56+00:00  [research] Israel x Iran ceasefire continues through December 15?
+2026-12-04T12:49:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChgiN3fZDkFgL5CxLVuyR, path: /v1/messages, type: authentication_error)
 ```
