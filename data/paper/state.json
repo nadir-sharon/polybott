@@ -3328,14 +3328,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-02T15:34:34+00:00  [scan] 40 markets pass filters, 35 not recently researched",
-  "2026-12-02T15:34:34+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-12-02T16:04:36+00:00  === run start (paper mode) cash $13.51, 4 open ===",
-  "2026-12-02T16:04:41+00:00  [scan] 43 markets pass filters, 38 not recently researched",
-  "2026-12-02T16:04:41+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
-  "2026-12-02T16:34:43+00:00  === run start (paper mode) cash $13.51, 4 open ===",
-  "2026-12-02T16:34:47+00:00  [scan] 40 markets pass filters, 35 not recently researched",
-  "2026-12-02T16:34:47+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
   "2026-12-02T17:04:49+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-02T17:04:53+00:00  [scan] 36 markets pass filters, 32 not recently researched",
   "2026-12-02T17:04:53+00:00  [budget] daily AI budget $1.00 reached (spent $1.04)",
@@ -4127,6 +4119,14 @@
   "2026-12-04T18:21:55+00:00  [research] Government shutdown by December 12?",
   "2026-12-04T18:21:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chh9gMRorY4z5pcqADMwU, path: /v1/messages, type: authentication_error)",
   "2026-12-04T18:21:55+00:00  [research] Will Elon Musk post 65-89 tweets from December 3 to December 5, 2026?",
-  "2026-12-04T18:21:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chh9gMsc5z7UkwMo9wQ9D, path: /v1/messages, type: authentication_error)"
+  "2026-12-04T18:21:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chh9gMsc5z7UkwMo9wQ9D, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T18:51:57+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-04T18:52:02+00:00  [scan] 25 markets pass filters, 22 not recently researched",
+  "2026-12-04T18:52:02+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
+  "2026-12-04T18:52:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChhBygsZ6E83XJVUAtw6P, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T18:52:03+00:00  [research] Government shutdown by December 12?",
+  "2026-12-04T18:52:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChhByhQJRB9wTqYrn9p8j, path: /v1/messages, type: authentication_error)",
+  "2026-12-04T18:52:04+00:00  [research] Will Elon Musk post 65-89 tweets from December 3 to December 5, 2026?",
+  "2026-12-04T18:52:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChhByhnP2MfN6CumWAWg9, path: /v1/messages, type: authentication_error)"
  ]
 }
