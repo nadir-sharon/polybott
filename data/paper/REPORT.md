@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-06T13:05:54+00:00 UTC_
+_Updated 2026-12-06T13:36:00+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-06T11:34:58+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-06T11:35:01+00:00  [scan] 24 markets pass filters, 21 not recently researched
-2026-12-06T11:35:01+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
-2026-12-06T11:35:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkQGdEfduC63fVHTgUzc, path: /v1/messages, type: authentication_error)
-2026-12-06T11:35:02+00:00  [research] Government shutdown by December 12?
-2026-12-06T11:35:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkQGdeTpuLUhBsRAzKeT, path: /v1/messages, type: authentication_error)
-2026-12-06T11:35:02+00:00  [research] Will Elon Musk post 340-359 tweets from December 1 to December 8, 2026?
-2026-12-06T11:35:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkQGdy4nNjZvTLTMC8DX, path: /v1/messages, type: authentication_error)
 2026-12-06T12:05:04+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-06T12:05:08+00:00  [scan] 26 markets pass filters, 23 not recently researched
 2026-12-06T12:05:08+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-06T13:05:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkXCWQbfebuABpUHLtKt, path: /v1/messages, type: authentication_error)
 2026-12-06T13:05:54+00:00  [research] Will Elon Musk post 280-299 tweets from December 1 to December 8, 2026?
 2026-12-06T13:05:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkXCWkBwqh9fHD51B3xS, path: /v1/messages, type: authentication_error)
+2026-12-06T13:35:56+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-06T13:35:59+00:00  [scan] 25 markets pass filters, 22 not recently researched
+2026-12-06T13:35:59+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
+2026-12-06T13:36:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkZVePGcjPSCKDofzmKn, path: /v1/messages, type: authentication_error)
+2026-12-06T13:36:00+00:00  [research] Government shutdown by December 12?
+2026-12-06T13:36:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkZVepp7T86A1eZmYkv4, path: /v1/messages, type: authentication_error)
+2026-12-06T13:36:00+00:00  [research] Will Elon Musk post 280-299 tweets from December 1 to December 8, 2026?
+2026-12-06T13:36:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChkZVfB9ULdmY6vT4Jn1A, path: /v1/messages, type: authentication_error)
 ```
