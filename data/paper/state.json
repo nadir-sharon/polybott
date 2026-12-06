@@ -3329,14 +3329,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-04T04:47:24+00:00  === run start (paper mode) cash $13.51, 4 open ===",
-  "2026-12-04T04:47:29+00:00  [scan] 30 markets pass filters, 27 not recently researched",
-  "2026-12-04T04:47:29+00:00  [research] Will Elon Musk post 360-379 tweets from November 27 to December 4, 2026?",
-  "2026-12-04T04:47:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg5aJbmLhwgNXWBR1hnk, path: /v1/messages, type: authentication_error)",
-  "2026-12-04T04:47:30+00:00  [research] Israel x Iran ceasefire continues through December 15?",
-  "2026-12-04T04:47:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg5aJzLLBHECdQnNamMV, path: /v1/messages, type: authentication_error)",
-  "2026-12-04T04:47:30+00:00  [research] Will Spirit Win the PGL Major Singapore 2026?",
-  "2026-12-04T04:47:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chg5aKKRRrEY3JBfuizLK, path: /v1/messages, type: authentication_error)",
   "2026-12-04T05:17:32+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-04T05:17:37+00:00  [scan] 26 markets pass filters, 23 not recently researched",
   "2026-12-04T05:17:37+00:00  [research] Israel x Iran ceasefire continues through December 15?",
@@ -4128,6 +4120,14 @@
   "2026-12-06T02:02:35+00:00  [research] Israel x Iran ceasefire continues through December 15?",
   "2026-12-06T02:02:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjecjLDDz4cw17xF4c47, path: /v1/messages, type: authentication_error)",
   "2026-12-06T02:02:35+00:00  [research] Government shutdown by December 12?",
-  "2026-12-06T02:02:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjecjcq5BZuU3aibXUMx, path: /v1/messages, type: authentication_error)"
+  "2026-12-06T02:02:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjecjcq5BZuU3aibXUMx, path: /v1/messages, type: authentication_error)",
+  "2026-12-06T02:32:37+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-06T02:32:40+00:00  [scan] 22 markets pass filters, 19 not recently researched",
+  "2026-12-06T02:32:40+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
+  "2026-12-06T02:32:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjguwm2gaZjz6WavLsnu, path: /v1/messages, type: authentication_error)",
+  "2026-12-06T02:32:42+00:00  [research] Israel x Iran ceasefire continues through December 15?",
+  "2026-12-06T02:32:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjgux9b7FyiGHkurR8zn, path: /v1/messages, type: authentication_error)",
+  "2026-12-06T02:32:42+00:00  [research] Government shutdown by December 12?",
+  "2026-12-06T02:32:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjguxQyJyHPm6tLmkrWN, path: /v1/messages, type: authentication_error)"
  ]
 }
