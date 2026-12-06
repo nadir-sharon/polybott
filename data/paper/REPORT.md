@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-06T03:32:56+00:00 UTC_
+_Updated 2026-12-06T04:03:03+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-06T02:02:07+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-06T02:02:11+00:00  [scan] 21 markets pass filters, 18 not recently researched
-2026-12-06T02:02:11+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
-2026-12-06T02:02:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjeb5NAqm3r95FfuzhSW, path: /v1/messages, type: authentication_error)
-2026-12-06T02:02:12+00:00  [research] Israel x Iran ceasefire continues through December 15?
-2026-12-06T02:02:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjeb5dn9fheQA3CZEuEe, path: /v1/messages, type: authentication_error)
-2026-12-06T02:02:12+00:00  [research] Government shutdown by December 12?
-2026-12-06T02:02:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chjeb5mxxdEQoUqCNqXjB, path: /v1/messages, type: authentication_error)
 2026-12-06T02:02:29+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-06T02:02:33+00:00  [scan] 21 markets pass filters, 18 not recently researched
 2026-12-06T02:02:33+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-06T03:32:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjmWNGKxfvnyPpEJZc2J, path: /v1/messages, type: authentication_error)
 2026-12-06T03:32:56+00:00  [research] Government shutdown by December 12?
 2026-12-06T03:32:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjmWNXxffEh4wrLe8bFH, path: /v1/messages, type: authentication_error)
+2026-12-06T04:02:58+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-06T04:03:01+00:00  [scan] 27 markets pass filters, 24 not recently researched
+2026-12-06T04:03:01+00:00  [research] Will FUT Win the PGL Major Singapore 2026?
+2026-12-06T04:03:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjooYB6hCUpAxvr4RQvr, path: /v1/messages, type: authentication_error)
+2026-12-06T04:03:03+00:00  [research] Israel x Iran ceasefire continues through December 15?
+2026-12-06T04:03:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjooYYvKVd5rr5TPkHtU, path: /v1/messages, type: authentication_error)
+2026-12-06T04:03:03+00:00  [research] Government shutdown by December 12?
+2026-12-06T04:03:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChjooYq2gYxAzYDiezqyz, path: /v1/messages, type: authentication_error)
 ```
