@@ -1,30 +1,8 @@
 {
  "created": "2026-11-02T17:29:00+00:00",
  "starting_bankroll": 20.0,
- "cash": 13.514741,
+ "cash": 18.564741,
  "positions": {
-  "5ea5d69299": {
-   "id": "5ea5d69299",
-   "opened_at": "2026-11-18T00:20:00+00:00",
-   "market_id": "6831495",
-   "event_id": "1337182",
-   "condition_id": "0x3c7507dd1bc657badd37831e75cfe4865eba54f0f237129b22698791b9383f53",
-   "question": "US x Iran Effective Ceasefire by November 22?",
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-   "end_date": "2026-11-22T20:29:00+00:00",
-   "side": "NO",
-   "token_id": "64443007855130745231609600262908866699894696895905874861358413007539308268810",
-   "shares": 5.05,
-   "avg_price": 0.59,
-   "cost": 3.0406,
-   "fair_prob": 0.7057,
-   "edge": 0.1037,
-   "ai_prob": 0.07,
-   "confidence": "medium",
-   "market_mid": 0.415,
-   "order_id": "paper",
-   "mode": "paper"
-  },
   "0045d022c7": {
    "id": "0045d022c7",
    "opened_at": "2026-11-29T00:06:16+00:00",
@@ -225,6 +203,33 @@
    "closed_at": "2026-12-01T19:27:20+00:00",
    "payout": 5.05,
    "pnl": 1.4571,
+   "won": true,
+   "yes_payout": 0.0
+  },
+  {
+   "id": "5ea5d69299",
+   "opened_at": "2026-11-18T00:20:00+00:00",
+   "market_id": "6831495",
+   "event_id": "1337182",
+   "condition_id": "0x3c7507dd1bc657badd37831e75cfe4865eba54f0f237129b22698791b9383f53",
+   "question": "US x Iran Effective Ceasefire by November 22?",
+   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "end_date": "2026-11-22T20:29:00+00:00",
+   "side": "NO",
+   "token_id": "64443007855130745231609600262908866699894696895905874861358413007539308268810",
+   "shares": 5.05,
+   "avg_price": 0.59,
+   "cost": 3.0406,
+   "fair_prob": 0.7057,
+   "edge": 0.1037,
+   "ai_prob": 0.07,
+   "confidence": "medium",
+   "market_mid": 0.415,
+   "order_id": "paper",
+   "mode": "paper",
+   "closed_at": "2026-12-07T00:39:07+00:00",
+   "payout": 5.05,
+   "pnl": 2.0094,
    "won": true,
    "yes_payout": 0.0
   }
@@ -943,7 +948,8 @@
    "cost": 0.1636,
    "decision": "venue minimum (5 shares \u2248 $2.52) is above the $2.00 max bet",
    "traded": false,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-09T00:16:42+00:00",
@@ -1072,7 +1078,8 @@
    "cost": 0.2117,
    "decision": "AI confidence low: not trading on it",
    "traded": false,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-10T00:57:52+00:00",
@@ -1222,7 +1229,8 @@
    "cost": 0.2195,
    "decision": "venue minimum (5 shares \u2248 $2.07) is above the $2.00 max bet",
    "traded": false,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-12T00:17:59+00:00",
@@ -1813,7 +1821,8 @@
    "cost": 0.2014,
    "decision": "edge found",
    "traded": true,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-11-18T00:20:19+00:00",
@@ -3325,19 +3334,11 @@
   "2026-11-16": -1.4649,
   "2026-11-17": 2.1096,
   "2026-11-30": 1.299,
-  "2026-12-01": 0.0801
+  "2026-12-01": 0.0801,
+  "2026-12-07": 2.0094
  },
  "halted": null,
  "log": [
-  "2026-12-05T02:55:01+00:00  === run start (paper mode) cash $13.51, 4 open ===",
-  "2026-12-05T02:55:05+00:00  [scan] 25 markets pass filters, 24 not recently researched",
-  "2026-12-05T02:55:05+00:00  [research] Will Elon Musk post 65-89 tweets from December 3 to December 5, 2026?",
-  "2026-12-05T02:55:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chhpp84QWsjweAU2JV3QY, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T02:55:06+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
-  "2026-12-05T02:55:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chhpp8Rjr1NnMwBYrjdJM, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T02:55:06+00:00  [research] Government shutdown by December 12?",
-  "2026-12-05T02:55:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chhpp8h6gv8wkbFVZc7s3, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T03:25:08+00:00  === run start (paper mode) cash $13.51, 4 open ===",
   "2026-12-05T03:25:12+00:00  [scan] 22 markets pass filters, 21 not recently researched",
   "2026-12-05T03:25:12+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
   "2026-12-05T03:25:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chhs7Kg7TQcnuK84D6Lxx, path: /v1/messages, type: authentication_error)",
@@ -4128,6 +4129,15 @@
   "2026-12-07T00:09:05+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
   "2026-12-07T00:09:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmPmh8GNSgYUpfTu7V8n, path: /v1/messages, type: authentication_error)",
   "2026-12-07T00:09:05+00:00  [research] Government shutdown by December 12?",
-  "2026-12-07T00:09:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmPmhPtC83basm7onTTS, path: /v1/messages, type: authentication_error)"
+  "2026-12-07T00:09:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmPmhPtC83basm7onTTS, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T00:39:07+00:00  === run start (paper mode) cash $13.51, 4 open ===",
+  "2026-12-07T00:39:07+00:00  [settle] WON  +2.01  NO US x Iran Effective Ceasefire by November 22?",
+  "2026-12-07T00:39:10+00:00  [scan] 27 markets pass filters, 24 not recently researched",
+  "2026-12-07T00:39:10+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-07T00:39:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4qn7dAPiXfbhaHVML, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T00:39:11+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
+  "2026-12-07T00:39:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4rAvzQ61BhjMuk4UX, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T00:39:12+00:00  [research] Government shutdown by December 12?",
+  "2026-12-07T00:39:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4rSp1D7Tk8BWezinF, path: /v1/messages, type: authentication_error)"
  ]
 }

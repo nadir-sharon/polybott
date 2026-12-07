@@ -1,27 +1,27 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-07T00:09:05+00:00 UTC_
+_Updated 2026-12-07T00:39:12+00:00 UTC_
 
 ## Scoreboard
 
 | | |
 |---|---|
 | Starting bankroll | $20.00 |
-| Cash now | $13.51 |
-| In open bets (at cost) | $8.51 (4 bets) |
-| Realized profit/loss | **$2.02** |
+| Cash now | $18.56 |
+| In open bets (at cost) | $5.47 (3 bets) |
+| Realized profit/loss | **$4.03** |
 | AI research spent | $29.32 |
-| Profit after AI costs | **-$27.30** |
-| Settled bets | 5 (3 won, win rate 60%) |
+| Profit after AI costs | **-$25.29** |
+| Settled bets | 6 (4 won, win rate 67%) |
 
 ## Is the AI better than the market?
 
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **120**
-- AI Brier: **0.179**
-- Market Brier: **0.161**
+- Resolved forecasts: **124**
+- AI Brier: **0.174**
+- Market Brier: **0.164**
 
 ## Open bets
 
@@ -30,12 +30,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 | 2026-12-02T00:29 | NO | $2.18 | 0.42 | 0.33 / 0.58 | 2026-12-15 | [US x Iran effective ceasefire continues through December 15, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130) |
 | 2026-12-02T00:29 | YES | $1.15 | 0.22 | 0.66 / 0.21 | 2026-12-07 | [Next Israeli government formed by December 6, 2026?](https://polymarket.com/event/next-israeli-government-formed-by) |
 | 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
-| 2026-11-18T00:20 | NO | $3.04 | 0.59 | 0.07 / 0.41 | 2026-11-22 | [US x Iran Effective Ceasefire by November 22?](https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108) |
 
 ## Settled bets (latest 20)
 
 | Closed | Side | Cost | P/L | Market |
 |---|---|---|---|---|
+| 2026-12-07T00:39 | NO | $3.04 | $2.01 | US x Iran Effective Ceasefire by November 22? |
 | 2026-12-01T19:27 | NO | $3.59 | $1.46 | Will Elon Musk post 340-359 tweets from November 24 to December 1, 202 |
 | 2026-12-01T07:24 | YES | $1.38 | -$1.38 | Will it be confirmed that a software or configuration error caused the |
 | 2026-11-30T19:18 | NO | $3.75 | $1.30 | Will Elon Musk post 140-164 tweets from November 28 to November 30, 20 |
@@ -78,15 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-06T22:08:33+00:00  === run start (paper mode) cash $13.51, 4 open ===
-2026-12-06T22:08:36+00:00  [scan] 26 markets pass filters, 23 not recently researched
-2026-12-06T22:08:36+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-06T22:08:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmEaxinENKwf8dfXcNKz, path: /v1/messages, type: authentication_error)
-2026-12-06T22:08:38+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?
-2026-12-06T22:08:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmEay6744SSm6NVwUPLQ, path: /v1/messages, type: authentication_error)
-2026-12-06T22:08:38+00:00  [research] Government shutdown by December 12?
-2026-12-06T22:08:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmEayND8QaA5bEv3C3p1, path: /v1/messages, type: authentication_error)
-2026-12-06T22:38:40+00:00  === run start (paper mode) cash $13.51, 4 open ===
 2026-12-06T22:38:43+00:00  [scan] 26 markets pass filters, 23 not recently researched
 2026-12-06T22:38:43+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
 2026-12-06T22:38:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmGt8CEvBFxMPasAYqso, path: /v1/messages, type: authentication_error)
@@ -118,4 +109,13 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-07T00:09:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmPmh8GNSgYUpfTu7V8n, path: /v1/messages, type: authentication_error)
 2026-12-07T00:09:05+00:00  [research] Government shutdown by December 12?
 2026-12-07T00:09:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmPmhPtC83basm7onTTS, path: /v1/messages, type: authentication_error)
+2026-12-07T00:39:07+00:00  === run start (paper mode) cash $13.51, 4 open ===
+2026-12-07T00:39:07+00:00  [settle] WON  +2.01  NO US x Iran Effective Ceasefire by November 22?
+2026-12-07T00:39:10+00:00  [scan] 27 markets pass filters, 24 not recently researched
+2026-12-07T00:39:10+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-07T00:39:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4qn7dAPiXfbhaHVML, path: /v1/messages, type: authentication_error)
+2026-12-07T00:39:11+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?
+2026-12-07T00:39:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4rAvzQ61BhjMuk4UX, path: /v1/messages, type: authentication_error)
+2026-12-07T00:39:12+00:00  [research] Government shutdown by December 12?
+2026-12-07T00:39:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChmS4rSp1D7Tk8BWezinF, path: /v1/messages, type: authentication_error)
 ```
