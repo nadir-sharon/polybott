@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-05T13:58:30+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
-  "2026-12-05T13:58:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChihQJdv4Nt9LwcfSpvRF, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T13:58:31+00:00  [research] Government shutdown by December 12?",
-  "2026-12-05T13:58:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChihQK4DE1kunMNATxR18, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T13:58:31+00:00  [research] Israel x Iran ceasefire continues through December 15?",
-  "2026-12-05T13:58:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChihQKPowYzgtF3gCFibZ, path: /v1/messages, type: authentication_error)",
-  "2026-12-05T14:28:33+00:00  === run start (paper mode) cash $13.51, 4 open ===",
-  "2026-12-05T14:28:37+00:00  [scan] 23 markets pass filters, 21 not recently researched",
   "2026-12-05T14:28:37+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
   "2026-12-05T14:28:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChijhVDMs736Nxhzt8x4t, path: /v1/messages, type: authentication_error)",
   "2026-12-05T14:28:38+00:00  [research] Israel x Iran ceasefire continues through December 15?",
@@ -4146,6 +4138,14 @@
   "2026-12-07T11:12:29+00:00  [research] Next Israeli government formed by December 15, 2026?",
   "2026-12-07T11:12:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnGMpa1aoT9aCSkWmAnG, path: /v1/messages, type: authentication_error)",
   "2026-12-07T11:12:29+00:00  [research] Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
-  "2026-12-07T11:12:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnGMpnAMHyAkSeAdWD3f, path: /v1/messages, type: authentication_error)"
+  "2026-12-07T11:12:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnGMpnAMHyAkSeAdWD3f, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T11:42:32+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-07T11:42:35+00:00  [scan] 28 markets pass filters, 28 not recently researched",
+  "2026-12-07T11:42:35+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-07T11:42:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnJf34YXir9hPkzN3LwS, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T11:42:36+00:00  [research] Next Israeli government formed by December 15, 2026?",
+  "2026-12-07T11:42:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnJf3Nf5HYaNVvVuW2fF, path: /v1/messages, type: authentication_error)",
+  "2026-12-07T11:42:36+00:00  [research] Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
+  "2026-12-07T11:42:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnJf3b3jKsbCCQiWMqZf, path: /v1/messages, type: authentication_error)"
  ]
 }
