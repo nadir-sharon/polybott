@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-08T14:21:43+00:00 UTC_
+_Updated 2026-12-08T14:51:50+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-08T12:50:54+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-08T12:50:58+00:00  [scan] 31 markets pass filters, 30 not recently researched
-2026-12-08T12:50:58+00:00  [research] Government shutdown by December 12?
-2026-12-08T12:50:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpHgMG6ucNjsBJJ9tpEo, path: /v1/messages, type: authentication_error)
-2026-12-08T12:50:59+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin
-2026-12-08T12:50:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpHgMefaBLi22szZNVgY, path: /v1/messages, type: authentication_error)
-2026-12-08T12:50:59+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
-2026-12-08T12:50:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpHgMwn7yDshnEBVaWnh, path: /v1/messages, type: authentication_error)
 2026-12-08T13:21:01+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-08T13:21:05+00:00  [scan] 30 markets pass filters, 29 not recently researched
 2026-12-08T13:21:05+00:00  [research] Government shutdown by December 12?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-08T14:21:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpQbhnJYB5gqV8abfuAJ, path: /v1/messages, type: authentication_error)
 2026-12-08T14:21:43+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
 2026-12-08T14:21:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpQbi8PPupyF4hoXEhD2, path: /v1/messages, type: authentication_error)
+2026-12-08T14:51:46+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-08T14:51:49+00:00  [scan] 26 markets pass filters, 25 not recently researched
+2026-12-08T14:51:49+00:00  [research] Government shutdown by December 12?
+2026-12-08T14:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpStsYtJGgnmqet7LxBC, path: /v1/messages, type: authentication_error)
+2026-12-08T14:51:50+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin
+2026-12-08T14:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpStsxvzToejaQ5Rmy1V, path: /v1/messages, type: authentication_error)
+2026-12-08T14:51:50+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
+2026-12-08T14:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpSttFJ8eT9d7CgzcUwy, path: /v1/messages, type: authentication_error)
 ```
