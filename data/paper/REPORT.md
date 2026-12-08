@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-08T07:49:26+00:00 UTC_
+_Updated 2026-12-08T08:19:34+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-08T05:48:52+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-08T05:48:55+00:00  [scan] 32 markets pass filters, 31 not recently researched
-2026-12-08T05:48:55+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
-2026-12-08T05:48:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChojVjw4zwvT8jCQg2VzJ, path: /v1/messages, type: authentication_error)
-2026-12-08T05:48:56+00:00  [research] Government shutdown by December 12?
-2026-12-08T05:48:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChojVkLsb8Up5cQxQ1fRj, path: /v1/messages, type: authentication_error)
-2026-12-08T05:48:57+00:00  [research] Next Israeli government formed by December 11, 2026?
-2026-12-08T05:48:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChojVkcWW3RVParcHwWcU, path: /v1/messages, type: authentication_error)
 2026-12-08T06:18:59+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-08T06:19:02+00:00  [scan] 34 markets pass filters, 33 not recently researched
 2026-12-08T06:19:02+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-08T07:49:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chotgdv38pqdQErw4mFc6, path: /v1/messages, type: authentication_error)
 2026-12-08T07:49:26+00:00  [research] Next Israeli government formed by December 11, 2026?
 2026-12-08T07:49:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChotgeBu5ykSzhQ4TdpRf, path: /v1/messages, type: authentication_error)
+2026-12-08T08:19:29+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-08T08:19:32+00:00  [scan] 33 markets pass filters, 32 not recently researched
+2026-12-08T08:19:32+00:00  [research] Government shutdown by December 12?
+2026-12-08T08:19:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChovyvKTz5oAZEneb5GME, path: /v1/messages, type: authentication_error)
+2026-12-08T08:19:34+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?
+2026-12-08T08:19:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chovyvvva378TWWtEGV2b, path: /v1/messages, type: authentication_error)
+2026-12-08T08:19:34+00:00  [research] Next Israeli government formed by December 11, 2026?
+2026-12-08T08:19:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChovywC4Jv2kD9XvkRfzK, path: /v1/messages, type: authentication_error)
 ```
