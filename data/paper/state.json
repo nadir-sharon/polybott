@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-07T06:41:00+00:00  [scan] 31 markets pass filters, 28 not recently researched",
-  "2026-12-07T06:41:00+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-07T06:41:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chmuf8xKyHtaA4RftZgQW, path: /v1/messages, type: authentication_error)",
-  "2026-12-07T06:41:01+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
-  "2026-12-07T06:41:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chmuf9KQvTDLxhXu2oWAY, path: /v1/messages, type: authentication_error)",
-  "2026-12-07T06:41:01+00:00  [research] Netanyahu out by December 13, 2026?",
-  "2026-12-07T06:41:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chmuf9YYiprrKA6StWSw2, path: /v1/messages, type: authentication_error)",
-  "2026-12-07T07:11:03+00:00  === run start (paper mode) cash $18.56, 3 open ===",
   "2026-12-07T07:11:03+00:00  [settle] LOST -1.15  YES Next Israeli government formed by December 6, 2026?",
   "2026-12-07T07:11:07+00:00  [scan] 30 markets pass filters, 28 not recently researched",
   "2026-12-07T07:11:07+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
@@ -4146,6 +4138,14 @@
   "2026-12-09T03:55:56+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin",
   "2026-12-09T03:55:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqUgr3zWj3UXP5M2qS5E, path: /v1/messages, type: authentication_error)",
   "2026-12-09T03:55:56+00:00  [research] Netanyahu out by December 13, 2026?",
-  "2026-12-09T03:55:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqUgrW2UKTpB1dfFCNP4, path: /v1/messages, type: authentication_error)"
+  "2026-12-09T03:55:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqUgrW2UKTpB1dfFCNP4, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T04:25:59+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-09T04:26:04+00:00  [scan] 31 markets pass filters, 30 not recently researched",
+  "2026-12-09T04:26:04+00:00  [research] Government shutdown by December 12?",
+  "2026-12-09T04:26:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqWzAcANEDT1vtM6ep1h, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T04:26:05+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin",
+  "2026-12-09T04:26:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqWzB8uW9Cii2984NtQM, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T04:26:05+00:00  [research] Netanyahu out by December 13, 2026?",
+  "2026-12-09T04:26:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqWzBbT1PQKqkivNAfjq, path: /v1/messages, type: authentication_error)"
  ]
 }
