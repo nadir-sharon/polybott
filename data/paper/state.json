@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-07T16:44:15+00:00  === run start (paper mode) cash $18.56, 2 open ===",
-  "2026-12-07T16:44:18+00:00  [scan] 30 markets pass filters, 29 not recently researched",
-  "2026-12-07T16:44:18+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-07T16:44:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnhfVWD3Xh4JpQ37zWyg, path: /v1/messages, type: authentication_error)",
-  "2026-12-07T16:44:19+00:00  [research] Next Israeli government formed by December 15, 2026?",
-  "2026-12-07T16:44:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnhfW2hPZCZiP7nexdCf, path: /v1/messages, type: authentication_error)",
-  "2026-12-07T16:44:20+00:00  [research] Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
-  "2026-12-07T16:44:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChnhfWNnb4QnFBn8JJP2F, path: /v1/messages, type: authentication_error)",
   "2026-12-07T17:14:22+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-07T17:14:26+00:00  [scan] 28 markets pass filters, 27 not recently researched",
   "2026-12-07T17:14:26+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
@@ -4146,6 +4138,14 @@
   "2026-12-09T13:59:10+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
   "2026-12-09T13:59:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrGgsasZE13kD1zb7bRz, path: /v1/messages, type: authentication_error)",
   "2026-12-09T13:59:10+00:00  [research] Next Israeli government formed by December 10, 2026?",
-  "2026-12-09T13:59:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrGgstioEKbzXNReUpbd, path: /v1/messages, type: authentication_error)"
+  "2026-12-09T13:59:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrGgstioEKbzXNReUpbd, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T14:29:12+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-09T14:29:16+00:00  [scan] 21 markets pass filters, 20 not recently researched",
+  "2026-12-09T14:29:16+00:00  [research] Government shutdown by December 12?",
+  "2026-12-09T14:29:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrJz1S7JbBBeVGFncFLV, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T14:29:16+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
+  "2026-12-09T14:29:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrJz1qffX6Fd7KGpYSbZ, path: /v1/messages, type: authentication_error)",
+  "2026-12-09T14:29:16+00:00  [research] Next Israeli government formed by December 10, 2026?",
+  "2026-12-09T14:29:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrJz2Bm2gkogx9Zqtd2m, path: /v1/messages, type: authentication_error)"
  ]
 }
