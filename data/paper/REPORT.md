@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-09T01:25:12+00:00 UTC_
+_Updated 2026-12-09T01:55:21+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-08T23:54:18+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-08T23:54:22+00:00  [scan] 28 markets pass filters, 27 not recently researched
-2026-12-08T23:54:22+00:00  [research] Government shutdown by December 12?
-2026-12-08T23:54:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqAGWdRbaUVFCcvVmJMm, path: /v1/messages, type: authentication_error)
-2026-12-08T23:54:23+00:00  [research] Netanyahu out by December 13, 2026?
-2026-12-08T23:54:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqAGX2zJASmTLoczK9Rk, path: /v1/messages, type: authentication_error)
-2026-12-08T23:54:23+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin
-2026-12-08T23:54:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqAGXKMTzy2LG5fwW4R4, path: /v1/messages, type: authentication_error)
 2026-12-09T00:24:25+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-09T00:24:29+00:00  [scan] 26 markets pass filters, 25 not recently researched
 2026-12-09T00:24:29+00:00  [research] Government shutdown by December 12?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-09T01:25:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqHCBwUp4bxYGYNjPVvk, path: /v1/messages, type: authentication_error)
 2026-12-09T01:25:12+00:00  [research] Netanyahu out by December 13, 2026?
 2026-12-09T01:25:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqHCCNmmMVAuR2gF1i9p, path: /v1/messages, type: authentication_error)
+2026-12-09T01:55:15+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-09T01:55:20+00:00  [scan] 28 markets pass filters, 27 not recently researched
+2026-12-09T01:55:20+00:00  [research] Government shutdown by December 12?
+2026-12-09T01:55:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqKVXH36G6WU6VuHvVRQ, path: /v1/messages, type: authentication_error)
+2026-12-09T01:55:21+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin
+2026-12-09T01:55:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqKVYJYMri87DaUjjXdG, path: /v1/messages, type: authentication_error)
+2026-12-09T01:55:21+00:00  [research] Netanyahu out by December 13, 2026?
+2026-12-09T01:55:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChqKVYm5CRygqaE8nV6gJ, path: /v1/messages, type: authentication_error)
 ```
