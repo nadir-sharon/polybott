@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-08T16:52:13+00:00  === run start (paper mode) cash $18.56, 2 open ===",
-  "2026-12-08T16:52:16+00:00  [scan] 26 markets pass filters, 25 not recently researched",
-  "2026-12-08T16:52:16+00:00  [research] Government shutdown by December 12?",
-  "2026-12-08T16:52:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chpc5f9sBkUCZC1hkw1wi, path: /v1/messages, type: authentication_error)",
-  "2026-12-08T16:52:18+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin",
-  "2026-12-08T16:52:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chpc5faQMN4ya6rFZed5Z, path: /v1/messages, type: authentication_error)",
-  "2026-12-08T16:52:18+00:00  [research] Will Vitality Win the PGL Major Singapore 2026?",
-  "2026-12-08T16:52:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chpc5g6AXKsQmVdyJfptF, path: /v1/messages, type: authentication_error)",
   "2026-12-08T17:22:21+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-08T17:22:24+00:00  [scan] 25 markets pass filters, 24 not recently researched",
   "2026-12-08T17:22:24+00:00  [research] Government shutdown by December 12?",
@@ -4146,6 +4138,14 @@
   "2026-12-10T14:07:50+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-10T14:07:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtBA6ECbtQYMs1csby59, path: /v1/messages, type: authentication_error)",
   "2026-12-10T14:07:50+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-10T14:07:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtBA781yEpZGXFMT6AdS, path: /v1/messages, type: authentication_error)"
+  "2026-12-10T14:07:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtBA781yEpZGXFMT6AdS, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T14:37:53+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-10T14:37:57+00:00  [scan] 19 markets pass filters, 18 not recently researched",
+  "2026-12-10T14:37:57+00:00  [research] Government shutdown by December 12?",
+  "2026-12-10T14:37:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtDTPFb71epi5eRuDBkN, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T14:37:58+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-10T14:37:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtDTPn6L8aNMYCvmj3y4, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T14:37:58+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+  "2026-12-10T14:37:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtDTQCtQ4NZ3oBm12RkU, path: /v1/messages, type: authentication_error)"
  ]
 }
