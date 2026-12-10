@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-08T19:22:49+00:00  === run start (paper mode) cash $18.56, 2 open ===",
-  "2026-12-08T19:22:52+00:00  [scan] 24 markets pass filters, 23 not recently researched",
-  "2026-12-08T19:22:52+00:00  [research] Government shutdown by December 12?",
-  "2026-12-08T19:22:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpoZkaMYUFAg9JLqpG2Z, path: /v1/messages, type: authentication_error)",
-  "2026-12-08T19:22:54+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin",
-  "2026-12-08T19:22:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpoZkzucC1yy4r2jiWWU, path: /v1/messages, type: authentication_error)",
-  "2026-12-08T19:22:54+00:00  [research] Netanyahu out by December 13, 2026?",
-  "2026-12-08T19:22:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChpoZmGmgq3XnjWgG95Re, path: /v1/messages, type: authentication_error)",
   "2026-12-08T19:23:13+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-08T19:23:16+00:00  [scan] 24 markets pass filters, 23 not recently researched",
   "2026-12-08T19:23:16+00:00  [research] Government shutdown by December 12?",
@@ -4146,6 +4138,14 @@
   "2026-12-10T16:38:32+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
   "2026-12-10T16:38:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNedjLtU4rQjvBG7VTX, path: /v1/messages, type: authentication_error)",
   "2026-12-10T16:38:32+00:00  [research] Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
-  "2026-12-10T16:38:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNeeAsVRQb2yiKUz8KP, path: /v1/messages, type: authentication_error)"
+  "2026-12-10T16:38:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNeeAsVRQb2yiKUz8KP, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T16:38:52+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-10T16:38:55+00:00  [scan] 25 markets pass filters, 23 not recently researched",
+  "2026-12-10T16:38:55+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTBtbjhHQUiAGenVx, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T16:38:57+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+  "2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTaSs9ByYQknCYeoF, path: /v1/messages, type: authentication_error)",
+  "2026-12-10T16:38:57+00:00  [research] Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
+  "2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTorEQ193cebWGKs8, path: /v1/messages, type: authentication_error)"
  ]
 }
