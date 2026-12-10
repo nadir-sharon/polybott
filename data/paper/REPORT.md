@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-10T18:39:26+00:00 UTC_
+_Updated 2026-12-10T19:09:34+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-10T16:38:52+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-10T16:38:55+00:00  [scan] 25 markets pass filters, 23 not recently researched
-2026-12-10T16:38:55+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTBtbjhHQUiAGenVx, path: /v1/messages, type: authentication_error)
-2026-12-10T16:38:57+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
-2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTaSs9ByYQknCYeoF, path: /v1/messages, type: authentication_error)
-2026-12-10T16:38:57+00:00  [research] Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?
-2026-12-10T16:38:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtNgTorEQ193cebWGKs8, path: /v1/messages, type: authentication_error)
 2026-12-10T17:08:59+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-10T17:09:03+00:00  [scan] 22 markets pass filters, 20 not recently researched
 2026-12-10T17:09:03+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-10T18:39:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtXsNoKsunsmetAmaw6p, path: /v1/messages, type: authentication_error)
 2026-12-10T18:39:26+00:00  [research] Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?
 2026-12-10T18:39:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtXsP2hyMY9WNVk8ghow, path: /v1/messages, type: authentication_error)
+2026-12-10T19:09:29+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-10T19:09:32+00:00  [scan] 21 markets pass filters, 19 not recently researched
+2026-12-10T19:09:32+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-10T19:09:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtaAbCtxU68zN1rRow5j, path: /v1/messages, type: authentication_error)
+2026-12-10T19:09:34+00:00  [research] Government shutdown by December 12?
+2026-12-10T19:09:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtaAbcDVGm168kxGAFM6, path: /v1/messages, type: authentication_error)
+2026-12-10T19:09:34+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+2026-12-10T19:09:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtaAbqbjxPFSJ7ak2ZEi, path: /v1/messages, type: authentication_error)
 ```
