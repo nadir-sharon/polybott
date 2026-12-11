@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-11T20:17:51+00:00 UTC_
+_Updated 2026-12-11T20:47:59+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-11T18:17:13+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-11T18:17:18+00:00  [scan] 22 markets pass filters, 20 not recently researched
-2026-12-11T18:17:18+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-11T18:17:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvPzSgks6XWfNN7TFdwk, path: /v1/messages, type: authentication_error)
-2026-12-11T18:17:19+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
-2026-12-11T18:17:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvPzT8nFkSUxyXxDwGAe, path: /v1/messages, type: authentication_error)
-2026-12-11T18:17:19+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December 
-2026-12-11T18:17:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvPzTSQ5uMiN9XvSFvBL, path: /v1/messages, type: authentication_error)
 2026-12-11T18:47:21+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-11T18:47:25+00:00  [scan] 22 markets pass filters, 20 not recently researched
 2026-12-11T18:47:25+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-11T20:17:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvZBZVsYiwx8QmFYVBbp, path: /v1/messages, type: authentication_error)
 2026-12-11T20:17:51+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
 2026-12-11T20:17:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvZBZnVtDT312tcHs59J, path: /v1/messages, type: authentication_error)
+2026-12-11T20:47:54+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-11T20:47:57+00:00  [scan] 22 markets pass filters, 20 not recently researched
+2026-12-11T20:47:57+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-11T20:47:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvbUowznykYKdoyEAUrU, path: /v1/messages, type: authentication_error)
+2026-12-11T20:47:59+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
+2026-12-11T20:47:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvbUpSWhkrTewVHuGqqR, path: /v1/messages, type: authentication_error)
+2026-12-11T20:47:59+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December 
+2026-12-11T20:47:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvbUpkcWt5mFyygmxSed, path: /v1/messages, type: authentication_error)
 ```
