@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-09T17:30:21+00:00  === run start (paper mode) cash $18.56, 2 open ===",
-  "2026-12-09T17:30:26+00:00  [scan] 24 markets pass filters, 23 not recently researched",
-  "2026-12-09T17:30:26+00:00  [research] Government shutdown by December 12?",
-  "2026-12-09T17:30:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrYoKLT6eqXdAmpepgJy, path: /v1/messages, type: authentication_error)",
-  "2026-12-09T17:30:27+00:00  [research] Will FUT Win the PGL Major Singapore 2026?",
-  "2026-12-09T17:30:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrYoKmVvBM4iEZqG7trP, path: /v1/messages, type: authentication_error)",
-  "2026-12-09T17:30:27+00:00  [research] Next Israeli government formed by December 10, 2026?",
-  "2026-12-09T17:30:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChrYoL8626EsfsN7FK5Vq, path: /v1/messages, type: authentication_error)",
   "2026-12-09T18:00:31+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-09T18:00:35+00:00  [scan] 21 markets pass filters, 20 not recently researched",
   "2026-12-09T18:00:35+00:00  [research] Government shutdown by December 12?",
@@ -4146,6 +4138,14 @@
   "2026-12-11T14:46:06+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December ",
   "2026-12-11T14:46:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chv7tHmwfVVdy6ybxRDUQ, path: /v1/messages, type: authentication_error)",
   "2026-12-11T14:46:06+00:00  [research] Will G2 Win the PGL Major Singapore 2026?",
-  "2026-12-11T14:46:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chv7tJ3JtTT8jhKAcSAAs, path: /v1/messages, type: authentication_error)"
+  "2026-12-11T14:46:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chv7tJ3JtTT8jhKAcSAAs, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T15:16:08+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-11T15:16:12+00:00  [scan] 23 markets pass filters, 21 not recently researched",
+  "2026-12-11T15:16:12+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-11T15:16:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvABRNJXazY1Px8XBGmv, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T15:16:12+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+  "2026-12-11T15:16:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvABRnbkYQXVtESUmiyf, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T15:16:12+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December ",
+  "2026-12-11T15:16:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChvABS6xJMK59xyTcvv2k, path: /v1/messages, type: authentication_error)"
  ]
 }
