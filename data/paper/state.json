@@ -3347,14 +3347,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-09T08:57:31+00:00  === run start (paper mode) cash $18.56, 2 open ===",
-  "2026-12-09T08:57:35+00:00  [scan] 24 markets pass filters, 23 not recently researched",
-  "2026-12-09T08:57:35+00:00  [research] Government shutdown by December 12?",
-  "2026-12-09T08:57:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chqsh5rdqrySAJwXgVjBM, path: /v1/messages, type: authentication_error)",
-  "2026-12-09T08:57:36+00:00  [research] Next Israeli government formed by December 11, 2026?",
-  "2026-12-09T08:57:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chqsh6HvJziZn8qf4TJy1, path: /v1/messages, type: authentication_error)",
-  "2026-12-09T08:57:36+00:00  [research] Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meetin",
-  "2026-12-09T08:57:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chqsh6ZJDaKhLb9uqNv3b, path: /v1/messages, type: authentication_error)",
   "2026-12-09T09:27:38+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-09T09:27:42+00:00  [scan] 21 markets pass filters, 20 not recently researched",
   "2026-12-09T09:27:42+00:00  [research] Government shutdown by December 12?",
@@ -4146,6 +4138,14 @@
   "2026-12-11T06:13:02+00:00  [research] Government shutdown by December 12?",
   "2026-12-11T06:13:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuSm22v8Xe5CrbQVxuJy, path: /v1/messages, type: authentication_error)",
   "2026-12-11T06:13:02+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-11T06:13:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuSm2HnvUmfQbcGvjsTm, path: /v1/messages, type: authentication_error)"
+  "2026-12-11T06:13:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuSm2HnvUmfQbcGvjsTm, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T06:43:04+00:00  === run start (paper mode) cash $18.56, 2 open ===",
+  "2026-12-11T06:43:08+00:00  [scan] 23 markets pass filters, 21 not recently researched",
+  "2026-12-11T06:43:08+00:00  [research] Government shutdown by December 12?",
+  "2026-12-11T06:43:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuV4JBy9eqUNPwVeM2cY, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T06:43:10+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-11T06:43:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuV4JcWNNQAkiKaFZdPd, path: /v1/messages, type: authentication_error)",
+  "2026-12-11T06:43:10+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+  "2026-12-11T06:43:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuV4Jt96SUjQQS3g3zTe, path: /v1/messages, type: authentication_error)"
  ]
 }
