@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-12T10:22:28+00:00 UTC_
+_Updated 2026-12-12T10:52:35+00:00 UTC_
 
 ## Scoreboard
 
@@ -8,19 +8,19 @@ _Updated 2026-12-12T10:22:28+00:00 UTC_
 |---|---|
 | Starting bankroll | $20.00 |
 | Cash now | $18.56 |
-| In open bets (at cost) | $4.31 (2 bets) |
-| Realized profit/loss | **$2.88** |
+| In open bets (at cost) | $2.18 (1 bets) |
+| Realized profit/loss | **$0.75** |
 | AI research spent | $29.32 |
-| Profit after AI costs | **-$26.44** |
-| Settled bets | 7 (4 won, win rate 57%) |
+| Profit after AI costs | **-$28.57** |
+| Settled bets | 8 (4 won, win rate 50%) |
 
 ## Is the AI better than the market?
 
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **127**
-- AI Brier: **0.176**
+- Resolved forecasts: **128**
+- AI Brier: **0.180**
 - Market Brier: **0.162**
 
 ## Open bets
@@ -28,12 +28,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 | Opened | Side | Cost | Price | AI / market | Ends | Market |
 |---|---|---|---|---|---|---|
 | 2026-12-02T00:29 | NO | $2.18 | 0.42 | 0.33 / 0.58 | 2026-12-15 | [US x Iran effective ceasefire continues through December 15, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130) |
-| 2026-11-29T00:06 | NO | $2.13 | 0.41 | 0.17 / 0.59 | 2026-11-30 | [Will voter turnout be 70% or higher in the 2026 Spanish general electi](https://polymarket.com/event/spain-general-election-turnout) |
 
 ## Settled bets (latest 20)
 
 | Closed | Side | Cost | P/L | Market |
 |---|---|---|---|---|
+| 2026-12-12T10:52 | NO | $2.13 | -$2.13 | Will voter turnout be 70% or higher in the 2026 Spanish general electi |
 | 2026-12-07T07:11 | YES | $1.15 | -$1.15 | Next Israeli government formed by December 6, 2026? |
 | 2026-12-07T00:39 | NO | $3.04 | $2.01 | US x Iran Effective Ceasefire by November 22? |
 | 2026-12-01T19:27 | NO | $3.59 | $1.46 | Will Elon Musk post 340-359 tweets from November 24 to December 1, 202 |
@@ -78,15 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-12T08:51:36+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-12T08:51:40+00:00  [scan] 24 markets pass filters, 21 not recently researched
-2026-12-12T08:51:40+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-12T08:51:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwYff5APJJUqgwQ6S2zx, path: /v1/messages, type: authentication_error)
-2026-12-12T08:51:41+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
-2026-12-12T08:51:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwYffUTWvRRgNidi26D5, path: /v1/messages, type: authentication_error)
-2026-12-12T08:51:41+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
-2026-12-12T08:51:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwYffj6kbZXCXNG6gdkR, path: /v1/messages, type: authentication_error)
-2026-12-12T08:52:01+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-12T08:52:05+00:00  [scan] 24 markets pass filters, 21 not recently researched
 2026-12-12T08:52:05+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
 2026-12-12T08:52:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwYhYjxyFWnFRF8P8vtK, path: /v1/messages, type: authentication_error)
@@ -118,4 +109,13 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-12T10:22:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chwfb96ZQVQ52D1y6VotV, path: /v1/messages, type: authentication_error)
 2026-12-12T10:22:28+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
 2026-12-12T10:22:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chwfb9Y6G6RsgXSwfKmzP, path: /v1/messages, type: authentication_error)
+2026-12-12T10:52:30+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-12T10:52:30+00:00  [settle] LOST -2.13  NO Will voter turnout be 70% or higher in the 2026 Spanish gene
+2026-12-12T10:52:33+00:00  [scan] 20 markets pass filters, 17 not recently researched
+2026-12-12T10:52:33+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-12T10:52:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwhtLbKJvz2hyDQo8zvM, path: /v1/messages, type: authentication_error)
+2026-12-12T10:52:35+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-12T10:52:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwhtM6aCqXWKWUxMsins, path: /v1/messages, type: authentication_error)
+2026-12-12T10:52:35+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
+2026-12-12T10:52:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwhtMQgX8yqAFJvLNwA1, path: /v1/messages, type: authentication_error)
 ```
