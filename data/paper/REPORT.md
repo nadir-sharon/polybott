@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-12T07:51:27+00:00 UTC_
+_Updated 2026-12-12T08:21:34+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-12T05:50:53+00:00  === run start (paper mode) cash $18.56, 2 open ===
-2026-12-12T05:50:57+00:00  [scan] 22 markets pass filters, 20 not recently researched
-2026-12-12T05:50:57+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-12T05:50:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwJtNU1UrRcLeBaW5KYJ, path: /v1/messages, type: authentication_error)
-2026-12-12T05:50:58+00:00  [research] Iran full airspace closure by December 15, 2026?
-2026-12-12T05:50:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwJtNrpJHPyvdtMm6GVL, path: /v1/messages, type: authentication_error)
-2026-12-12T05:50:58+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
-2026-12-12T05:50:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwJtPDeBE8w11hMx5FGf, path: /v1/messages, type: authentication_error)
 2026-12-12T06:21:01+00:00  === run start (paper mode) cash $18.56, 2 open ===
 2026-12-12T06:21:05+00:00  [scan] 23 markets pass filters, 20 not recently researched
 2026-12-12T06:21:05+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-12T07:51:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwU5FtDzCcRqvJGSHY59, path: /v1/messages, type: authentication_error)
 2026-12-12T07:51:27+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
 2026-12-12T07:51:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwU5G8c8pRM4poa1Q2Y4, path: /v1/messages, type: authentication_error)
+2026-12-12T08:21:29+00:00  === run start (paper mode) cash $18.56, 2 open ===
+2026-12-12T08:21:33+00:00  [scan] 25 markets pass filters, 22 not recently researched
+2026-12-12T08:21:33+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-12T08:21:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwWNSqzZJvkSBo3CCXjA, path: /v1/messages, type: authentication_error)
+2026-12-12T08:21:34+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-12T08:21:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwWNTCKX2sueaGfRzfjS, path: /v1/messages, type: authentication_error)
+2026-12-12T08:21:34+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
+2026-12-12T08:21:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwWNTShnKHMj8i2p2NAH, path: /v1/messages, type: authentication_error)
 ```
