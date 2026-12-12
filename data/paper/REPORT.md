@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-12T13:53:17+00:00 UTC_
+_Updated 2026-12-12T13:53:39+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-12T11:52:44+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-12T11:52:47+00:00  [scan] 22 markets pass filters, 18 not recently researched
-2026-12-12T11:52:47+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-12T11:52:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwnUkW9ixijZtd8hMiTH, path: /v1/messages, type: authentication_error)
-2026-12-12T11:52:49+00:00  [research] Iran full airspace closure by December 15, 2026?
-2026-12-12T11:52:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwnUkzRZat6kCkXin4Vy, path: /v1/messages, type: authentication_error)
-2026-12-12T11:52:49+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
-2026-12-12T11:52:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwnUmL1VMyMvkTYH7FVE, path: /v1/messages, type: authentication_error)
 2026-12-12T12:22:51+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-12T12:22:55+00:00  [scan] 21 markets pass filters, 17 not recently researched
 2026-12-12T12:22:55+00:00  [research] Iran full airspace closure by December 15, 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-12T13:53:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwwfYauHStZzVaQGBxxW, path: /v1/messages, type: authentication_error)
 2026-12-12T13:53:17+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
 2026-12-12T13:53:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwwfYuW81Pqr6Y1gPyT9, path: /v1/messages, type: authentication_error)
+2026-12-12T13:53:35+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-12T13:53:38+00:00  [scan] 28 markets pass filters, 24 not recently researched
+2026-12-12T13:53:38+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-12T13:53:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwwhE5UfTP8gqS87CTXg, path: /v1/messages, type: authentication_error)
+2026-12-12T13:53:39+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-12T13:53:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwwhEU3voz2qK7REPDXT, path: /v1/messages, type: authentication_error)
+2026-12-12T13:53:39+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
+2026-12-12T13:53:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwwhEkQPCk2xJiQj14RF, path: /v1/messages, type: authentication_error)
 ```
