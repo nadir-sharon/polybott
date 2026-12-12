@@ -3354,14 +3354,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-10T17:09:03+00:00  [scan] 22 markets pass filters, 20 not recently researched",
-  "2026-12-10T17:09:03+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-10T17:09:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtQygnenhqLMtUt859Yh, path: /v1/messages, type: authentication_error)",
-  "2026-12-10T17:09:04+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-10T17:09:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtQyhBDNJ857Y9GsbR6N, path: /v1/messages, type: authentication_error)",
-  "2026-12-10T17:09:04+00:00  [research] Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
-  "2026-12-10T17:09:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtQyhRbkd2E1qvGg3hCM, path: /v1/messages, type: authentication_error)",
-  "2026-12-10T17:39:07+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-10T17:39:10+00:00  [scan] 25 markets pass filters, 23 not recently researched",
   "2026-12-10T17:39:10+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-10T17:39:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChtTGt4mKmEwwrqaxHEQB, path: /v1/messages, type: authentication_error)",
@@ -4153,6 +4145,14 @@
   "2026-12-12T14:23:46+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?",
   "2026-12-12T14:23:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwyzPfQ8ypFGRHZAmYVH, path: /v1/messages, type: authentication_error)",
   "2026-12-12T14:23:46+00:00  [research] Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-  "2026-12-12T14:23:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwyzPyzDy9aBC5JU6371, path: /v1/messages, type: authentication_error)"
+  "2026-12-12T14:23:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChwyzPyzDy9aBC5JU6371, path: /v1/messages, type: authentication_error)",
+  "2026-12-12T14:53:48+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-12T14:53:51+00:00  [scan] 32 markets pass filters, 28 not recently researched",
+  "2026-12-12T14:53:51+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-12T14:53:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx2HZ68ZbHLT6pgAKVpi, path: /v1/messages, type: authentication_error)",
+  "2026-12-12T14:53:52+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?",
+  "2026-12-12T14:53:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx2HZVwyzNBtaMMGETh2, path: /v1/messages, type: authentication_error)",
+  "2026-12-12T14:53:52+00:00  [research] Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+  "2026-12-12T14:53:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx2HZnJjDHyz1x3T1MdP, path: /v1/messages, type: authentication_error)"
  ]
 }
