@@ -3178,7 +3178,8 @@
    "cost": 0.2797,
    "decision": "NO edge +0.022 after fees < 0.05",
    "traded": false,
-   "url": "https://polymarket.com/event/government-shutdown-by"
+   "url": "https://polymarket.com/event/government-shutdown-by",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-12-01T00:21:31+00:00",
@@ -3266,7 +3267,8 @@
    "cost": 0.1544,
    "decision": "AI 0.14 vs market 0.20: agrees with market",
    "traded": false,
-   "url": "https://polymarket.com/event/government-shutdown-by"
+   "url": "https://polymarket.com/event/government-shutdown-by",
+   "yes_payout": 0.0
   },
   {
    "ts": "2026-12-02T00:29:47+00:00",
@@ -3354,14 +3356,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-11T09:44:19+00:00  [scan] 18 markets pass filters, 16 not recently researched",
-  "2026-12-11T09:44:19+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-11T09:44:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuisajSnUgy2jk4r79EW, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T09:44:20+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-11T09:44:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuisbEU5q61jzRnJAAQb, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T09:44:20+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December ",
-  "2026-12-11T09:44:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chuisbf1dfVAuf9nqzjZd, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T10:14:23+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-11T10:14:28+00:00  [scan] 18 markets pass filters, 16 not recently researched",
   "2026-12-11T10:14:28+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-11T10:14:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChumAvPrEvsfoZQJ7knLN, path: /v1/messages, type: authentication_error)",
@@ -4153,6 +4147,14 @@
   "2026-12-13T06:58:30+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-13T06:58:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyHqwsVfbm6Ee3vd77EV, path: /v1/messages, type: authentication_error)",
   "2026-12-13T06:58:30+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-  "2026-12-13T06:58:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyHqwzBE4iS7CCy1HWGZ, path: /v1/messages, type: authentication_error)"
+  "2026-12-13T06:58:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyHqwzBE4iS7CCy1HWGZ, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T07:28:31+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-13T07:28:34+00:00  [scan] 26 markets pass filters, 22 not recently researched",
+  "2026-12-13T07:28:34+00:00  [research] Iran full airspace closure by December 15, 2026?",
+  "2026-12-13T07:28:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyL919QBgRmGJktHvRuP, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T07:28:35+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-13T07:28:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyL91PXcwVTtUPE6YcPM, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T07:28:35+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+  "2026-12-13T07:28:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyL91VyWX5wFUeb2Mtcn, path: /v1/messages, type: authentication_error)"
  ]
 }
