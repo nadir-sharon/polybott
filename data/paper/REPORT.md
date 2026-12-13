@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-13T15:01:00+00:00 UTC_
+_Updated 2026-12-13T15:31:06+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-13T13:30:09+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-13T13:30:13+00:00  [scan] 26 markets pass filters, 22 not recently researched
-2026-12-13T13:30:13+00:00  [research] Iran full airspace closure by December 15, 2026?
-2026-12-13T13:30:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyoibcdAU7Fhj9qQUuoL, path: /v1/messages, type: authentication_error)
-2026-12-13T13:30:15+00:00  [research] Will Elon Musk post 40-64 tweets from December 12 to December 14, 2026?
-2026-12-13T13:30:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyoic6eVuJbtG5XxWpDw, path: /v1/messages, type: authentication_error)
-2026-12-13T13:30:15+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
-2026-12-13T13:30:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyoicRzxJb1Aj2aVKdt2, path: /v1/messages, type: authentication_error)
 2026-12-13T14:00:17+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-13T14:00:21+00:00  [scan] 26 markets pass filters, 23 not recently researched
 2026-12-13T14:00:21+00:00  [research] Iran full airspace closure by December 15, 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-13T15:01:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyvdzHK88zTBW7W3dogZ, path: /v1/messages, type: authentication_error)
 2026-12-13T15:01:00+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
 2026-12-13T15:01:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyvdzkc3zhzb8d9U6Phx, path: /v1/messages, type: authentication_error)
+2026-12-13T15:31:02+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-13T15:31:04+00:00  [scan] 26 markets pass filters, 22 not recently researched
+2026-12-13T15:31:04+00:00  [research] Will Elon Musk post 40-64 tweets from December 12 to December 14, 2026?
+2026-12-13T15:31:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyxw77nWE5pV8mCSAiq8, path: /v1/messages, type: authentication_error)
+2026-12-13T15:31:06+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
+2026-12-13T15:31:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyxw7e3YFnpax8iyM4S8, path: /v1/messages, type: authentication_error)
+2026-12-13T15:31:06+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 445m and 460m?
+2026-12-13T15:31:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyxw8AYcSyfn9FrNzAsx, path: /v1/messages, type: authentication_error)
 ```
