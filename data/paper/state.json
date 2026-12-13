@@ -3356,14 +3356,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-11T11:44:51+00:00  [scan] 21 markets pass filters, 19 not recently researched",
-  "2026-12-11T11:44:51+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-11T11:44:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chut4inkFRvaMXtTLLkph, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T11:44:52+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-11T11:44:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chut4jKjMwmJmTWrGycZE, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T11:44:52+00:00  [research] Will the Central Bank of Chile make no change to the monetary policy rate at the December ",
-  "2026-12-11T11:44:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chut4jmmYqbVYNw5Cmfgs, path: /v1/messages, type: authentication_error)",
-  "2026-12-11T12:14:55+00:00  === run start (paper mode) cash $18.56, 2 open ===",
   "2026-12-11T12:14:58+00:00  [scan] 20 markets pass filters, 18 not recently researched",
   "2026-12-11T12:14:58+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-11T12:14:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChuvMurhodyXBoPHwK1Gh, path: /v1/messages, type: authentication_error)",
@@ -4155,6 +4147,14 @@
   "2026-12-13T08:58:50+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
   "2026-12-13T08:58:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyT2D8M3tm3b3tQEsbKM, path: /v1/messages, type: authentication_error)",
   "2026-12-13T08:58:50+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?",
-  "2026-12-13T08:58:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyT2DEnfBTeyFyaV3626, path: /v1/messages, type: authentication_error)"
+  "2026-12-13T08:58:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyT2DEnfBTeyFyaV3626, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T09:28:52+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-13T09:28:55+00:00  [scan] 27 markets pass filters, 23 not recently researched",
+  "2026-12-13T09:28:55+00:00  [research] Iran full airspace closure by December 15, 2026?",
+  "2026-12-13T09:28:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyVKGVhQKR6AEuz86gVC, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T09:28:55+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
+  "2026-12-13T09:28:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyVKGibsw6HemHiSauGP, path: /v1/messages, type: authentication_error)",
+  "2026-12-13T09:28:55+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?",
+  "2026-12-13T09:28:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyVKGqHvT3ksRdQvWeUF, path: /v1/messages, type: authentication_error)"
  ]
 }
