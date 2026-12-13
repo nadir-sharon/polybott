@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-13T09:59:00+00:00 UTC_
+_Updated 2026-12-13T09:59:24+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-13T07:58:37+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-13T07:58:39+00:00  [scan] 26 markets pass filters, 22 not recently researched
-2026-12-13T07:58:39+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-13T07:58:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyNS4ZVKXuUZ8h5XQU5S, path: /v1/messages, type: authentication_error)
-2026-12-13T07:58:40+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 445m and 460m?
-2026-12-13T07:58:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyNS4m9KUGRjjwxRnyrg, path: /v1/messages, type: authentication_error)
-2026-12-13T07:58:40+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
-2026-12-13T07:58:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyNS4sqZAYoyRKzwXC1f, path: /v1/messages, type: authentication_error)
 2026-12-13T08:28:42+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-13T08:28:44+00:00  [scan] 24 markets pass filters, 20 not recently researched
 2026-12-13T08:28:44+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-13T09:59:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyXcKykqdqfB5HRpGSs5, path: /v1/messages, type: authentication_error)
 2026-12-13T09:59:00+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
 2026-12-13T09:59:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyXcL6T1stJUKRkSY63n, path: /v1/messages, type: authentication_error)
+2026-12-13T09:59:19+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-13T09:59:22+00:00  [scan] 29 markets pass filters, 26 not recently researched
+2026-12-13T09:59:22+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-13T09:59:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyXe2ZZEcUcQfZm7wCZh, path: /v1/messages, type: authentication_error)
+2026-12-13T09:59:24+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-13T09:59:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyXe32qTF6jMe8sXqEHN, path: /v1/messages, type: authentication_error)
+2026-12-13T09:59:24+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
+2026-12-13T09:59:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyXe3NSB2sX1MMoEN9wZ, path: /v1/messages, type: authentication_error)
 ```
