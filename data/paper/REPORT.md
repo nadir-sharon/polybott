@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-13T05:28:13+00:00 UTC_
+_Updated 2026-12-13T05:58:19+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-13T03:57:24+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-13T03:57:27+00:00  [scan] 28 markets pass filters, 25 not recently researched
-2026-12-13T03:57:27+00:00  [research] Iran full airspace closure by December 15, 2026?
-2026-12-13T03:57:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chy43KCp9GT4SNTeGTZAz, path: /v1/messages, type: authentication_error)
-2026-12-13T03:57:28+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
-2026-12-13T03:57:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chy43KZtPUtPjeY5GiRxT, path: /v1/messages, type: authentication_error)
-2026-12-13T03:57:28+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 445m and 460m?
-2026-12-13T03:57:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chy43Ko2Xd2gMwEM7YXGx, path: /v1/messages, type: authentication_error)
 2026-12-13T04:27:31+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-13T04:27:34+00:00  [scan] 29 markets pass filters, 25 not recently researched
 2026-12-13T04:27:34+00:00  [research] Iran full airspace closure by December 15, 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-13T05:28:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyAxgeLRvq8DW4TCjgg6, path: /v1/messages, type: authentication_error)
 2026-12-13T05:28:13+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 445m and 460m?
 2026-12-13T05:28:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyAxgnWMwwFuQzshSkGo, path: /v1/messages, type: authentication_error)
+2026-12-13T05:58:15+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-13T05:58:18+00:00  [scan] 27 markets pass filters, 24 not recently researched
+2026-12-13T05:58:18+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-13T05:58:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyDFkwWREt8HcKxJwGQ3, path: /v1/messages, type: authentication_error)
+2026-12-13T05:58:19+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?
+2026-12-13T05:58:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyDFm9QEHPtfxWj1sE1T, path: /v1/messages, type: authentication_error)
+2026-12-13T05:58:19+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 445m and 460m?
+2026-12-13T05:58:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyDFmFrCbjUStphqtB3s, path: /v1/messages, type: authentication_error)
 ```
