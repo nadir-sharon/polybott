@@ -3358,14 +3358,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-12T16:24:07+00:00  === run start (paper mode) cash $18.56, 1 open ===",
-  "2026-12-12T16:24:10+00:00  [scan] 26 markets pass filters, 22 not recently researched",
-  "2026-12-12T16:24:10+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
-  "2026-12-12T16:24:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx9B2cTykvZjJVdW5fRm, path: /v1/messages, type: authentication_error)",
-  "2026-12-12T16:24:12+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?",
-  "2026-12-12T16:24:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx9B32HNGB8N8Dt2ps3t, path: /v1/messages, type: authentication_error)",
-  "2026-12-12T16:24:12+00:00  [research] Russia x Ukraine prisoner exchange by December 15, 2026?",
-  "2026-12-12T16:24:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chx9B3Ke84A2wLSfFC5ae, path: /v1/messages, type: authentication_error)",
   "2026-12-12T16:54:14+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-12T16:54:17+00:00  [scan] 28 markets pass filters, 24 not recently researched",
   "2026-12-12T16:54:17+00:00  [research] Will FURIA Win the PGL Major Singapore 2026?",
@@ -4157,6 +4149,14 @@
   "2026-12-14T13:37:55+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
   "2026-12-14T13:37:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1i7TtkBHVhWV9uUNLyA, path: /v1/messages, type: authentication_error)",
   "2026-12-14T13:37:55+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?",
-  "2026-12-14T13:37:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1i7UDaqdwvTwbGghfUN, path: /v1/messages, type: authentication_error)"
+  "2026-12-14T13:37:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1i7UDaqdwvTwbGghfUN, path: /v1/messages, type: authentication_error)",
+  "2026-12-14T14:07:58+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-14T14:08:01+00:00  [scan] 18 markets pass filters, 14 not recently researched",
+  "2026-12-14T14:08:01+00:00  [research] Iran full airspace closure by December 15, 2026?",
+  "2026-12-14T14:08:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1kQf8rzeGxi5YZdkD49, path: /v1/messages, type: authentication_error)",
+  "2026-12-14T14:08:02+00:00  [research] Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+  "2026-12-14T14:08:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1kQfd998FtfF6nKBWpV, path: /v1/messages, type: authentication_error)",
+  "2026-12-14T14:08:02+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+  "2026-12-14T14:08:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci1kQfzDfSTdKkKHqRXSZ, path: /v1/messages, type: authentication_error)"
  ]
 }
