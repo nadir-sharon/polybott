@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-14T21:10:23+00:00 UTC_
+_Updated 2026-12-14T21:40:31+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-14T19:39:32+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-14T19:39:34+00:00  [scan] 23 markets pass filters, 19 not recently researched
-2026-12-14T19:39:34+00:00  [research] Iran full airspace closure by December 15, 2026?
-2026-12-14T19:39:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Bh56Nnq6vVUjP58uFF, path: /v1/messages, type: authentication_error)
-2026-12-14T19:39:35+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
-2026-12-14T19:39:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Bh5ZACvGoVEQ4cy1LV, path: /v1/messages, type: authentication_error)
-2026-12-14T19:39:35+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
-2026-12-14T19:39:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Bh5tk7W2Bud5vq85jp, path: /v1/messages, type: authentication_error)
 2026-12-14T20:09:38+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-14T20:09:40+00:00  [scan] 23 markets pass filters, 20 not recently researched
 2026-12-14T20:09:40+00:00  [research] Iran full airspace closure by December 15, 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-14T21:10:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Jceg9guVWBqzrK3HeG, path: /v1/messages, type: authentication_error)
 2026-12-14T21:10:23+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
 2026-12-14T21:10:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Jcf1yp6ycWNJ6ANLVX, path: /v1/messages, type: authentication_error)
+2026-12-14T21:40:26+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-14T21:40:29+00:00  [scan] 21 markets pass filters, 17 not recently researched
+2026-12-14T21:40:29+00:00  [research] Iran full airspace closure by December 15, 2026?
+2026-12-14T21:40:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Lut1Y8FukX9tGq7kXx, path: /v1/messages, type: authentication_error)
+2026-12-14T21:40:31+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
+2026-12-14T21:40:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2LutW3s8W4xi2UyvVSe, path: /v1/messages, type: authentication_error)
+2026-12-14T21:40:31+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
+2026-12-14T21:40:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2Lutr8vHWxiRd1hwwY2, path: /v1/messages, type: authentication_error)
 ```
