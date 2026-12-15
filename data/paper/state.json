@@ -3358,14 +3358,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-13T15:00:55+00:00  === run start (paper mode) cash $18.56, 1 open ===",
-  "2026-12-13T15:00:58+00:00  [scan] 25 markets pass filters, 21 not recently researched",
-  "2026-12-13T15:00:58+00:00  [research] Iran full airspace closure by December 15, 2026?",
-  "2026-12-13T15:01:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyvdyTxeizm7J2DxJ45B, path: /v1/messages, type: authentication_error)",
-  "2026-12-13T15:01:00+00:00  [research] Will Elon Musk post 40-64 tweets from December 12 to December 14, 2026?",
-  "2026-12-13T15:01:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011ChyvdzHK88zTBW7W3dogZ, path: /v1/messages, type: authentication_error)",
-  "2026-12-13T15:01:00+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?",
-  "2026-12-13T15:01:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Chyvdzkc3zhzb8d9U6Phx, path: /v1/messages, type: authentication_error)",
   "2026-12-13T15:31:02+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-13T15:31:04+00:00  [scan] 26 markets pass filters, 22 not recently researched",
   "2026-12-13T15:31:04+00:00  [research] Will Elon Musk post 40-64 tweets from December 12 to December 14, 2026?",
@@ -4157,6 +4149,14 @@
   "2026-12-15T12:14:47+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
   "2026-12-15T12:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3VaeuGN23ViQWSCcqj4, path: /v1/messages, type: authentication_error)",
   "2026-12-15T12:14:47+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "2026-12-15T12:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3VafMJq9KHN1mRydy4s, path: /v1/messages, type: authentication_error)"
+  "2026-12-15T12:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3VafMJq9KHN1mRydy4s, path: /v1/messages, type: authentication_error)",
+  "2026-12-15T12:44:49+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-15T12:44:52+00:00  [scan] 21 markets pass filters, 18 not recently researched",
+  "2026-12-15T12:44:52+00:00  [research] No change in Bank of England\u2019s interest rates after December 2026 meeting?",
+  "2026-12-15T12:44:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3XspFZCJZJhzcYsJU6G, path: /v1/messages, type: authentication_error)",
+  "2026-12-15T12:44:53+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+  "2026-12-15T12:44:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3Xspm4emeRaX49bcsBv, path: /v1/messages, type: authentication_error)",
+  "2026-12-15T12:44:53+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+  "2026-12-15T12:44:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3XsqBc24Abf8mqd7Kdm, path: /v1/messages, type: authentication_error)"
  ]
 }
