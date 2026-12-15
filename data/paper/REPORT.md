@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-15T19:16:54+00:00 UTC_
+_Updated 2026-12-15T19:47:02+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-15T17:16:21+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-15T17:16:24+00:00  [scan] 18 markets pass filters, 15 not recently researched
-2026-12-15T17:16:24+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
-2026-12-15T17:16:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3taka1yYz9VjiFN5oTq, path: /v1/messages, type: authentication_error)
-2026-12-15T17:16:25+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
-2026-12-15T17:16:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3takzox9WxuDL3R99Pt, path: /v1/messages, type: authentication_error)
-2026-12-15T17:16:25+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 415m and 430m?
-2026-12-15T17:16:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci3tamK9yUsJQ3eLSmemN, path: /v1/messages, type: authentication_error)
 2026-12-15T17:46:28+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-15T17:46:31+00:00  [scan] 17 markets pass filters, 14 not recently researched
 2026-12-15T17:46:31+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-15T19:16:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci43mesKstXhRaJq3zsRg, path: /v1/messages, type: authentication_error)
 2026-12-15T19:16:54+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
 2026-12-15T19:16:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci43mfBffoqhL2YK7UYXE, path: /v1/messages, type: authentication_error)
+2026-12-15T19:46:57+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-15T19:47:01+00:00  [scan] 19 markets pass filters, 16 not recently researched
+2026-12-15T19:47:01+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+2026-12-15T19:47:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci464tKAFFX6iACtYoeSk, path: /v1/messages, type: authentication_error)
+2026-12-15T19:47:02+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
+2026-12-15T19:47:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci464tjD88fBtyxZvTAB1, path: /v1/messages, type: authentication_error)
+2026-12-15T19:47:02+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
+2026-12-15T19:47:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci464u3ZpHAv3CTgewdCk, path: /v1/messages, type: authentication_error)
 ```
