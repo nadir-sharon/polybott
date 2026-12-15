@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-15T02:11:36+00:00 UTC_
+_Updated 2026-12-15T02:12:01+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-15T00:11:03+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-15T00:11:06+00:00  [scan] 17 markets pass filters, 15 not recently researched
-2026-12-15T00:11:06+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
-2026-12-15T00:11:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2YQ3Nv6sQcAn4enWCqf, path: /v1/messages, type: authentication_error)
-2026-12-15T00:11:08+00:00  [research] No change in Bank of England’s interest rates after December 2026 meeting?
-2026-12-15T00:11:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2YQ3uAupBpBB5oe39Bq, path: /v1/messages, type: authentication_error)
-2026-12-15T00:11:08+00:00  [research] Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
-2026-12-15T00:11:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2YQ4KE44WR62voK9nxd, path: /v1/messages, type: authentication_error)
 2026-12-15T00:41:10+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-15T00:41:14+00:00  [scan] 26 markets pass filters, 22 not recently researched
 2026-12-15T00:41:14+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-15T02:11:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2haui9ERc1xTtGp27n7, path: /v1/messages, type: authentication_error)
 2026-12-15T02:11:36+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
 2026-12-15T02:11:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2hav3jiCga4Kjg1cUH2, path: /v1/messages, type: authentication_error)
+2026-12-15T02:11:57+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-15T02:11:59+00:00  [scan] 31 markets pass filters, 27 not recently researched
+2026-12-15T02:11:59+00:00  [research] Russia x Ukraine major prisoner exchange by December 15, 2026?
+2026-12-15T02:12:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2hchQH8nxmFQ8PjnyYv, path: /v1/messages, type: authentication_error)
+2026-12-15T02:12:01+00:00  [research] Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?
+2026-12-15T02:12:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2hchjPFoeMpqx1xXHPG, path: /v1/messages, type: authentication_error)
+2026-12-15T02:12:01+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?
+2026-12-15T02:12:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci2hchyWqhAuAjKxStGRk, path: /v1/messages, type: authentication_error)
 ```
