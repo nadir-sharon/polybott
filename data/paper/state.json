@@ -3358,14 +3358,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-15T23:18:12+00:00  === run start (paper mode) cash $18.56, 1 open ===",
-  "2026-12-15T23:18:15+00:00  [scan] 18 markets pass filters, 15 not recently researched",
-  "2026-12-15T23:18:15+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "2026-12-15T23:18:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci4NBBdz9A1X6JydpccLY, path: /v1/messages, type: authentication_error)",
-  "2026-12-15T23:18:16+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-15T23:18:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci4NBC5mL1QCkUMzgVZzJ, path: /v1/messages, type: authentication_error)",
-  "2026-12-15T23:18:16+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-15T23:18:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci4NBCRrYjdUveXtdL2Ty, path: /v1/messages, type: authentication_error)",
   "2026-12-15T23:48:19+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-15T23:48:23+00:00  [scan] 17 markets pass filters, 14 not recently researched",
   "2026-12-15T23:48:23+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
@@ -4157,6 +4149,14 @@
   "2026-12-17T20:32:47+00:00  [research] Marine Le Pen French presidential odds leader on December 31?",
   "2026-12-17T20:32:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7wB7b11Z73tZc8EWt1L, path: /v1/messages, type: authentication_error)",
   "2026-12-17T20:32:47+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
-  "2026-12-17T20:32:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7wB7tcoFcxzi5tAzmzB, path: /v1/messages, type: authentication_error)"
+  "2026-12-17T20:32:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7wB7tcoFcxzi5tAzmzB, path: /v1/messages, type: authentication_error)",
+  "2026-12-17T21:02:50+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-17T21:02:53+00:00  [scan] 20 markets pass filters, 18 not recently researched",
+  "2026-12-17T21:02:53+00:00  [research] Will Loki die in Avengers: Doomsday?",
+  "2026-12-17T21:02:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7yUHpcXnpnKfKDJyK41, path: /v1/messages, type: authentication_error)",
+  "2026-12-17T21:02:54+00:00  [research] Marine Le Pen French presidential odds leader on December 31?",
+  "2026-12-17T21:02:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7yUJJdUBGcD8QTfu4o2, path: /v1/messages, type: authentication_error)",
+  "2026-12-17T21:02:54+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+  "2026-12-17T21:02:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci7yUJdyUd4ZjrJJWqUwj, path: /v1/messages, type: authentication_error)"
  ]
 }
