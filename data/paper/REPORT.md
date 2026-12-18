@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-18T15:38:37+00:00 UTC_
+_Updated 2026-12-18T15:39:02+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-18T13:38:06+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-18T13:38:10+00:00  [scan] 46 markets pass filters, 43 not recently researched
-2026-12-18T13:38:10+00:00  [research] Will Loki die in Avengers: Doomsday?
-2026-12-18T13:38:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9HNGa8jeDDpfpAPWP2F, path: /v1/messages, type: authentication_error)
-2026-12-18T13:38:11+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-18T13:38:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9HNGzScwEdz2DQxiYGv, path: /v1/messages, type: authentication_error)
-2026-12-18T13:38:11+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
-2026-12-18T13:38:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9HNHK2zDkHVuk8xQ9nB, path: /v1/messages, type: authentication_error)
 2026-12-18T14:08:13+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-18T14:08:16+00:00  [scan] 40 markets pass filters, 37 not recently researched
 2026-12-18T14:08:16+00:00  [research] Will Loki die in Avengers: Doomsday?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-18T15:38:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SYwexHyy1Lr3AoC55t, path: /v1/messages, type: authentication_error)
 2026-12-18T15:38:37+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
 2026-12-18T15:38:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SYwyJv793fyWeonEGV, path: /v1/messages, type: authentication_error)
+2026-12-18T15:38:57+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-18T15:39:00+00:00  [scan] 39 markets pass filters, 36 not recently researched
+2026-12-18T15:39:00+00:00  [research] Will Loki die in Avengers: Doomsday?
+2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SanU79THPdHmyrVtH1, path: /v1/messages, type: authentication_error)
+2026-12-18T15:39:02+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SanvQBzXeXVVeuNvsp, path: /v1/messages, type: authentication_error)
+2026-12-18T15:39:02+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
+2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SaoEkKHT94FXum8Qix, path: /v1/messages, type: authentication_error)
 ```
