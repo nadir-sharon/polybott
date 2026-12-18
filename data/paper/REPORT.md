@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-18T05:05:13+00:00 UTC_
+_Updated 2026-12-18T05:35:21+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-18T03:04:40+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-18T03:04:44+00:00  [scan] 29 markets pass filters, 27 not recently researched
-2026-12-18T03:04:44+00:00  [research] Will Loki die in Avengers: Doomsday?
-2026-12-18T03:04:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8T4hnrnMLdYMg8nAHnS, path: /v1/messages, type: authentication_error)
-2026-12-18T03:04:45+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
-2026-12-18T03:04:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8T4iEeTBDgNLsgeGWoU, path: /v1/messages, type: authentication_error)
-2026-12-18T03:04:45+00:00  [research] Marine Le Pen French presidential odds leader on December 31?
-2026-12-18T03:04:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8T4iXkd34DYi2SZxzgp, path: /v1/messages, type: authentication_error)
 2026-12-18T03:34:47+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-18T03:34:50+00:00  [scan] 22 markets pass filters, 20 not recently researched
 2026-12-18T03:34:50+00:00  [research] Marine Le Pen French presidential odds leader on December 31?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-18T05:05:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8cFWnRgqd1DZnVcBLZr, path: /v1/messages, type: authentication_error)
 2026-12-18T05:05:13+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
 2026-12-18T05:05:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8cFX5nVZdA2thCYdXGB, path: /v1/messages, type: authentication_error)
+2026-12-18T05:35:15+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-18T05:35:19+00:00  [scan] 35 markets pass filters, 32 not recently researched
+2026-12-18T05:35:19+00:00  [research] Will Google have the best AI model at the end of December 2026?
+2026-12-18T05:35:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYjuuepVdFXxRmR1tA, path: /v1/messages, type: authentication_error)
+2026-12-18T05:35:20+00:00  [research] Will Loki die in Avengers: Doomsday?
+2026-12-18T05:35:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYkZqu6KPT5fHFMqD9, path: /v1/messages, type: authentication_error)
+2026-12-18T05:35:21+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-18T05:35:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYkrxvLb3v1NjoSHhc, path: /v1/messages, type: authentication_error)
 ```
