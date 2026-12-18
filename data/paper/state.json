@@ -3358,14 +3358,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-16T08:20:44+00:00  === run start (paper mode) cash $18.56, 1 open ===",
-  "2026-12-16T08:20:47+00:00  [scan] 19 markets pass filters, 16 not recently researched",
-  "2026-12-16T08:20:47+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "2026-12-16T08:20:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci55YkPpunQSnU4BM9cQe, path: /v1/messages, type: authentication_error)",
-  "2026-12-16T08:20:48+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-16T08:20:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci55YkhBGko6HP3AFfsPm, path: /v1/messages, type: authentication_error)",
-  "2026-12-16T08:20:48+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-16T08:20:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci55Ykr79zKgC5rcD9r5R, path: /v1/messages, type: authentication_error)",
   "2026-12-16T08:21:10+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-16T08:21:13+00:00  [scan] 19 markets pass filters, 16 not recently researched",
   "2026-12-16T08:21:13+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
@@ -4157,6 +4149,14 @@
   "2026-12-18T05:35:20+00:00  [research] Will Loki die in Avengers: Doomsday?",
   "2026-12-18T05:35:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYkZqu6KPT5fHFMqD9, path: /v1/messages, type: authentication_error)",
   "2026-12-18T05:35:21+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
-  "2026-12-18T05:35:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYkrxvLb3v1NjoSHhc, path: /v1/messages, type: authentication_error)"
+  "2026-12-18T05:35:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8eYkrxvLb3v1NjoSHhc, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T05:35:54+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-18T05:35:58+00:00  [scan] 35 markets pass filters, 32 not recently researched",
+  "2026-12-18T05:35:58+00:00  [research] Will Google have the best AI model at the end of December 2026?",
+  "2026-12-18T05:35:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8ebbAeAc1x5oBAAGaCQ, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T05:35:59+00:00  [research] Will Loki die in Avengers: Doomsday?",
+  "2026-12-18T05:35:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8ebbWyDbN3Ps5BJipdZ, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T05:35:59+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
+  "2026-12-18T05:35:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8ebbn6kH6L7rGn4GWA7, path: /v1/messages, type: authentication_error)"
  ]
 }
