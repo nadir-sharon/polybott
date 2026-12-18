@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-18T17:39:29+00:00 UTC_
+_Updated 2026-12-18T18:09:36+00:00 UTC_
 
 ## Scoreboard
 
@@ -78,14 +78,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-18T15:38:57+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-18T15:39:00+00:00  [scan] 39 markets pass filters, 36 not recently researched
-2026-12-18T15:39:00+00:00  [research] Will Loki die in Avengers: Doomsday?
-2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SanU79THPdHmyrVtH1, path: /v1/messages, type: authentication_error)
-2026-12-18T15:39:02+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
-2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SanvQBzXeXVVeuNvsp, path: /v1/messages, type: authentication_error)
-2026-12-18T15:39:02+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
-2026-12-18T15:39:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9SaoEkKHT94FXum8Qix, path: /v1/messages, type: authentication_error)
 2026-12-18T16:09:04+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-18T16:09:07+00:00  [scan] 33 markets pass filters, 30 not recently researched
 2026-12-18T16:09:07+00:00  [research] Will Loki die in Avengers: Doomsday?
@@ -118,4 +110,12 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-18T17:39:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9bmYnhCLakxxLNJW56q, path: /v1/messages, type: authentication_error)
 2026-12-18T17:39:29+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
 2026-12-18T17:39:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9bmZ8GyxRYShyhqkH7K, path: /v1/messages, type: authentication_error)
+2026-12-18T18:09:31+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-18T18:09:34+00:00  [scan] 33 markets pass filters, 30 not recently researched
+2026-12-18T18:09:34+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-18T18:09:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9e4h4E7p2yHPa12QLDx, path: /v1/messages, type: authentication_error)
+2026-12-18T18:09:36+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-18T18:09:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9e4hUnR91rj5uchBdre, path: /v1/messages, type: authentication_error)
+2026-12-18T18:09:36+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-18T18:09:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9e4hr6vetSmMdeKkH7Z, path: /v1/messages, type: authentication_error)
 ```
