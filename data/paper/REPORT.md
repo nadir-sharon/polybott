@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-18T22:11:10+00:00 UTC_
+_Updated 2026-12-18T22:41:17+00:00 UTC_
 
 ## Scoreboard
 
@@ -8,31 +8,30 @@ _Updated 2026-12-18T22:11:10+00:00 UTC_
 |---|---|
 | Starting bankroll | $20.00 |
 | Cash now | $18.56 |
-| In open bets (at cost) | $2.18 (1 bets) |
-| Realized profit/loss | **$0.75** |
+| In open bets (at cost) | $0.00 (0 bets) |
+| Realized profit/loss | **-$1.44** |
 | AI research spent | $29.32 |
-| Profit after AI costs | **-$28.57** |
-| Settled bets | 8 (4 won, win rate 50%) |
+| Profit after AI costs | **-$30.76** |
+| Settled bets | 9 (4 won, win rate 44%) |
 
 ## Is the AI better than the market?
 
 Brier score on every resolved market the AI studied (lower is better; 0.25 = coin flip).
 This is the number that matters: if the AI isn't beating the market here, wins are luck.
 
-- Resolved forecasts: **132**
-- AI Brier: **0.178**
+- Resolved forecasts: **133**
+- AI Brier: **0.180**
 - Market Brier: **0.159**
 
 ## Open bets
 
-| Opened | Side | Cost | Price | AI / market | Ends | Market |
-|---|---|---|---|---|---|---|
-| 2026-12-02T00:29 | NO | $2.18 | 0.42 | 0.33 / 0.58 | 2026-12-15 | [US x Iran effective ceasefire continues through December 15, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130) |
+_None._
 
 ## Settled bets (latest 20)
 
 | Closed | Side | Cost | P/L | Market |
 |---|---|---|---|---|
+| 2026-12-18T22:41 | NO | $2.18 | -$2.18 | US x Iran effective ceasefire continues through December 15, 2026? |
 | 2026-12-12T10:52 | NO | $2.13 | -$2.13 | Will voter turnout be 70% or higher in the 2026 Spanish general electi |
 | 2026-12-07T07:11 | YES | $1.15 | -$1.15 | Next Israeli government formed by December 6, 2026? |
 | 2026-12-07T00:39 | NO | $3.04 | $2.01 | US x Iran Effective Ceasefire by November 22? |
@@ -78,15 +77,6 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 ## Activity log (latest 40)
 
 ```
-2026-12-18T20:40:17+00:00  === run start (paper mode) cash $18.56, 1 open ===
-2026-12-18T20:40:21+00:00  [scan] 40 markets pass filters, 37 not recently researched
-2026-12-18T20:40:21+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-18T20:40:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9qZXoCgtqnQ11z9GbRE, path: /v1/messages, type: authentication_error)
-2026-12-18T20:40:22+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-18T20:40:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9qZYDkwerN4LnXZDJ4R, path: /v1/messages, type: authentication_error)
-2026-12-18T20:40:22+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
-2026-12-18T20:40:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9qZYZr4npTr3LsXVYZJ, path: /v1/messages, type: authentication_error)
-2026-12-18T20:40:44+00:00  === run start (paper mode) cash $18.56, 1 open ===
 2026-12-18T20:40:48+00:00  [scan] 39 markets pass filters, 36 not recently researched
 2026-12-18T20:40:48+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
 2026-12-18T20:40:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9qbWca7Xn9w48Xm11SL, path: /v1/messages, type: authentication_error)
@@ -118,4 +108,13 @@ This is the number that matters: if the AI isn't beating the market here, wins a
 2026-12-18T22:11:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9xV9kbzHTngvE9BXEJa, path: /v1/messages, type: authentication_error)
 2026-12-18T22:11:10+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
 2026-12-18T22:11:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9xVA3E1TXhL21aQEh4x, path: /v1/messages, type: authentication_error)
+2026-12-18T22:41:12+00:00  === run start (paper mode) cash $18.56, 1 open ===
+2026-12-18T22:41:12+00:00  [settle] LOST -2.18  NO US x Iran effective ceasefire continues through December 15,
+2026-12-18T22:41:16+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-18T22:41:16+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znLnarbHNpiTLZZZ8Z, path: /v1/messages, type: authentication_error)
+2026-12-18T22:41:17+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znM9v8kFhpQVJdP7HH, path: /v1/messages, type: authentication_error)
+2026-12-18T22:41:17+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znMT22NjkxpZGbC3tZ, path: /v1/messages, type: authentication_error)
 ```

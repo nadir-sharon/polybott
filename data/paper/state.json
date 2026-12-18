@@ -2,30 +2,7 @@
  "created": "2026-11-02T17:29:00+00:00",
  "starting_bankroll": 20.0,
  "cash": 18.564741,
- "positions": {
-  "b59bbd45d4": {
-   "id": "b59bbd45d4",
-   "opened_at": "2026-12-02T00:29:47+00:00",
-   "market_id": "7488574",
-   "event_id": "1486517",
-   "condition_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "end_date": "2026-12-15T20:29:00+00:00",
-   "side": "NO",
-   "token_id": "108825926469048586836652299225427702099491913436153535923130777888146314497743",
-   "shares": 5.05,
-   "avg_price": 0.42,
-   "cost": 2.1825,
-   "fair_prob": 0.5043,
-   "edge": 0.0721,
-   "ai_prob": 0.33,
-   "confidence": "medium",
-   "market_mid": 0.585,
-   "order_id": "paper",
-   "mode": "paper"
-  }
- },
+ "positions": {},
  "closed": [
   {
    "id": "9705fedc88",
@@ -240,6 +217,33 @@
    "closed_at": "2026-12-12T10:52:30+00:00",
    "payout": 0.0,
    "pnl": -2.1316,
+   "won": false,
+   "yes_payout": 1.0
+  },
+  {
+   "id": "b59bbd45d4",
+   "opened_at": "2026-12-02T00:29:47+00:00",
+   "market_id": "7488574",
+   "event_id": "1486517",
+   "condition_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "end_date": "2026-12-15T20:29:00+00:00",
+   "side": "NO",
+   "token_id": "108825926469048586836652299225427702099491913436153535923130777888146314497743",
+   "shares": 5.05,
+   "avg_price": 0.42,
+   "cost": 2.1825,
+   "fair_prob": 0.5043,
+   "edge": 0.0721,
+   "ai_prob": 0.33,
+   "confidence": "medium",
+   "market_mid": 0.585,
+   "order_id": "paper",
+   "mode": "paper",
+   "closed_at": "2026-12-18T22:41:12+00:00",
+   "payout": 0.0,
+   "pnl": -2.1825,
    "won": false,
    "yes_payout": 1.0
   }
@@ -3291,7 +3295,8 @@
    "cost": 0.2875,
    "decision": "edge found",
    "traded": true,
-   "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
+   "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "yes_payout": 1.0
   },
   {
    "ts": "2026-12-02T01:00:10+00:00",
@@ -3354,19 +3359,11 @@
   "2026-11-30": 1.299,
   "2026-12-01": 0.0801,
   "2026-12-07": 0.8551,
-  "2026-12-12": -2.1316
+  "2026-12-12": -2.1316,
+  "2026-12-18": -2.1825
  },
  "halted": null,
  "log": [
-  "2026-12-17T00:56:21+00:00  === run start (paper mode) cash $18.56, 1 open ===",
-  "2026-12-17T00:56:25+00:00  [scan] 18 markets pass filters, 15 not recently researched",
-  "2026-12-17T00:56:25+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "2026-12-17T00:56:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6PUJhVTR8GxHw5M6Lur, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T00:56:27+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-17T00:56:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6PUKJwobhEQS7GWJZ6t, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T00:56:27+00:00  [research] Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-  "2026-12-17T00:56:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6PUKiWA1KHDVxuCNnAc, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T01:26:29+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-17T01:26:33+00:00  [scan] 18 markets pass filters, 15 not recently researched",
   "2026-12-17T01:26:33+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
   "2026-12-17T01:26:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6RmbwHDHvJxEJy8RCXf, path: /v1/messages, type: authentication_error)",
@@ -4157,6 +4154,15 @@
   "2026-12-18T22:11:10+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
   "2026-12-18T22:11:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9xV9kbzHTngvE9BXEJa, path: /v1/messages, type: authentication_error)",
   "2026-12-18T22:11:10+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
-  "2026-12-18T22:11:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9xVA3E1TXhL21aQEh4x, path: /v1/messages, type: authentication_error)"
+  "2026-12-18T22:11:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9xVA3E1TXhL21aQEh4x, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T22:41:12+00:00  === run start (paper mode) cash $18.56, 1 open ===",
+  "2026-12-18T22:41:12+00:00  [settle] LOST -2.18  NO US x Iran effective ceasefire continues through December 15,",
+  "2026-12-18T22:41:16+00:00  [scan] 31 markets pass filters, 31 not recently researched",
+  "2026-12-18T22:41:16+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
+  "2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znLnarbHNpiTLZZZ8Z, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T22:41:17+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znM9v8kFhpQVJdP7HH, path: /v1/messages, type: authentication_error)",
+  "2026-12-18T22:41:17+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
+  "2026-12-18T22:41:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9znMT22NjkxpZGbC3tZ, path: /v1/messages, type: authentication_error)"
  ]
 }
