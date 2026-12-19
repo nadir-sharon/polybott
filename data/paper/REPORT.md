@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-19T01:11:49+00:00 UTC_
+_Updated 2026-12-19T01:41:56+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-18T23:11:19+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-18T23:11:23+00:00  [scan] 37 markets pass filters, 37 not recently researched
-2026-12-18T23:11:23+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-18T23:11:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiA35XzzBXTAbrnUyNPAB, path: /v1/messages, type: authentication_error)
-2026-12-18T23:11:24+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-18T23:11:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiA35YQHm7SmrCBM9xBA6, path: /v1/messages, type: authentication_error)
-2026-12-18T23:11:24+00:00  [research] US strike on Cuba by December 31?
-2026-12-18T23:11:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiA35YgevMRrAMnkQdNTH, path: /v1/messages, type: authentication_error)
 2026-12-18T23:41:26+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-18T23:41:29+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-18T23:41:29+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-19T01:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiACG8oaGkf1giXgeGFW8, path: /v1/messages, type: authentication_error)
 2026-12-19T01:11:49+00:00  [research] US strike on Cuba by December 31?
 2026-12-19T01:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiACG95Sf51pQKwLra2T5, path: /v1/messages, type: authentication_error)
+2026-12-19T01:41:51+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-19T01:41:55+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-19T01:41:55+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZJecoikMfQ2xbnWwe, path: /v1/messages, type: authentication_error)
+2026-12-19T01:41:56+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZJyTJ3YYaJ7LSPfDm, path: /v1/messages, type: authentication_error)
+2026-12-19T01:41:56+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZKEqHnqMiNCn5jNEM, path: /v1/messages, type: authentication_error)
 ```

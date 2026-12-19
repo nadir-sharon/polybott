@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-17T03:57:10+00:00  [scan] 19 markets pass filters, 16 not recently researched",
-  "2026-12-17T03:57:10+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "2026-12-17T03:57:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6dFkjg91oE9QN4LaggE, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T03:57:12+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "2026-12-17T03:57:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6dFmKeZ2DXwMAiNat7Y, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T03:57:12+00:00  [research] Will Loki die in Avengers: Doomsday?",
-  "2026-12-17T03:57:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6dFmov3sxFC1oeu1tbv, path: /v1/messages, type: authentication_error)",
-  "2026-12-17T04:27:14+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-17T04:27:18+00:00  [scan] 15 markets pass filters, 12 not recently researched",
   "2026-12-17T04:27:18+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
   "2026-12-17T04:27:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci6fYzGTmC9ve2MvPbuxe, path: /v1/messages, type: authentication_error)",
@@ -4163,6 +4155,14 @@
   "2026-12-19T01:11:49+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
   "2026-12-19T01:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiACG8oaGkf1giXgeGFW8, path: /v1/messages, type: authentication_error)",
   "2026-12-19T01:11:49+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-19T01:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiACG95Sf51pQKwLra2T5, path: /v1/messages, type: authentication_error)"
+  "2026-12-19T01:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiACG95Sf51pQKwLra2T5, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T01:41:51+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-19T01:41:55+00:00  [scan] 36 markets pass filters, 36 not recently researched",
+  "2026-12-19T01:41:55+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
+  "2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZJecoikMfQ2xbnWwe, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T01:41:56+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
+  "2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZJyTJ3YYaJ7LSPfDm, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T01:41:56+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "2026-12-19T01:41:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiAEZKEqHnqMiNCn5jNEM, path: /v1/messages, type: authentication_error)"
  ]
 }
