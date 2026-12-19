@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-18T01:34:23+00:00  [scan] 26 markets pass filters, 24 not recently researched",
-  "2026-12-18T01:34:23+00:00  [research] Will Loki die in Avengers: Doomsday?",
-  "2026-12-18T01:34:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8LB8gfAnR3G9FYFqwuj, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T01:34:24+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-  "2026-12-18T01:34:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8LB99hLEMt7qaAEAuUU, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T01:34:25+00:00  [research] Marine Le Pen French presidential odds leader on December 31?",
-  "2026-12-18T01:34:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8LB9SoBE1cn9beynkXS, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T02:04:27+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-18T02:04:30+00:00  [scan] 23 markets pass filters, 21 not recently researched",
   "2026-12-18T02:04:30+00:00  [research] Will Loki die in Avengers: Doomsday?",
   "2026-12-18T02:04:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci8NUK5CDmnqQbY5NUDMH, path: /v1/messages, type: authentication_error)",
@@ -4163,6 +4155,14 @@
   "2026-12-19T22:48:42+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
   "2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA3ziKLfMLdJqMUdC2, path: /v1/messages, type: authentication_error)",
   "2026-12-19T22:48:42+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA4HZoaJEtQdbU8n3F, path: /v1/messages, type: authentication_error)"
+  "2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA4HZoaJEtQdbU8n3F, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T23:18:44+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-19T23:18:47+00:00  [scan] 42 markets pass filters, 42 not recently researched",
+  "2026-12-19T23:18:47+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
+  "2026-12-19T23:18:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBwTCPwQGcuTrw7skGT8, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T23:18:48+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+  "2026-12-19T23:18:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBwTCqyrQwQMwDo2P5i5, path: /v1/messages, type: authentication_error)",
+  "2026-12-19T23:18:48+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "2026-12-19T23:18:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBwTD8LPrtAjpFFLVyNT, path: /v1/messages, type: authentication_error)"
  ]
 }
