@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-19T21:17:58+00:00 UTC_
+_Updated 2026-12-19T21:48:04+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-19T19:17:28+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-19T19:17:31+00:00  [scan] 38 markets pass filters, 38 not recently researched
-2026-12-19T19:17:31+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-19T19:17:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBd48JdjWk9zuPA1scDb, path: /v1/messages, type: authentication_error)
-2026-12-19T19:17:32+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
-2026-12-19T19:17:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBd48mAketjhNgymaYd4, path: /v1/messages, type: authentication_error)
-2026-12-19T19:17:32+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-19T19:17:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBd494Hfsu4QF3yttTty, path: /v1/messages, type: authentication_error)
 2026-12-19T19:47:34+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-19T19:47:37+00:00  [scan] 38 markets pass filters, 38 not recently researched
 2026-12-19T19:47:37+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-19T21:17:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBnEjkBRapjRCPLXnDjz, path: /v1/messages, type: authentication_error)
 2026-12-19T21:17:58+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
 2026-12-19T21:17:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBnEk2JCYfNgJjC3VNkD, path: /v1/messages, type: authentication_error)
+2026-12-19T21:48:00+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-19T21:48:02+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-19T21:48:02+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-19T21:48:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBpXsxW5oojEhhm6L2gS, path: /v1/messages, type: authentication_error)
+2026-12-19T21:48:04+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-19T21:48:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBpXtR34zqnqT1KY7Upe, path: /v1/messages, type: authentication_error)
+2026-12-19T21:48:04+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-19T21:48:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBpXtj8JWXw8gxuwXohX, path: /v1/messages, type: authentication_error)
 ```
