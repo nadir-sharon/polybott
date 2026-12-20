@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-18T16:09:07+00:00  [scan] 33 markets pass filters, 30 not recently researched",
-  "2026-12-18T16:09:07+00:00  [research] Will Loki die in Avengers: Doomsday?",
-  "2026-12-18T16:09:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9UsvTXjPxY5qmY5N3rN, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T16:09:08+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-18T16:09:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9Usvtac4hW3SbfdTENo, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T16:09:08+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
-  "2026-12-18T16:09:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9UswEAQdtyF8waUoQmC, path: /v1/messages, type: authentication_error)",
-  "2026-12-18T16:39:11+00:00  === run start (paper mode) cash $18.56, 1 open ===",
   "2026-12-18T16:39:15+00:00  [scan] 33 markets pass filters, 30 not recently researched",
   "2026-12-18T16:39:15+00:00  [research] Will Loki die in Avengers: Doomsday?",
   "2026-12-18T16:39:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Ci9XBBtRk2VZB5pWu625t, path: /v1/messages, type: authentication_error)",
@@ -4163,6 +4155,14 @@
   "2026-12-20T13:23:01+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
   "2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q2ZR8CUw35Y7eVBrz, path: /v1/messages, type: authentication_error)",
   "2026-12-20T13:23:01+00:00  [research] Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-  "2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q2uFov6qR8FpjqawZ, path: /v1/messages, type: authentication_error)"
+  "2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q2uFov6qR8FpjqawZ, path: /v1/messages, type: authentication_error)",
+  "2026-12-20T13:53:03+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-20T13:53:05+00:00  [scan] 35 markets pass filters, 35 not recently researched",
+  "2026-12-20T13:53:05+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
+  "2026-12-20T13:53:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD685pLDbjHV3BqyS3hB, path: /v1/messages, type: authentication_error)",
+  "2026-12-20T13:53:06+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
+  "2026-12-20T13:53:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD686J6QbxuCeyUQ9Jeg, path: /v1/messages, type: authentication_error)",
+  "2026-12-20T13:53:06+00:00  [research] Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+  "2026-12-20T13:53:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD686gRS5vAHYxzNYeLM, path: /v1/messages, type: authentication_error)"
  ]
 }
