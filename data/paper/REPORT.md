@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-20T17:53:50+00:00 UTC_
+_Updated 2026-12-20T17:54:18+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-20T15:53:24+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-20T15:53:27+00:00  [scan] 35 markets pass filters, 35 not recently researched
-2026-12-20T15:53:27+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-20T15:53:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDFJT3bXg9czA2qz1daE, path: /v1/messages, type: authentication_error)
-2026-12-20T15:53:28+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-20T15:53:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDFJTVPkrtfqm6o12dNs, path: /v1/messages, type: authentication_error)
-2026-12-20T15:53:28+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-20T15:53:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDFJTpEX1DLbDc6EEgjt, path: /v1/messages, type: authentication_error)
 2026-12-20T16:23:30+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-20T16:23:32+00:00  [scan] 38 markets pass filters, 38 not recently researched
 2026-12-20T16:23:32+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-20T17:53:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDQUnKJ1BtqZrQM52ehd, path: /v1/messages, type: authentication_error)
 2026-12-20T17:53:49+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
 2026-12-20T17:53:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDQUnfPEyDGtHf7Q3WaZ, path: /v1/messages, type: authentication_error)
+2026-12-20T17:54:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-20T17:54:17+00:00  [scan] 33 markets pass filters, 33 not recently researched
+2026-12-20T17:54:17+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-20T17:54:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDQWsC3nbo9ssGQiN2Wg, path: /v1/messages, type: authentication_error)
+2026-12-20T17:54:18+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-20T17:54:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDQWsdL5MDznqLQ1VjmM, path: /v1/messages, type: authentication_error)
+2026-12-20T17:54:18+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-20T17:54:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDQWsyRbwoGJTENCTS7J, path: /v1/messages, type: authentication_error)
 ```
