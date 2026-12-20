@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-20T12:52:55+00:00 UTC_
+_Updated 2026-12-20T13:23:01+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-20T11:21:55+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-20T11:21:58+00:00  [scan] 36 markets pass filters, 36 not recently researched
-2026-12-20T11:21:58+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-20T11:21:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiCtbjxs8qwbd39DTmYb1, path: /v1/messages, type: authentication_error)
-2026-12-20T11:21:59+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-20T11:21:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiCtbkGDiiF386xBhf3Z2, path: /v1/messages, type: authentication_error)
-2026-12-20T11:21:59+00:00  [research] Will the average Ornn B200 rental price in December 2026 be above $8.40?
-2026-12-20T11:21:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiCtbkTPCFR5WfJfUA6Xk, path: /v1/messages, type: authentication_error)
 2026-12-20T11:52:01+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-20T11:52:04+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-20T11:52:04+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-20T12:52:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD1XveFvC7zgAJKCEDmJ, path: /v1/messages, type: authentication_error)
 2026-12-20T12:52:55+00:00  [research] Will the average Ornn B200 rental price in December 2026 be above $8.40?
 2026-12-20T12:52:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD1Xw1qCUWg6JHNuDrQ4, path: /v1/messages, type: authentication_error)
+2026-12-20T13:22:57+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-20T13:23:00+00:00  [scan] 38 markets pass filters, 38 not recently researched
+2026-12-20T13:23:00+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q26tERunMqg9ALAhz, path: /v1/messages, type: authentication_error)
+2026-12-20T13:23:01+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q2ZR8CUw35Y7eVBrz, path: /v1/messages, type: authentication_error)
+2026-12-20T13:23:01+00:00  [research] Will the average Ornn B200 rental price in December 2026 be above $8.40?
+2026-12-20T13:23:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiD3q2uFov6qR8FpjqawZ, path: /v1/messages, type: authentication_error)
 ```
