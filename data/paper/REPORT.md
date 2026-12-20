@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-20T00:49:07+00:00 UTC_
+_Updated 2026-12-20T01:19:13+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-19T22:48:37+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-19T22:48:40+00:00  [scan] 45 markets pass filters, 45 not recently researched
-2026-12-19T22:48:40+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
-2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA3ZAQq5uVEvzNp7S7, path: /v1/messages, type: authentication_error)
-2026-12-19T22:48:42+00:00  [research] Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
-2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA3ziKLfMLdJqMUdC2, path: /v1/messages, type: authentication_error)
-2026-12-19T22:48:42+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-19T22:48:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBuA4HZoaJEtQdbU8n3F, path: /v1/messages, type: authentication_error)
 2026-12-19T23:18:44+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-19T23:18:47+00:00  [scan] 42 markets pass filters, 42 not recently researched
 2026-12-19T23:18:47+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-20T00:49:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiC4LeZvG6aYFyuRNBX1t, path: /v1/messages, type: authentication_error)
 2026-12-20T00:49:07+00:00  [research] US x Iran effective ceasefire continues through December 25, 2026?
 2026-12-20T00:49:07+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiC4LeziGbmGzDhi2RLBo, path: /v1/messages, type: authentication_error)
+2026-12-20T01:19:09+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-20T01:19:11+00:00  [scan] 42 markets pass filters, 42 not recently researched
+2026-12-20T01:19:11+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?
+2026-12-20T01:19:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiC6dkzLAoooSRwNPAY8o, path: /v1/messages, type: authentication_error)
+2026-12-20T01:19:13+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-20T01:19:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiC6dmSchhRSjazw8T44J, path: /v1/messages, type: authentication_error)
+2026-12-20T01:19:13+00:00  [research] US x Iran effective ceasefire continues through December 25, 2026?
+2026-12-20T01:19:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiC6dmjjDc3B2F5heqh4j, path: /v1/messages, type: authentication_error)
 ```
