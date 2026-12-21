@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-19T13:45:59+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-19T13:46:01+00:00  [scan] 43 markets pass filters, 43 not recently researched",
-  "2026-12-19T13:46:01+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
-  "2026-12-19T13:46:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBBmx2AAVrc1yZqyQFoK, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T13:46:02+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-  "2026-12-19T13:46:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBBmxNjidvsK6MSer5wJ, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T13:46:02+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-19T13:46:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBBmxdrkdXVE9rQPup32, path: /v1/messages, type: authentication_error)",
   "2026-12-19T14:16:04+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-19T14:16:07+00:00  [scan] 47 markets pass filters, 47 not recently researched",
   "2026-12-19T14:16:07+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-21T10:58:59+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
   "2026-12-21T10:58:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEkevY1exznSKLeR4Prs, path: /v1/messages, type: authentication_error)",
   "2026-12-21T10:58:59+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
-  "2026-12-21T10:58:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEkevp8Q3WwZQks8XQxX, path: /v1/messages, type: authentication_error)"
+  "2026-12-21T10:58:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEkevp8Q3WwZQks8XQxX, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T11:29:02+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-21T11:29:04+00:00  [scan] 30 markets pass filters, 30 not recently researched",
+  "2026-12-21T11:29:04+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "2026-12-21T11:29:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEnx2BnsEhqo9HVK9qkR, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T11:29:05+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
+  "2026-12-21T11:29:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEnx2cqVbpQ4fpN6zYD3, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T11:29:05+00:00  [research] AI labs announce 3 Millennium solutions in 2026?",
+  "2026-12-21T11:29:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEnx2uhJ5Lay3wtkkGHy, path: /v1/messages, type: authentication_error)"
  ]
 }
