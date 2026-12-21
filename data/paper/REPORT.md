@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-21T03:56:53+00:00 UTC_
+_Updated 2026-12-21T03:57:21+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-21T01:56:24+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-21T01:56:28+00:00  [scan] 35 markets pass filters, 35 not recently researched
-2026-12-21T01:56:28+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-21T01:56:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiE3HUgevT37jyswAMN8A, path: /v1/messages, type: authentication_error)
-2026-12-21T01:56:28+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-21T01:56:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiE3HV8vpxxcHNW8dNLyU, path: /v1/messages, type: authentication_error)
-2026-12-21T01:56:29+00:00  [research] AI labs announce 3 Millennium solutions in 2026?
-2026-12-21T01:56:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiE3HVUGq1GP7UAA7Ymms, path: /v1/messages, type: authentication_error)
 2026-12-21T02:26:30+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-21T02:26:33+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-21T02:26:33+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-21T03:56:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiECU3VgQw88zf8j3mKgz, path: /v1/messages, type: authentication_error)
 2026-12-21T03:56:53+00:00  [research] Will Elon Musk post 90-114 tweets from December 19 to December 21, 2026?
 2026-12-21T03:56:53+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiECU3qmm1vAdcLLurSXN, path: /v1/messages, type: authentication_error)
+2026-12-21T03:57:17+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-21T03:57:19+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-21T03:57:19+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-21T03:57:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiECW4wohE6pKAmVNzTbf, path: /v1/messages, type: authentication_error)
+2026-12-21T03:57:21+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?
+2026-12-21T03:57:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiECW5N6xQpoTdZQDouBe, path: /v1/messages, type: authentication_error)
+2026-12-21T03:57:21+00:00  [research] Will Elon Musk post 90-114 tweets from December 19 to December 21, 2026?
+2026-12-21T03:57:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiECW5hTGtwUHvC9aPXuf, path: /v1/messages, type: authentication_error)
 ```
