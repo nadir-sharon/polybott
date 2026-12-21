@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-19T19:47:34+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-19T19:47:37+00:00  [scan] 38 markets pass filters, 38 not recently researched",
-  "2026-12-19T19:47:37+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
-  "2026-12-19T19:47:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBfMFed7oXWx4NRyPtGg, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T19:47:38+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-  "2026-12-19T19:47:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBfMG5urqVv2Z5DToGHX, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T19:47:38+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
-  "2026-12-19T19:47:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBfMGMnX6qHPBbYAKmbA, path: /v1/messages, type: authentication_error)",
   "2026-12-19T20:17:40+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-19T20:17:43+00:00  [scan] 39 markets pass filters, 39 not recently researched",
   "2026-12-19T20:17:43+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-21T17:00:36+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
   "2026-12-21T17:00:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFEEKsXgaHgzWoeyhJsd, path: /v1/messages, type: authentication_error)",
   "2026-12-21T17:00:36+00:00  [research] Will Export-control chip security become law this year?",
-  "2026-12-21T17:00:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFEELG6TTKNCghsgnT4K, path: /v1/messages, type: authentication_error)"
+  "2026-12-21T17:00:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFEELG6TTKNCghsgnT4K, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T17:30:40+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-21T17:30:42+00:00  [scan] 37 markets pass filters, 37 not recently researched",
+  "2026-12-21T17:30:42+00:00  [research] Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXWC6jJkXab2j17NqK, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T17:30:43+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+  "2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXWvVeur2S3gc7NRiX, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T17:30:43+00:00  [research] Will Export-control chip security become law this year?",
+  "2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXXF6Wumq6fF96WxPy, path: /v1/messages, type: authentication_error)"
  ]
 }

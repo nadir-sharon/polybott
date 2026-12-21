@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-21T17:00:36+00:00 UTC_
+_Updated 2026-12-21T17:30:43+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-21T15:00:05+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-21T15:00:10+00:00  [scan] 28 markets pass filters, 28 not recently researched
-2026-12-21T15:00:10+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-21T15:00:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF53gg4rtLLvJXAw9mDr, path: /v1/messages, type: authentication_error)
-2026-12-21T15:00:11+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
-2026-12-21T15:00:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF53hVRbXNFCuea4SXkf, path: /v1/messages, type: authentication_error)
-2026-12-21T15:00:11+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?
-2026-12-21T15:00:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF53hwxxipHY4B9RiohW, path: /v1/messages, type: authentication_error)
 2026-12-21T15:30:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-21T15:30:16+00:00  [scan] 28 markets pass filters, 28 not recently researched
 2026-12-21T15:30:16+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-21T17:00:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFEEKsXgaHgzWoeyhJsd, path: /v1/messages, type: authentication_error)
 2026-12-21T17:00:36+00:00  [research] Will Export-control chip security become law this year?
 2026-12-21T17:00:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFEELG6TTKNCghsgnT4K, path: /v1/messages, type: authentication_error)
+2026-12-21T17:30:40+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-21T17:30:42+00:00  [scan] 37 markets pass filters, 37 not recently researched
+2026-12-21T17:30:42+00:00  [research] Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXWC6jJkXab2j17NqK, path: /v1/messages, type: authentication_error)
+2026-12-21T17:30:43+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
+2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXWvVeur2S3gc7NRiX, path: /v1/messages, type: authentication_error)
+2026-12-21T17:30:43+00:00  [research] Will Export-control chip security become law this year?
+2026-12-21T17:30:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiFGXXF6Wumq6fF96WxPy, path: /v1/messages, type: authentication_error)
 ```
