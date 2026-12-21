@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-19T16:46:57+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-19T16:47:00+00:00  [scan] 42 markets pass filters, 42 not recently researched",
-  "2026-12-19T16:47:00+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
-  "2026-12-19T16:47:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBRaQvDQXQG3q5QGCSQu, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T16:47:01+00:00  [research] Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-  "2026-12-19T16:47:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBRaRLzxu6aRYP2JwvF2, path: /v1/messages, type: authentication_error)",
-  "2026-12-19T16:47:01+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-19T16:47:01+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiBRaRdNfsRnFNW6qLAqN, path: /v1/messages, type: authentication_error)",
   "2026-12-19T17:17:03+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-19T17:17:06+00:00  [scan] 44 markets pass filters, 44 not recently researched",
   "2026-12-19T17:17:06+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-21T13:59:56+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
   "2026-12-21T13:59:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEzTGFxt2Yo7wZ8XQscR, path: /v1/messages, type: authentication_error)",
   "2026-12-21T13:59:56+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
-  "2026-12-21T13:59:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEzTGohmP52Njze3pTaP, path: /v1/messages, type: authentication_error)"
+  "2026-12-21T13:59:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiEzTGohmP52Njze3pTaP, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T14:29:58+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-21T14:30:02+00:00  [scan] 32 markets pass filters, 32 not recently researched",
+  "2026-12-21T14:30:02+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "2026-12-21T14:30:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF2kR5zjeDYf2aQaFb14, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T14:30:03+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+  "2026-12-21T14:30:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF2kRXn1EuQTh31ds7f8, path: /v1/messages, type: authentication_error)",
+  "2026-12-21T14:30:03+00:00  [research] Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
+  "2026-12-21T14:30:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiF2kRurUQwFJpeanAksM, path: /v1/messages, type: authentication_error)"
  ]
 }
