@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-22T10:36:21+00:00 UTC_
+_Updated 2026-12-22T11:06:27+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-22T09:05:34+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-22T09:05:36+00:00  [scan] 37 markets pass filters, 37 not recently researched
-2026-12-22T09:05:36+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-22T09:05:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGVpUfZ6NgVfhMwC8Xn3, path: /v1/messages, type: authentication_error)
-2026-12-22T09:05:38+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-22T09:05:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGVpV1tvz1WGbGrKvTpa, path: /v1/messages, type: authentication_error)
-2026-12-22T09:05:38+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
-2026-12-22T09:05:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGVpVBZXPNm1mMMhAzgg, path: /v1/messages, type: authentication_error)
 2026-12-22T09:35:40+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-22T09:35:43+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-22T09:35:43+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-22T10:36:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGcjhHWjYYBxDkK9duNP, path: /v1/messages, type: authentication_error)
 2026-12-22T10:36:21+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
 2026-12-22T10:36:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGcjhY92SwxmLUNyoABM, path: /v1/messages, type: authentication_error)
+2026-12-22T11:06:23+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-22T11:06:26+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-22T11:06:26+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
+2026-12-22T11:06:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGf2qquS6wqTTAm5WhBR, path: /v1/messages, type: authentication_error)
+2026-12-22T11:06:27+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-22T11:06:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGf2rFideLwKLcKafbhZ, path: /v1/messages, type: authentication_error)
+2026-12-22T11:06:27+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
+2026-12-22T11:06:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGf2rbJLSXowsSurp76w, path: /v1/messages, type: authentication_error)
 ```
