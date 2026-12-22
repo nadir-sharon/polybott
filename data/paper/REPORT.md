@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-22T15:07:43+00:00 UTC_
+_Updated 2026-12-22T15:37:51+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-22T13:36:52+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-22T13:36:55+00:00  [scan] 37 markets pass filters, 37 not recently researched
-2026-12-22T13:36:55+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-22T13:36:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGrWPRjA5ej5Q42dp5CP, path: /v1/messages, type: authentication_error)
-2026-12-22T13:36:56+00:00  [research] Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-2026-12-22T13:36:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGrWPrn2eeCw4jNcTAZu, path: /v1/messages, type: authentication_error)
-2026-12-22T13:36:56+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
-2026-12-22T13:36:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGrWQB87DXKCApzMS2ar, path: /v1/messages, type: authentication_error)
 2026-12-22T14:06:58+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-22T14:07:01+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-22T14:07:01+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-22T15:07:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGyRy5TrwoT1LFxNBk4i, path: /v1/messages, type: authentication_error)
 2026-12-22T15:07:43+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
 2026-12-22T15:07:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGyRyUmrUaMr3P7k4QYm, path: /v1/messages, type: authentication_error)
+2026-12-22T15:37:46+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-22T15:37:49+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-22T15:37:49+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-22T15:37:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiH1jBBw3M6Q1heAMyvxA, path: /v1/messages, type: authentication_error)
+2026-12-22T15:37:50+00:00  [research] Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+2026-12-22T15:37:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiH1jBgT7rwZ74wBu8dTu, path: /v1/messages, type: authentication_error)
+2026-12-22T15:37:51+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-22T15:37:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiH1jC7G9ossJkx2CjB5L, path: /v1/messages, type: authentication_error)
 ```
