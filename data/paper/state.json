@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-20T14:53:13+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-20T14:53:16+00:00  [scan] 33 markets pass filters, 33 not recently researched",
-  "2026-12-20T14:53:16+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
-  "2026-12-20T14:53:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDAiEeJTcA8GZj7jBPxL, path: /v1/messages, type: authentication_error)",
-  "2026-12-20T14:53:16+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
-  "2026-12-20T14:53:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDAiF9pi4iKbeGZ6FCTa, path: /v1/messages, type: authentication_error)",
-  "2026-12-20T14:53:17+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-20T14:53:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiDAiFarv2NPgEMHANGZF, path: /v1/messages, type: authentication_error)",
   "2026-12-20T15:23:19+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-20T15:23:22+00:00  [scan] 34 markets pass filters, 34 not recently researched",
   "2026-12-20T15:23:22+00:00  [research] Will Russia announce a new forced mobilization by December 31, 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-22T12:06:38+00:00  [research] Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
   "2026-12-22T12:06:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGjd2ZzngfFREXqNpghP, path: /v1/messages, type: authentication_error)",
   "2026-12-22T12:06:38+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-  "2026-12-22T12:06:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGjd2sMABNQDohyXEKWt, path: /v1/messages, type: authentication_error)"
+  "2026-12-22T12:06:38+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGjd2sMABNQDohyXEKWt, path: /v1/messages, type: authentication_error)",
+  "2026-12-22T12:36:40+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-22T12:36:43+00:00  [scan] 36 markets pass filters, 36 not recently researched",
+  "2026-12-22T12:36:43+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
+  "2026-12-22T12:36:44+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGmvBFayAVu8UCEU4DNx, path: /v1/messages, type: authentication_error)",
+  "2026-12-22T12:36:44+00:00  [research] Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "2026-12-22T12:36:44+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGmvBcfTsgT6CW6Uc7mm, path: /v1/messages, type: authentication_error)",
+  "2026-12-22T12:36:44+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+  "2026-12-22T12:36:44+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGmvBuGwdrckTKMU6Atr, path: /v1/messages, type: authentication_error)"
  ]
 }
