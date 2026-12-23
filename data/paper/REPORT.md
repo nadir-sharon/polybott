@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-23T04:12:13+00:00 UTC_
+_Updated 2026-12-23T04:42:19+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-23T02:11:46+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-23T02:11:48+00:00  [scan] 36 markets pass filters, 36 not recently researched
-2026-12-23T02:11:48+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-23T02:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiHr5BWgc2oNjFfbcUyfb, path: /v1/messages, type: authentication_error)
-2026-12-23T02:11:49+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
-2026-12-23T02:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiHr5Bzx4EtMor66zXvKx, path: /v1/messages, type: authentication_error)
-2026-12-23T02:11:49+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
-2026-12-23T02:11:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiHr5CLYYrkxT1yVGpf3C, path: /v1/messages, type: authentication_error)
 2026-12-23T02:41:51+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-23T02:41:54+00:00  [scan] 32 markets pass filters, 32 not recently researched
 2026-12-23T02:41:54+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-23T04:12:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ1Fe4vxWmzJptjdfNFf, path: /v1/messages, type: authentication_error)
 2026-12-23T04:12:12+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
 2026-12-23T04:12:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ1FekcfojKj2xTKvjw9, path: /v1/messages, type: authentication_error)
+2026-12-23T04:42:15+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-23T04:42:18+00:00  [scan] 28 markets pass filters, 28 not recently researched
+2026-12-23T04:42:18+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-23T04:42:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmCWXJcngb6R9oU3t, path: /v1/messages, type: authentication_error)
+2026-12-23T04:42:18+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
+2026-12-23T04:42:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmeJK1C9357LFhs2q, path: /v1/messages, type: authentication_error)
+2026-12-23T04:42:19+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
+2026-12-23T04:42:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmyPuPmYjV3DykSMD, path: /v1/messages, type: authentication_error)
 ```
