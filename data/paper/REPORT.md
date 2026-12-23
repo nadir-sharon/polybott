@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-23T06:13:05+00:00 UTC_
+_Updated 2026-12-23T06:43:12+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-23T04:42:15+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-23T04:42:18+00:00  [scan] 28 markets pass filters, 28 not recently researched
-2026-12-23T04:42:18+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-23T04:42:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmCWXJcngb6R9oU3t, path: /v1/messages, type: authentication_error)
-2026-12-23T04:42:18+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
-2026-12-23T04:42:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmeJK1C9357LFhs2q, path: /v1/messages, type: authentication_error)
-2026-12-23T04:42:19+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
-2026-12-23T04:42:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJ3YmyPuPmYjV3DykSMD, path: /v1/messages, type: authentication_error)
 2026-12-23T05:12:20+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-23T05:12:23+00:00  [scan] 29 markets pass filters, 29 not recently researched
 2026-12-23T05:12:23+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-23T06:13:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJAUE8va8n7kQDVFEeSH, path: /v1/messages, type: authentication_error)
 2026-12-23T06:13:05+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
 2026-12-23T06:13:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJAUEdSoDymkjdJQ2gJ8, path: /v1/messages, type: authentication_error)
+2026-12-23T06:43:07+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-23T06:43:11+00:00  [scan] 30 markets pass filters, 30 not recently researched
+2026-12-23T06:43:11+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-23T06:43:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJCmS6URqYQvxgUVFAbn, path: /v1/messages, type: authentication_error)
+2026-12-23T06:43:12+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
+2026-12-23T06:43:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJCmSehdEXEeZmuyHnky, path: /v1/messages, type: authentication_error)
+2026-12-23T06:43:12+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-23T06:43:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJCmT8irm8hyY9ShsQPG, path: /v1/messages, type: authentication_error)
 ```
