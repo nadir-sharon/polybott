@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-23T19:17:10+00:00 UTC_
+_Updated 2026-12-23T19:47:18+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-23T17:16:33+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-23T17:16:37+00:00  [scan] 25 markets pass filters, 25 not recently researched
-2026-12-23T17:16:37+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-23T17:16:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiK355PNXLoh3UHMeLktR, path: /v1/messages, type: authentication_error)
-2026-12-23T17:16:39+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
-2026-12-23T17:16:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiK355xMYVPm79RTKYbbS, path: /v1/messages, type: authentication_error)
-2026-12-23T17:16:39+00:00  [research] Will Google have the best AI model at the end of December 2026?
-2026-12-23T17:16:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiK356KRgJLCCsbfL12Mf, path: /v1/messages, type: authentication_error)
 2026-12-23T17:46:41+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-23T17:46:44+00:00  [scan] 22 markets pass filters, 22 not recently researched
 2026-12-23T17:46:44+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-23T19:17:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKCG7XTqFLCU3J3p6yDr, path: /v1/messages, type: authentication_error)
 2026-12-23T19:17:10+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
 2026-12-23T19:17:10+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKCG7tYHgYfDEsGBCkJY, path: /v1/messages, type: authentication_error)
+2026-12-23T19:47:12+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-23T19:47:16+00:00  [scan] 27 markets pass filters, 27 not recently researched
+2026-12-23T19:47:16+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-23T19:47:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKEZP6nsannQbAyDgRM5, path: /v1/messages, type: authentication_error)
+2026-12-23T19:47:18+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-23T19:47:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKEZPeHH5oKC9r1B1eGi, path: /v1/messages, type: authentication_error)
+2026-12-23T19:47:18+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
+2026-12-23T19:47:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKEZPzd3CdUjGtcewEAH, path: /v1/messages, type: authentication_error)
 ```
