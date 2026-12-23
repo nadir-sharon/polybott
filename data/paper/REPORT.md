@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-23T14:15:23+00:00 UTC_
+_Updated 2026-12-23T14:45:30+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-23T12:14:53+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-23T12:14:55+00:00  [scan] 29 markets pass filters, 29 not recently researched
-2026-12-23T12:14:55+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-23T12:14:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJe4iUbgWqUNpCSq7UnN, path: /v1/messages, type: authentication_error)
-2026-12-23T12:14:57+00:00  [research] Will Google have the best AI model at the end of December 2026?
-2026-12-23T12:14:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJe4iwd4BrqH1z4msYbr, path: /v1/messages, type: authentication_error)
-2026-12-23T12:14:57+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?
-2026-12-23T12:14:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJe4jDzEuK4kzg9bw2ax, path: /v1/messages, type: authentication_error)
 2026-12-23T12:44:59+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-23T12:45:02+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-23T12:45:02+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-23T14:15:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJoFRm7VWtxams6BnKJR, path: /v1/messages, type: authentication_error)
 2026-12-23T14:15:23+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
 2026-12-23T14:15:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJoFS4y5cxdjQUEHBS5X, path: /v1/messages, type: authentication_error)
+2026-12-23T14:45:26+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-23T14:45:28+00:00  [scan] 25 markets pass filters, 25 not recently researched
+2026-12-23T14:45:28+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-23T14:45:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJqYa7rxY4zmgh8VgVvL, path: /v1/messages, type: authentication_error)
+2026-12-23T14:45:30+00:00  [research] Will Nicolás Maduro be the leader of Venezuela end of 2026?
+2026-12-23T14:45:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJqYab97BVVrNvSpiXRX, path: /v1/messages, type: authentication_error)
+2026-12-23T14:45:30+00:00  [research] Will Google have the best AI model at the end of December 2026?
+2026-12-23T14:45:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJqYasGSUdeUoWbDCCXF, path: /v1/messages, type: authentication_error)
 ```
