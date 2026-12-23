@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-23T21:48:08+00:00 UTC_
+_Updated 2026-12-23T22:18:13+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-23T20:17:20+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-23T20:17:23+00:00  [scan] 27 markets pass filters, 27 not recently researched
-2026-12-23T20:17:23+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-23T20:17:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKGrZv8BExA8Wce5KcBV, path: /v1/messages, type: authentication_error)
-2026-12-23T20:17:24+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-23T20:17:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKGraTNAqcmJZvLh2zq3, path: /v1/messages, type: authentication_error)
-2026-12-23T20:17:24+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
-2026-12-23T20:17:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKGrapTJVMz5vGZ4WEN7, path: /v1/messages, type: authentication_error)
 2026-12-23T20:47:27+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-23T20:47:30+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-23T20:47:30+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-23T21:48:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKPmr3uSvhnUXfgxrzob, path: /v1/messages, type: authentication_error)
 2026-12-23T21:48:08+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
 2026-12-23T21:48:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKPmrC69mGanWi5ufRrT, path: /v1/messages, type: authentication_error)
+2026-12-23T22:18:10+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-23T22:18:13+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-23T22:18:13+00:00  [research] US strike on Cuba by December 31?
+2026-12-23T22:18:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKS4veS2YsezAcTxwJoM, path: /v1/messages, type: authentication_error)
+2026-12-23T22:18:13+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-23T22:18:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKS4vspj84tsULnLzwAK, path: /v1/messages, type: authentication_error)
+2026-12-23T22:18:13+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-23T22:18:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKS4w2FszWoB5hKURgPw, path: /v1/messages, type: authentication_error)
 ```
