@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T12:52:45+00:00 UTC_
+_Updated 2026-12-24T13:22:51+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T11:21:53+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T11:21:55+00:00  [scan] 32 markets pass filters, 32 not recently researched
-2026-12-24T11:21:55+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
-2026-12-24T11:21:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLTqDjSpEXRgnK2fEfGz, path: /v1/messages, type: authentication_error)
-2026-12-24T11:21:57+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-24T11:21:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLTqEAje4osNXJ7f1RPn, path: /v1/messages, type: authentication_error)
-2026-12-24T11:21:57+00:00  [research] Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend?
-2026-12-24T11:21:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLTqESrDBz9MF1t5rCRM, path: /v1/messages, type: authentication_error)
 2026-12-24T11:51:59+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T11:52:02+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-24T11:52:02+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T12:52:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLakoYMfcDVyo1H8hu5h, path: /v1/messages, type: authentication_error)
 2026-12-24T12:52:45+00:00  [research] Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend?
 2026-12-24T12:52:45+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLakotCVswASKS5FpT81, path: /v1/messages, type: authentication_error)
+2026-12-24T13:22:47+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T13:22:49+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-24T13:22:49+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
+2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3wptkGmuS3NhDLG1j, path: /v1/messages, type: authentication_error)
+2026-12-24T13:22:51+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3xKQbUN86H9eiSKTP, path: /v1/messages, type: authentication_error)
+2026-12-24T13:22:51+00:00  [research] Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend?
+2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3xgyWtgWroF56rPPu, path: /v1/messages, type: authentication_error)
 ```
