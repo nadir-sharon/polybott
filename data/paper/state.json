@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-22T10:36:17+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-22T10:36:20+00:00  [scan] 36 markets pass filters, 36 not recently researched",
-  "2026-12-22T10:36:20+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-22T10:36:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGcjgwfdf33VCVQSR339, path: /v1/messages, type: authentication_error)",
-  "2026-12-22T10:36:20+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
-  "2026-12-22T10:36:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGcjhHWjYYBxDkK9duNP, path: /v1/messages, type: authentication_error)",
-  "2026-12-22T10:36:21+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-  "2026-12-22T10:36:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiGcjhY92SwxmLUNyoABM, path: /v1/messages, type: authentication_error)",
   "2026-12-22T11:06:23+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-22T11:06:26+00:00  [scan] 34 markets pass filters, 34 not recently researched",
   "2026-12-22T11:06:26+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-24T07:51:12+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?",
   "2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm8N19KUL7LeV7NSA8, path: /v1/messages, type: authentication_error)",
   "2026-12-24T07:51:12+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm8dtQbypfihK6Ezi3, path: /v1/messages, type: authentication_error)"
+  "2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm8dtQbypfihK6Ezi3, path: /v1/messages, type: authentication_error)",
+  "2026-12-24T08:21:14+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-24T08:21:17+00:00  [scan] 34 markets pass filters, 34 not recently researched",
+  "2026-12-24T08:21:17+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-24T08:21:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLE4JwhXAiEEviVPUnaQ, path: /v1/messages, type: authentication_error)",
+  "2026-12-24T08:21:19+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?",
+  "2026-12-24T08:21:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLE4KN1eqNbG3LxYMYni, path: /v1/messages, type: authentication_error)",
+  "2026-12-24T08:21:19+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
+  "2026-12-24T08:21:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLE4KdP1mZgZasRxLoFp, path: /v1/messages, type: authentication_error)"
  ]
 }
