@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T07:21:05+00:00 UTC_
+_Updated 2026-12-24T07:51:12+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T05:50:10+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T05:50:13+00:00  [scan] 30 markets pass filters, 30 not recently researched
-2026-12-24T05:50:13+00:00  [research] US strike on Cuba by December 31?
-2026-12-24T05:50:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL2Y7raxvedZaGJswnjH, path: /v1/messages, type: authentication_error)
-2026-12-24T05:50:14+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
-2026-12-24T05:50:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL2Y8NrCCCy51M8RvFsH, path: /v1/messages, type: authentication_error)
-2026-12-24T05:50:14+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-24T05:50:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL2Y8mQPQ4724ZsqBThY, path: /v1/messages, type: authentication_error)
 2026-12-24T06:20:17+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T06:20:20+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-24T06:20:20+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T07:21:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL9TwKYJ9x5YeKTZkBm9, path: /v1/messages, type: authentication_error)
 2026-12-24T07:21:05+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
 2026-12-24T07:21:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL9TwcebDeSXAR5keKhD, path: /v1/messages, type: authentication_error)
+2026-12-24T07:51:08+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T07:51:11+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-24T07:51:11+00:00  [research] US strike on Cuba by December 31?
+2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm7xCeC9JioZ7YiFVx, path: /v1/messages, type: authentication_error)
+2026-12-24T07:51:12+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
+2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm8N19KUL7LeV7NSA8, path: /v1/messages, type: authentication_error)
+2026-12-24T07:51:12+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-24T07:51:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLBm8dtQbypfihK6Ezi3, path: /v1/messages, type: authentication_error)
 ```
