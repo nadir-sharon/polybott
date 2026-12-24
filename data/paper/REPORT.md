@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T22:25:14+00:00 UTC_
+_Updated 2026-12-24T22:25:48+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T20:24:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T20:24:46+00:00  [scan] 32 markets pass filters, 32 not recently researched
-2026-12-24T20:24:46+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-24T20:24:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMBEACHkft8DS1aakmCw, path: /v1/messages, type: authentication_error)
-2026-12-24T20:24:48+00:00  [research] Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?
-2026-12-24T20:24:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMBEAeKUqPepcT5gJbez, path: /v1/messages, type: authentication_error)
-2026-12-24T20:24:48+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-24T20:24:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMBEB4Nz6XEb3sPap45m, path: /v1/messages, type: authentication_error)
 2026-12-24T20:54:50+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T20:54:53+00:00  [scan] 34 markets pass filters, 34 not recently researched
 2026-12-24T20:54:53+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T22:25:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMLQsdyiSwztv8EwbrBS, path: /v1/messages, type: authentication_error)
 2026-12-24T22:25:14+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
 2026-12-24T22:25:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMLQt1ZKBATkCSvWXtsi, path: /v1/messages, type: authentication_error)
+2026-12-24T22:25:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T22:25:46+00:00  [scan] 28 markets pass filters, 28 not recently researched
+2026-12-24T22:25:46+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-24T22:25:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMLTLBTanAjf32ySwi4K, path: /v1/messages, type: authentication_error)
+2026-12-24T22:25:48+00:00  [research] Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?
+2026-12-24T22:25:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMLTLjCSQP9wTcv9c5Fb, path: /v1/messages, type: authentication_error)
+2026-12-24T22:25:48+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-24T22:25:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMLTM8GRdK9AQs8Nxnzs, path: /v1/messages, type: authentication_error)
 ```
