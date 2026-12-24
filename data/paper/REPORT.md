@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T18:54:28+00:00 UTC_
+_Updated 2026-12-24T19:24:34+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T17:23:37+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T17:23:40+00:00  [scan] 26 markets pass filters, 26 not recently researched
-2026-12-24T17:23:40+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
-2026-12-24T17:23:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLwR94FLdmNNp59wA9oM, path: /v1/messages, type: authentication_error)
-2026-12-24T17:23:41+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-24T17:23:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLwR9aFX1T4TWLDEX5pk, path: /v1/messages, type: authentication_error)
-2026-12-24T17:23:41+00:00  [research] Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?
-2026-12-24T17:23:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLwR9u75AkTrTHyacDjr, path: /v1/messages, type: authentication_error)
 2026-12-24T17:24:05+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T17:24:08+00:00  [scan] 26 markets pass filters, 26 not recently researched
 2026-12-24T17:24:08+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T18:54:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiM4LeGqYAEPAojoJd9Za, path: /v1/messages, type: authentication_error)
 2026-12-24T18:54:28+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
 2026-12-24T18:54:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiM4LeeQxb7rNy3UVk4Ed, path: /v1/messages, type: authentication_error)
+2026-12-24T19:24:30+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T19:24:33+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-24T19:24:33+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-24T19:24:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiM6dnUAQ1w9Y48rN9g9m, path: /v1/messages, type: authentication_error)
+2026-12-24T19:24:34+00:00  [research] Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?
+2026-12-24T19:24:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiM6dnux8y3SLQ6PVYCe2, path: /v1/messages, type: authentication_error)
+2026-12-24T19:24:34+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
+2026-12-24T19:24:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiM6doFnQ8djZitLuQJUC, path: /v1/messages, type: authentication_error)
 ```
