@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T02:19:26+00:00 UTC_
+_Updated 2026-12-24T02:49:33+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T00:48:36+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T00:48:39+00:00  [scan] 31 markets pass filters, 31 not recently researched
-2026-12-24T00:48:39+00:00  [research] US strike on Cuba by December 31?
-2026-12-24T00:48:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKdYKh41DVV2hVHc6eJQ, path: /v1/messages, type: authentication_error)
-2026-12-24T00:48:40+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
-2026-12-24T00:48:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKdYKuhnZBz2qZzaoMzB, path: /v1/messages, type: authentication_error)
-2026-12-24T00:48:40+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
-2026-12-24T00:48:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKdYL4NrjubcuhzFKrFz, path: /v1/messages, type: authentication_error)
 2026-12-24T01:18:42+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T01:18:44+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-24T01:18:44+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T02:19:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKkTjJ3wuez2gHoFr7VD, path: /v1/messages, type: authentication_error)
 2026-12-24T02:19:25+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
 2026-12-24T02:19:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKkTjfsjRCHvErRLMKgt, path: /v1/messages, type: authentication_error)
+2026-12-24T02:49:28+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T02:49:31+00:00  [scan] 33 markets pass filters, 33 not recently researched
+2026-12-24T02:49:31+00:00  [research] US strike on Cuba by December 31?
+2026-12-24T02:49:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKnkvSERG5aywRBUscV5, path: /v1/messages, type: authentication_error)
+2026-12-24T02:49:32+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
+2026-12-24T02:49:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKnkvwjwUG9euVaENiBW, path: /v1/messages, type: authentication_error)
+2026-12-24T02:49:32+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?
+2026-12-24T02:49:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiKnkwNHnijTmjiwG1rt6, path: /v1/messages, type: authentication_error)
 ```
