@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-24T15:23:16+00:00 UTC_
+_Updated 2026-12-24T15:53:22+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-24T13:22:47+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-24T13:22:49+00:00  [scan] 31 markets pass filters, 31 not recently researched
-2026-12-24T13:22:49+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
-2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3wptkGmuS3NhDLG1j, path: /v1/messages, type: authentication_error)
-2026-12-24T13:22:51+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3xKQbUN86H9eiSKTP, path: /v1/messages, type: authentication_error)
-2026-12-24T13:22:51+00:00  [research] Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend?
-2026-12-24T13:22:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLd3xgyWtgWroF56rPPu, path: /v1/messages, type: authentication_error)
 2026-12-24T13:52:53+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-24T13:52:55+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-24T13:52:55+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-24T15:23:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLnEa7mu1xdXJ1VUcJcr, path: /v1/messages, type: authentication_error)
 2026-12-24T15:23:16+00:00  [research] Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?
 2026-12-24T15:23:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLnEaTMhBbayNE1tij7E, path: /v1/messages, type: authentication_error)
+2026-12-24T15:53:18+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-24T15:53:20+00:00  [scan] 28 markets pass filters, 28 not recently researched
+2026-12-24T15:53:20+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?
+2026-12-24T15:53:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLpXg3vJSNYwZLWyr1cy, path: /v1/messages, type: authentication_error)
+2026-12-24T15:53:22+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-24T15:53:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLpXgePE5iGppnHtyyCd, path: /v1/messages, type: authentication_error)
+2026-12-24T15:53:22+00:00  [research] Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?
+2026-12-24T15:53:22+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLpXgyEMSr8zTSwA4sjJ, path: /v1/messages, type: authentication_error)
 ```
