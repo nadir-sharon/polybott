@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-23T08:43:36+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-23T08:43:39+00:00  [scan] 28 markets pass filters, 28 not recently researched",
-  "2026-12-23T08:43:39+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-23T08:43:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJMxFFTkGHrJZ5iijrZA, path: /v1/messages, type: authentication_error)",
-  "2026-12-23T08:43:40+00:00  [research] Will the Houthis successfully target shipping by December 31, 2026?",
-  "2026-12-23T08:43:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJMxFqg6AKffJx4YXawo, path: /v1/messages, type: authentication_error)",
-  "2026-12-23T08:43:40+00:00  [research] Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-  "2026-12-23T08:43:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiJMxGLhKvdxgDCWToATR, path: /v1/messages, type: authentication_error)",
   "2026-12-23T09:13:43+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-23T09:13:46+00:00  [scan] 32 markets pass filters, 32 not recently researched",
   "2026-12-23T09:13:46+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-25T05:57:56+00:00  [research] Will \"Avengers: Doomsday\" gross at least $140M on its 2nd weekend?",
   "2026-12-25T05:57:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMvw484RUzMZ66GS8NdP, path: /v1/messages, type: authentication_error)",
   "2026-12-25T05:57:56+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-  "2026-12-25T05:57:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMvw4Sud2AjxhehQR4i6, path: /v1/messages, type: authentication_error)"
+  "2026-12-25T05:57:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMvw4Sud2AjxhehQR4i6, path: /v1/messages, type: authentication_error)",
+  "2026-12-25T06:27:58+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-25T06:28:00+00:00  [scan] 26 markets pass filters, 26 not recently researched",
+  "2026-12-25T06:28:00+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
+  "2026-12-25T06:28:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMyEB8SaZm7h7KBuNL2x, path: /v1/messages, type: authentication_error)",
+  "2026-12-25T06:28:02+00:00  [research] Will Export-control chip security become law this year?",
+  "2026-12-25T06:28:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMyEBciuEP3f33nB88s9, path: /v1/messages, type: authentication_error)",
+  "2026-12-25T06:28:02+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+  "2026-12-25T06:28:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMyEBtq84tCDSgEyLS5Y, path: /v1/messages, type: authentication_error)"
  ]
 }
