@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-25T07:28:14+00:00 UTC_
+_Updated 2026-12-25T07:58:20+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-25T05:27:45+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-25T05:27:48+00:00  [scan] 29 markets pass filters, 29 not recently researched
-2026-12-25T05:27:48+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-25T05:27:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMtdv79rZB8jnU1QNRjM, path: /v1/messages, type: authentication_error)
-2026-12-25T05:27:50+00:00  [research] Will "Avengers: Doomsday" gross at least $140M on its 2nd weekend?
-2026-12-25T05:27:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMtdvavQoTjV4USkMofG, path: /v1/messages, type: authentication_error)
-2026-12-25T05:27:50+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
-2026-12-25T05:27:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiMtdw5hBDjRWe5yXraAn, path: /v1/messages, type: authentication_error)
 2026-12-25T05:57:52+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-25T05:57:54+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-25T05:57:54+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-25T07:28:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiN3pSxNBbfs5jNKcg5Qt, path: /v1/messages, type: authentication_error)
 2026-12-25T07:28:14+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
 2026-12-25T07:28:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiN3pTEyQTGBqXnRgZAnU, path: /v1/messages, type: authentication_error)
+2026-12-25T07:58:16+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-25T07:58:18+00:00  [scan] 23 markets pass filters, 23 not recently researched
+2026-12-25T07:58:18+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-25T07:58:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiN67aR3WcUb4CJTdj7Me, path: /v1/messages, type: authentication_error)
+2026-12-25T07:58:20+00:00  [research] Will "Avengers: Doomsday" gross at least $140M on its 2nd weekend?
+2026-12-25T07:58:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiN67asaJYvyM493nZFBH, path: /v1/messages, type: authentication_error)
+2026-12-25T07:58:20+00:00  [research] Will Export-control chip security become law this year?
+2026-12-25T07:58:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiN67bBS1rpi1xxVximMf, path: /v1/messages, type: authentication_error)
 ```
