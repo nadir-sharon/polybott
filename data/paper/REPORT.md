@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-25T16:01:05+00:00 UTC_
+_Updated 2026-12-25T16:31:12+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-25T14:00:25+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-25T14:00:28+00:00  [scan] 26 markets pass filters, 26 not recently researched
-2026-12-25T14:00:28+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-25T14:00:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNZjQ4b2Q9LNAbM9h3tb, path: /v1/messages, type: authentication_error)
-2026-12-25T14:00:30+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
-2026-12-25T14:00:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNZjQgJPJPGJh7Cuy2uR, path: /v1/messages, type: authentication_error)
-2026-12-25T14:00:30+00:00  [research] Will Export-control chip security become law this year?
-2026-12-25T14:00:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNZjR85cMTzaANvqHN4P, path: /v1/messages, type: authentication_error)
 2026-12-25T14:30:33+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-25T14:30:37+00:00  [scan] 25 markets pass filters, 25 not recently researched
 2026-12-25T14:30:37+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-25T16:01:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNivgiZTBYvLtGX7G4ga, path: /v1/messages, type: authentication_error)
 2026-12-25T16:01:04+00:00  [research] Will Export-control chip security become law this year?
 2026-12-25T16:01:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNivhBLJSrh7uECi2FY5, path: /v1/messages, type: authentication_error)
+2026-12-25T16:31:07+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-25T16:31:10+00:00  [scan] 28 markets pass filters, 28 not recently researched
+2026-12-25T16:31:10+00:00  [research] US strike on Cuba by December 31?
+2026-12-25T16:31:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNmDuxk1EcEVApGzy99q, path: /v1/messages, type: authentication_error)
+2026-12-25T16:31:12+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-25T16:31:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNmDvbSGuGPzYfgMgHDQ, path: /v1/messages, type: authentication_error)
+2026-12-25T16:31:12+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
+2026-12-25T16:31:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNmDw4TtbrAUYiEP7te1, path: /v1/messages, type: authentication_error)
 ```
