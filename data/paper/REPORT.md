@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T13:07:29+00:00 UTC_
+_Updated 2026-12-26T13:37:36+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T11:06:58+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T11:07:01+00:00  [scan] 33 markets pass filters, 33 not recently researched
-2026-12-26T11:07:01+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T11:07:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQEK7XYcqVRUCEKuy1HE, path: /v1/messages, type: authentication_error)
-2026-12-26T11:07:02+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T11:07:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQEK81aBY7YhEcz6oJV8, path: /v1/messages, type: authentication_error)
-2026-12-26T11:07:02+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
-2026-12-26T11:07:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQEK8M9pw1o52iUX22NN, path: /v1/messages, type: authentication_error)
 2026-12-26T11:37:04+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T11:37:07+00:00  [scan] 38 markets pass filters, 38 not recently researched
 2026-12-26T11:37:07+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T13:07:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQPVrUmoZxmEuQRH6euf, path: /v1/messages, type: authentication_error)
 2026-12-26T13:07:29+00:00  [research] Will Elon Musk post 400-419 tweets from December 22 to December 29, 2026?
 2026-12-26T13:07:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQPVrqMdmugTpQJUChuW, path: /v1/messages, type: authentication_error)
+2026-12-26T13:37:31+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T13:37:34+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-26T13:37:34+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T13:37:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQRnztkQrShSJC3h9gob, path: /v1/messages, type: authentication_error)
+2026-12-26T13:37:36+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-26T13:37:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQRo1Qzgt64XpSB4FPtW, path: /v1/messages, type: authentication_error)
+2026-12-26T13:37:36+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
+2026-12-26T13:37:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQRo1mqW6cgXzZDkhBst, path: /v1/messages, type: authentication_error)
 ```
