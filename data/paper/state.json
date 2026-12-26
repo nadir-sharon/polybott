@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-24T06:50:24+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-24T06:50:27+00:00  [scan] 32 markets pass filters, 32 not recently researched",
-  "2026-12-24T06:50:27+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-24T06:50:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL78XY3HLxWDucPfDhfc, path: /v1/messages, type: authentication_error)",
-  "2026-12-24T06:50:28+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?",
-  "2026-12-24T06:50:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL78Y52nFRinT6iTGKtZ, path: /v1/messages, type: authentication_error)",
-  "2026-12-24T06:50:28+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
-  "2026-12-24T06:50:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiL78YTbnjnhvHFL9A427, path: /v1/messages, type: authentication_error)",
   "2026-12-24T07:20:31+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-24T07:20:34+00:00  [scan] 32 markets pass filters, 32 not recently researched",
   "2026-12-24T07:20:34+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-26T04:04:48+00:00  [research] Will Elon Musk post 115-139 tweets from December 24 to December 26, 2026?",
   "2026-12-26T04:04:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPg7eDhY695yVedfrzvM, path: /v1/messages, type: authentication_error)",
   "2026-12-26T04:04:48+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-  "2026-12-26T04:04:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPg7eS6i3HJWjxXGMje1, path: /v1/messages, type: authentication_error)"
+  "2026-12-26T04:04:48+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPg7eS6i3HJWjxXGMje1, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T04:34:50+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-26T04:34:53+00:00  [scan] 29 markets pass filters, 29 not recently researched",
+  "2026-12-26T04:34:53+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-26T04:34:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiQiWsgZ2jFtbMZDkts, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T04:34:54+00:00  [research] Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
+  "2026-12-26T04:34:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiQipUChmgEJpUqdBv9, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T04:34:54+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+  "2026-12-26T04:34:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiQj2suQdpJj3hLqRbx, path: /v1/messages, type: authentication_error)"
  ]
 }
