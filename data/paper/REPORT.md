@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T07:35:51+00:00 UTC_
+_Updated 2026-12-26T08:05:57+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T05:35:25+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T05:35:28+00:00  [scan] 31 markets pass filters, 31 not recently researched
-2026-12-26T05:35:28+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T05:35:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPo2hMPq5xCW62U31DAo, path: /v1/messages, type: authentication_error)
-2026-12-26T05:35:29+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T05:35:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPo2hiicHxzfgsb6wskt, path: /v1/messages, type: authentication_error)
-2026-12-26T05:35:29+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
-2026-12-26T05:35:29+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPo2hyayaP4vEhBFjmsQ, path: /v1/messages, type: authentication_error)
 2026-12-26T06:05:31+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T06:05:33+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-26T06:05:33+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T07:35:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPxD59PVypsY7xwBmXjK, path: /v1/messages, type: authentication_error)
 2026-12-26T07:35:51+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
 2026-12-26T07:35:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPxD5T1P9rCqFaKDgMAH, path: /v1/messages, type: authentication_error)
+2026-12-26T08:05:53+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T08:05:56+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-26T08:05:56+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWAhyE3irQunLgkjvx, path: /v1/messages, type: authentication_error)
+2026-12-26T08:05:57+00:00  [research] Will the U.S. invade Cuba in 2026?
+2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWB4oBmsbWM5vVhTUR, path: /v1/messages, type: authentication_error)
+2026-12-26T08:05:57+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWBKgCovXPQi9K1XQA, path: /v1/messages, type: authentication_error)
 ```
