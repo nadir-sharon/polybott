@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T16:38:40+00:00 UTC_
+_Updated 2026-12-26T17:08:46+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T14:38:11+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T14:38:14+00:00  [scan] 40 markets pass filters, 40 not recently researched
-2026-12-26T14:38:14+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T14:38:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQWRJGFEwXwGFCMgxXSk, path: /v1/messages, type: authentication_error)
-2026-12-26T14:38:15+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T14:38:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQWRJbaf2tXRqxbSCKk7, path: /v1/messages, type: authentication_error)
-2026-12-26T14:38:15+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
-2026-12-26T14:38:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQWRJpUuZTLdFHmV8weu, path: /v1/messages, type: authentication_error)
 2026-12-26T15:08:17+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T15:08:20+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-26T15:08:20+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T16:38:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQfbtgGMF3qJBxhfPhRm, path: /v1/messages, type: authentication_error)
 2026-12-26T16:38:40+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
 2026-12-26T16:38:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQfbtuR3S8CERZbfDRHp, path: /v1/messages, type: authentication_error)
+2026-12-26T17:08:42+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T17:08:45+00:00  [scan] 43 markets pass filters, 43 not recently researched
+2026-12-26T17:08:45+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu1y2L2nd1x4rRpQLy, path: /v1/messages, type: authentication_error)
+2026-12-26T17:08:46+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu2LLrRd1yV7CqavJM, path: /v1/messages, type: authentication_error)
+2026-12-26T17:08:46+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu2ZyjG3Q5y5LJaYhQ, path: /v1/messages, type: authentication_error)
 ```
