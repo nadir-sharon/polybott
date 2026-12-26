@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T21:09:57+00:00 UTC_
+_Updated 2026-12-26T21:40:03+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T19:39:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T19:39:15+00:00  [scan] 34 markets pass filters, 34 not recently researched
-2026-12-26T19:39:15+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNgczi93CRTNc68GBT, path: /v1/messages, type: authentication_error)
-2026-12-26T19:39:17+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNgzKDJAC2QFRUk1Be, path: /v1/messages, type: authentication_error)
-2026-12-26T19:39:17+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
-2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNhEhqGLpjDe9BA1iH, path: /v1/messages, type: authentication_error)
 2026-12-26T19:39:36+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T19:39:39+00:00  [scan] 34 markets pass filters, 34 not recently researched
 2026-12-26T19:39:39+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T21:09:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiR2Hj2HHvURNTiTGqnrd, path: /v1/messages, type: authentication_error)
 2026-12-26T21:09:57+00:00  [research] Will Export-control chip security become law this year?
 2026-12-26T21:09:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiR2HjEBgZCgCBbTH9AYH, path: /v1/messages, type: authentication_error)
+2026-12-26T21:39:59+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T21:40:02+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-26T21:40:02+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T21:40:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiR4aq1tqCjFyu1zEkW9n, path: /v1/messages, type: authentication_error)
+2026-12-26T21:40:03+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-26T21:40:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiR4aqLFj5hhoQ2Jtj5LU, path: /v1/messages, type: authentication_error)
+2026-12-26T21:40:03+00:00  [research] Will AI-chip export licensing become law this year?
+2026-12-26T21:40:03+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiR4aqYeSat81hAynkFq1, path: /v1/messages, type: authentication_error)
 ```
