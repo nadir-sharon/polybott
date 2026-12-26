@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T17:38:52+00:00 UTC_
+_Updated 2026-12-26T18:08:58+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T15:38:23+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T15:38:26+00:00  [scan] 37 markets pass filters, 37 not recently researched
-2026-12-26T15:38:26+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T15:38:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQb1ZuFVYuK9HNrbU24g, path: /v1/messages, type: authentication_error)
-2026-12-26T15:38:27+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-26T15:38:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQb1aGpQcexpSyQsZpCE, path: /v1/messages, type: authentication_error)
-2026-12-26T15:38:27+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T15:38:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQb1aUyAwQucGUBWEm2W, path: /v1/messages, type: authentication_error)
 2026-12-26T16:08:30+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T16:08:32+00:00  [scan] 40 markets pass filters, 40 not recently researched
 2026-12-26T16:08:32+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T17:38:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQkC9RT1arbmSxcEWyCL, path: /v1/messages, type: authentication_error)
 2026-12-26T17:38:52+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
 2026-12-26T17:38:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQkC9dqqRdPDxhrvEx5i, path: /v1/messages, type: authentication_error)
+2026-12-26T18:08:55+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T18:08:57+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-26T18:08:57+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T18:08:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQnVH9W5Kn49dwSGUHmn, path: /v1/messages, type: authentication_error)
+2026-12-26T18:08:58+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-26T18:08:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQnVHWaFf2ndosAVcxvy, path: /v1/messages, type: authentication_error)
+2026-12-26T18:08:58+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
+2026-12-26T18:08:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQnVHiybFoEJbjmX7nig, path: /v1/messages, type: authentication_error)
 ```
