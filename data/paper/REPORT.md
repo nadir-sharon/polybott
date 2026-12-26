@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T19:09:11+00:00 UTC_
+_Updated 2026-12-26T19:39:17+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T17:08:42+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T17:08:45+00:00  [scan] 43 markets pass filters, 43 not recently researched
-2026-12-26T17:08:45+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu1y2L2nd1x4rRpQLy, path: /v1/messages, type: authentication_error)
-2026-12-26T17:08:46+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu2LLrRd1yV7CqavJM, path: /v1/messages, type: authentication_error)
-2026-12-26T17:08:46+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T17:08:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQhu2ZyjG3Q5y5LJaYhQ, path: /v1/messages, type: authentication_error)
 2026-12-26T17:38:48+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T17:38:51+00:00  [scan] 40 markets pass filters, 40 not recently researched
 2026-12-26T17:38:51+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T19:09:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQs5aREVs9QpKRQJL8D2, path: /v1/messages, type: authentication_error)
 2026-12-26T19:09:11+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
 2026-12-26T19:09:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQs5adP9oUiUXVtJjsmJ, path: /v1/messages, type: authentication_error)
+2026-12-26T19:39:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T19:39:15+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-26T19:39:15+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNgczi93CRTNc68GBT, path: /v1/messages, type: authentication_error)
+2026-12-26T19:39:17+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNgzKDJAC2QFRUk1Be, path: /v1/messages, type: authentication_error)
+2026-12-26T19:39:17+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
+2026-12-26T19:39:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQuNhEhqGLpjDe9BA1iH, path: /v1/messages, type: authentication_error)
 ```
