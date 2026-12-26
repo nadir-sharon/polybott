@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T04:34:54+00:00 UTC_
+_Updated 2026-12-26T04:35:17+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T02:34:28+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T02:34:31+00:00  [scan] 29 markets pass filters, 29 not recently researched
-2026-12-26T02:34:31+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T02:34:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZELmqThocnhAPBbXHm, path: /v1/messages, type: authentication_error)
-2026-12-26T02:34:31+00:00  [research] Will Elon Musk post 65-89 tweets from December 24 to December 26, 2026?
-2026-12-26T02:34:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEM5T2fJW8apgiqPVA, path: /v1/messages, type: authentication_error)
-2026-12-26T02:34:31+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T02:34:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEMJbN18MPpU667o2Z, path: /v1/messages, type: authentication_error)
 2026-12-26T03:04:33+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T03:04:36+00:00  [scan] 29 markets pass filters, 29 not recently researched
 2026-12-26T03:04:36+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T04:34:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiQipUChmgEJpUqdBv9, path: /v1/messages, type: authentication_error)
 2026-12-26T04:34:54+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
 2026-12-26T04:34:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiQj2suQdpJj3hLqRbx, path: /v1/messages, type: authentication_error)
+2026-12-26T04:35:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T04:35:16+00:00  [scan] 29 markets pass filters, 29 not recently researched
+2026-12-26T04:35:16+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T04:35:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiST4k5uHhdvyjDAXE8, path: /v1/messages, type: authentication_error)
+2026-12-26T04:35:17+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+2026-12-26T04:35:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiSTTKAvX1eRAybevgr, path: /v1/messages, type: authentication_error)
+2026-12-26T04:35:17+00:00  [research] Will the average Ornn B300 rental price in December 2026 be above $10.50?
+2026-12-26T04:35:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPiSTjviCPcs1YsqGzQ7, path: /v1/messages, type: authentication_error)
 ```
