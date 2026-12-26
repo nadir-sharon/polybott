@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T09:06:09+00:00 UTC_
+_Updated 2026-12-26T09:36:15+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T07:05:42+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T07:05:45+00:00  [scan] 32 markets pass filters, 32 not recently researched
-2026-12-26T07:05:45+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T07:05:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPuuyjzw3Ft6qHwL3BM1, path: /v1/messages, type: authentication_error)
-2026-12-26T07:05:46+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T07:05:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPuuz7KbqHcYb2RYAc1Y, path: /v1/messages, type: authentication_error)
-2026-12-26T07:05:46+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
-2026-12-26T07:05:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPuuzNTSPWtT224ZLe6V, path: /v1/messages, type: authentication_error)
 2026-12-26T07:35:48+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T07:35:50+00:00  [scan] 35 markets pass filters, 35 not recently researched
 2026-12-26T07:35:50+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T09:06:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ56RqDKTUc8RupFko3w, path: /v1/messages, type: authentication_error)
 2026-12-26T09:06:09+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
 2026-12-26T09:06:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ56S5rEsovsV2d6xAdB, path: /v1/messages, type: authentication_error)
+2026-12-26T09:36:11+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T09:36:14+00:00  [scan] 32 markets pass filters, 32 not recently researched
+2026-12-26T09:36:14+00:00  [research] Will the U.S. invade Cuba in 2026?
+2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZ5ypzN55DcrTqp49, path: /v1/messages, type: authentication_error)
+2026-12-26T09:36:15+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZT4FbAsWAZ7G9PUi, path: /v1/messages, type: authentication_error)
+2026-12-26T09:36:15+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZhwwAo4m58XQfQ88, path: /v1/messages, type: authentication_error)
 ```
