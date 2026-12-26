@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T02:34:32+00:00 UTC_
+_Updated 2026-12-26T03:04:37+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T00:34:04+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T00:34:07+00:00  [scan] 33 markets pass filters, 33 not recently researched
-2026-12-26T00:34:07+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T00:34:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPQ3rrVEc2PoV1vTparj, path: /v1/messages, type: authentication_error)
-2026-12-26T00:34:08+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-26T00:34:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPQ3s9rVcWMGPRebsBHc, path: /v1/messages, type: authentication_error)
-2026-12-26T00:34:08+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T00:34:08+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPQ3sNVEG77WQ4oW8zeK, path: /v1/messages, type: authentication_error)
 2026-12-26T01:04:10+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T01:04:13+00:00  [scan] 32 markets pass filters, 32 not recently researched
 2026-12-26T01:04:13+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T02:34:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEM5T2fJW8apgiqPVA, path: /v1/messages, type: authentication_error)
 2026-12-26T02:34:31+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
 2026-12-26T02:34:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEMJbN18MPpU667o2Z, path: /v1/messages, type: authentication_error)
+2026-12-26T03:04:33+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T03:04:36+00:00  [scan] 29 markets pass filters, 29 not recently researched
+2026-12-26T03:04:36+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T03:04:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPbXQvLj1L2J9hm9S1y6, path: /v1/messages, type: authentication_error)
+2026-12-26T03:04:37+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+2026-12-26T03:04:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPbXRDgx6jgbGHZ6kZnM, path: /v1/messages, type: authentication_error)
+2026-12-26T03:04:37+00:00  [research] Will Elon Musk post 115-139 tweets from December 24 to December 26, 2026?
+2026-12-26T03:04:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPbXRSqX2C7i3g6qPTwe, path: /v1/messages, type: authentication_error)
 ```
