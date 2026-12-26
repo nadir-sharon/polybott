@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-24T10:51:47+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-24T10:51:49+00:00  [scan] 35 markets pass filters, 35 not recently researched",
-  "2026-12-24T10:51:49+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-24T10:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLRY4PApJ4HbAVzQqtvz, path: /v1/messages, type: authentication_error)",
-  "2026-12-24T10:51:50+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?",
-  "2026-12-24T10:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLRY4nih3JC2PEuLDjCh, path: /v1/messages, type: authentication_error)",
-  "2026-12-24T10:51:50+00:00  [research] Will Anthropic have the best AI model at the end of December 2026?",
-  "2026-12-24T10:51:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiLRY54astbj25EgCkixD, path: /v1/messages, type: authentication_error)",
   "2026-12-24T11:21:53+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-24T11:21:55+00:00  [scan] 32 markets pass filters, 32 not recently researched",
   "2026-12-24T11:21:55+00:00  [research] Will Tesla sell a Cybercab for 30k or less in 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-26T08:05:57+00:00  [research] Will the U.S. invade Cuba in 2026?",
   "2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWB4oBmsbWM5vVhTUR, path: /v1/messages, type: authentication_error)",
   "2026-12-26T08:05:57+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-  "2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWBKgCovXPQi9K1XQA, path: /v1/messages, type: authentication_error)"
+  "2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWBKgCovXPQi9K1XQA, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T08:35:59+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-26T08:36:01+00:00  [scan] 32 markets pass filters, 32 not recently researched",
+  "2026-12-26T08:36:01+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-26T08:36:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ2oGCaHmrSn2iRT9xyr, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T08:36:02+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+  "2026-12-26T08:36:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ2oGb9FvK8DUfjCkn4M, path: /v1/messages, type: authentication_error)",
+  "2026-12-26T08:36:02+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-26T08:36:02+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ2oGrG5QrTC7qWTabpC, path: /v1/messages, type: authentication_error)"
  ]
 }
