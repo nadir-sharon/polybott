@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T20:09:46+00:00 UTC_
+_Updated 2026-12-26T20:39:52+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T18:39:01+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T18:39:03+00:00  [scan] 40 markets pass filters, 40 not recently researched
-2026-12-26T18:39:03+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T18:39:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQpnRncLMMzQKSEjxxif, path: /v1/messages, type: authentication_error)
-2026-12-26T18:39:05+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
-2026-12-26T18:39:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQpnSAw12H1yJogjoQao, path: /v1/messages, type: authentication_error)
-2026-12-26T18:39:05+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T18:39:05+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQpnSQp5Z9beJtdnn1f7, path: /v1/messages, type: authentication_error)
 2026-12-26T19:09:07+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T19:09:10+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-26T19:09:10+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T20:09:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQwhXKv6nSxmPQKkHgC2, path: /v1/messages, type: authentication_error)
 2026-12-26T20:09:46+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
 2026-12-26T20:09:46+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQwhXZJTfjHzrTcqo8xm, path: /v1/messages, type: authentication_error)
+2026-12-26T20:39:48+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T20:39:51+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-26T20:39:51+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T20:39:51+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQyzd3fFJXRN8rRBGYSP, path: /v1/messages, type: authentication_error)
+2026-12-26T20:39:51+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-26T20:39:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQyzdPk3ySCZvH5R6fio, path: /v1/messages, type: authentication_error)
+2026-12-26T20:39:52+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?
+2026-12-26T20:39:52+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQyzdce2t8Lb3U2WeXjM, path: /v1/messages, type: authentication_error)
 ```
