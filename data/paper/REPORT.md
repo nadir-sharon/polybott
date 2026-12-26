@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T01:34:20+00:00 UTC_
+_Updated 2026-12-26T02:04:26+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-25T23:33:52+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-25T23:33:54+00:00  [scan] 31 markets pass filters, 31 not recently researched
-2026-12-25T23:33:54+00:00  [research] US strike on Cuba by December 31?
-2026-12-25T23:33:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPKTaECjuH8iqihqmqxT, path: /v1/messages, type: authentication_error)
-2026-12-25T23:33:55+00:00  [research] Will Elon Musk post 65-89 tweets from December 24 to December 26, 2026?
-2026-12-25T23:33:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPKTaXJXoj59aT24n5Bp, path: /v1/messages, type: authentication_error)
-2026-12-25T23:33:55+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-25T23:33:56+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPKTamhXf1orgEW98tFD, path: /v1/messages, type: authentication_error)
 2026-12-26T00:03:58+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T00:04:01+00:00  [scan] 34 markets pass filters, 34 not recently researched
 2026-12-26T00:04:01+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T01:34:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPUe72SqLhxLCfzRGNUg, path: /v1/messages, type: authentication_error)
 2026-12-26T01:34:20+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
 2026-12-26T01:34:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPUe7E6gyh9nFNPKowZN, path: /v1/messages, type: authentication_error)
+2026-12-26T02:04:22+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T02:04:25+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-26T02:04:25+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T02:04:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPWwFMTZ958q4BLEVQ91, path: /v1/messages, type: authentication_error)
+2026-12-26T02:04:26+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-26T02:04:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPWwFf3xR7rJnqmM6Mhy, path: /v1/messages, type: authentication_error)
+2026-12-26T02:04:26+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-26T02:04:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPWwFshZmAjDpw8CxFZP, path: /v1/messages, type: authentication_error)
 ```
