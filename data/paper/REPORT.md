@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T09:36:43+00:00 UTC_
+_Updated 2026-12-26T10:06:49+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T08:05:53+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T08:05:56+00:00  [scan] 34 markets pass filters, 34 not recently researched
-2026-12-26T08:05:56+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWAhyE3irQunLgkjvx, path: /v1/messages, type: authentication_error)
-2026-12-26T08:05:57+00:00  [research] Will the U.S. invade Cuba in 2026?
-2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWB4oBmsbWM5vVhTUR, path: /v1/messages, type: authentication_error)
-2026-12-26T08:05:57+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T08:05:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPzWBKgCovXPQi9K1XQA, path: /v1/messages, type: authentication_error)
 2026-12-26T08:35:59+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T08:36:01+00:00  [scan] 32 markets pass filters, 32 not recently researched
 2026-12-26T08:36:01+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T09:36:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7RetJAZLDD4cgbXqqT, path: /v1/messages, type: authentication_error)
 2026-12-26T09:36:43+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
 2026-12-26T09:36:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7RfNZY7CKvunLZRpzS, path: /v1/messages, type: authentication_error)
+2026-12-26T10:06:45+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T10:06:48+00:00  [scan] 35 markets pass filters, 35 not recently researched
+2026-12-26T10:06:48+00:00  [research] Will the U.S. invade Cuba in 2026?
+2026-12-26T10:06:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ9inVeyPAd2XaqtVdW3, path: /v1/messages, type: authentication_error)
+2026-12-26T10:06:49+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T10:06:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ9io2eKoHGGXPTgvsGU, path: /v1/messages, type: authentication_error)
+2026-12-26T10:06:49+00:00  [research] Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+2026-12-26T10:06:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ9ioNykmgjcPA7wXTYX, path: /v1/messages, type: authentication_error)
 ```
