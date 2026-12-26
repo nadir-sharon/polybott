@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-26T03:04:37+00:00 UTC_
+_Updated 2026-12-26T03:34:43+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-26T01:04:10+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-26T01:04:13+00:00  [scan] 32 markets pass filters, 32 not recently researched
-2026-12-26T01:04:13+00:00  [research] US strike on Cuba by December 31?
-2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLynfS6Ha9SjMVMyWD, path: /v1/messages, type: authentication_error)
-2026-12-26T01:04:14+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLz628txwVamYCEyhU, path: /v1/messages, type: authentication_error)
-2026-12-26T01:04:14+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
-2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLzJRSZWgh5ek3Do5S, path: /v1/messages, type: authentication_error)
 2026-12-26T01:34:16+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-26T01:34:19+00:00  [scan] 30 markets pass filters, 30 not recently researched
 2026-12-26T01:34:19+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-26T03:04:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPbXRDgx6jgbGHZ6kZnM, path: /v1/messages, type: authentication_error)
 2026-12-26T03:04:37+00:00  [research] Will Elon Musk post 115-139 tweets from December 24 to December 26, 2026?
 2026-12-26T03:04:37+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPbXRSqX2C7i3g6qPTwe, path: /v1/messages, type: authentication_error)
+2026-12-26T03:34:39+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-26T03:34:42+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-26T03:34:42+00:00  [research] US strike on Cuba by December 31?
+2026-12-26T03:34:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPdpY6tK2ViKYfssUFNr, path: /v1/messages, type: authentication_error)
+2026-12-26T03:34:43+00:00  [research] Will Elon Musk post 115-139 tweets from December 24 to December 26, 2026?
+2026-12-26T03:34:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPdpYREy2oCMma1kzYhh, path: /v1/messages, type: authentication_error)
+2026-12-26T03:34:43+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-26T03:34:43+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPdpYdt1JE4C3G74om4n, path: /v1/messages, type: authentication_error)
 ```
