@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-26T01:04:10+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-26T01:04:13+00:00  [scan] 32 markets pass filters, 32 not recently researched",
-  "2026-12-26T01:04:13+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLynfS6Ha9SjMVMyWD, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T01:04:14+00:00  [research] Houthis capture Taiz city by December 31?",
-  "2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLz628txwVamYCEyhU, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T01:04:14+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-  "2026-12-26T01:04:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPSLzJRSZWgh5ek3Do5S, path: /v1/messages, type: authentication_error)",
   "2026-12-26T01:34:16+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-26T01:34:19+00:00  [scan] 30 markets pass filters, 30 not recently researched",
   "2026-12-26T01:34:19+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-27T22:17:14+00:00  [research] Houthis capture Taiz city by December 31?",
   "2026-12-27T22:17:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT1EE16LBtnbyLtaQrns, path: /v1/messages, type: authentication_error)",
   "2026-12-27T22:17:14+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-27T22:17:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT1EEHTHmSDQUWHwpa4J, path: /v1/messages, type: authentication_error)"
+  "2026-12-27T22:17:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT1EEHTHmSDQUWHwpa4J, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T22:47:16+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-27T22:47:19+00:00  [scan] 34 markets pass filters, 34 not recently researched",
+  "2026-12-27T22:47:19+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-27T22:47:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT3XNHrzoCFsC1mnDBNK, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T22:47:20+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-27T22:47:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT3XNkeXxryWC6CgH4qq, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T22:47:20+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
+  "2026-12-27T22:47:20+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT3XP31T2QE3vHjNUsCq, path: /v1/messages, type: authentication_error)"
  ]
 }
