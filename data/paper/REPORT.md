@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-27T12:44:18+00:00 UTC_
+_Updated 2026-12-27T13:14:24+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-27T10:43:50+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-27T10:43:53+00:00  [scan] 34 markets pass filters, 34 not recently researched
-2026-12-27T10:43:53+00:00  [research] US strike on Cuba by December 31?
-2026-12-27T10:43:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiS6MhNQ7EoRJ8JhSvETh, path: /v1/messages, type: authentication_error)
-2026-12-27T10:43:54+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-27T10:43:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiS6MhkiWKHQji9RfiunQ, path: /v1/messages, type: authentication_error)
-2026-12-27T10:43:54+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-27T10:43:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiS6Mi55BhKz46HSDVTf7, path: /v1/messages, type: authentication_error)
 2026-12-27T11:13:56+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-27T11:13:59+00:00  [scan] 38 markets pass filters, 38 not recently researched
 2026-12-27T11:13:59+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-27T12:44:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSFYCnY3zWa1M1HLfKMZ, path: /v1/messages, type: authentication_error)
 2026-12-27T12:44:18+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
 2026-12-27T12:44:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSFYD5AP9pnGvCKf9quD, path: /v1/messages, type: authentication_error)
+2026-12-27T13:14:20+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-27T13:14:23+00:00  [scan] 26 markets pass filters, 26 not recently researched
+2026-12-27T13:14:23+00:00  [research] US strike on Cuba by December 31?
+2026-12-27T13:14:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSHqLu9Ypf5AJugTNcmK, path: /v1/messages, type: authentication_error)
+2026-12-27T13:14:24+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-27T13:14:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSHqMGyWYQ3n78YVgT8z, path: /v1/messages, type: authentication_error)
+2026-12-27T13:14:24+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-27T13:14:24+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSHqMYbpWBFwSDU8hsGi, path: /v1/messages, type: authentication_error)
 ```
