@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-27T16:15:30+00:00 UTC_
+_Updated 2026-12-27T16:45:36+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-27T14:44:38+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-27T14:44:40+00:00  [scan] 26 markets pass filters, 26 not recently researched
-2026-12-27T14:44:40+00:00  [research] US strike on Cuba by December 31?
-2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQifu279RVvGvRbQUt3, path: /v1/messages, type: authentication_error)
-2026-12-27T14:44:41+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQigHquSBwxDMXh8Wrm, path: /v1/messages, type: authentication_error)
-2026-12-27T14:44:41+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQigYxmYvKeB8mwJg4q, path: /v1/messages, type: authentication_error)
 2026-12-27T15:14:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-27T15:14:46+00:00  [scan] 31 markets pass filters, 31 not recently researched
 2026-12-27T15:14:46+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-27T16:15:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSXeJpD5dZ2mh6oWaf5F, path: /v1/messages, type: authentication_error)
 2026-12-27T16:15:30+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
 2026-12-27T16:15:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSXeK9Jpv3eyRDMmndj5, path: /v1/messages, type: authentication_error)
+2026-12-27T16:45:32+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-27T16:45:35+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-27T16:45:35+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-27T16:45:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSZwSneGTa2US9usdPDi, path: /v1/messages, type: authentication_error)
+2026-12-27T16:45:36+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-27T16:45:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSZwTDSaqQrEMtcnK1fX, path: /v1/messages, type: authentication_error)
+2026-12-27T16:45:36+00:00  [research] Will Sheikh Hasina return to Bangladesh by December 31?
+2026-12-27T16:45:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSZwTb21s1uznyAUD48Q, path: /v1/messages, type: authentication_error)
 ```
