@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-27T03:41:41+00:00 UTC_
+_Updated 2026-12-27T04:11:47+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-27T01:41:12+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-27T01:41:15+00:00  [scan] 36 markets pass filters, 36 not recently researched
-2026-12-27T01:41:15+00:00  [research] US strike on Cuba by December 31?
-2026-12-27T01:41:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRNyhYBsvnBkoHr7hem2, path: /v1/messages, type: authentication_error)
-2026-12-27T01:41:16+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-27T01:41:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRNyhwjvE1UUjX4quowM, path: /v1/messages, type: authentication_error)
-2026-12-27T01:41:16+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-27T01:41:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRNyiDrDmb4XNyZaQpyM, path: /v1/messages, type: authentication_error)
 2026-12-27T02:11:18+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-27T02:11:21+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-27T02:11:21+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGND4iB7VWDT96zDr, path: /v1/messages, type: authentication_error)
 2026-12-27T03:41:41+00:00  [research] Will the average Ornn H200 rental price in December 2026 be above $5.50?
 2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGeKTpJDNovSqzPdv, path: /v1/messages, type: authentication_error)
+2026-12-27T04:11:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-27T04:11:46+00:00  [scan] 36 markets pass filters, 36 not recently researched
+2026-12-27T04:11:46+00:00  [research] US strike on Cuba by December 31?
+2026-12-27T04:11:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRaTPt7MsXgDygYXwLcZ, path: /v1/messages, type: authentication_error)
+2026-12-27T04:11:47+00:00  [research] Will AI-chip export licensing become law this year?
+2026-12-27T04:11:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRaTQFgdTEMxg6PcpNN2, path: /v1/messages, type: authentication_error)
+2026-12-27T04:11:47+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-27T04:11:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRaTQXJk8GJaTnQQ1v6i, path: /v1/messages, type: authentication_error)
 ```
