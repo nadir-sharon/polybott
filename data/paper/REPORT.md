@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-27T05:42:04+00:00 UTC_
+_Updated 2026-12-27T05:42:28+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-27T03:41:37+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-27T03:41:39+00:00  [scan] 37 markets pass filters, 37 not recently researched
-2026-12-27T03:41:39+00:00  [research] US strike on Cuba by December 31?
-2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAFy93jBZFXxgYaEyc, path: /v1/messages, type: authentication_error)
-2026-12-27T03:41:41+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGND4iB7VWDT96zDr, path: /v1/messages, type: authentication_error)
-2026-12-27T03:41:41+00:00  [research] Will the average Ornn H200 rental price in December 2026 be above $5.50?
-2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGeKTpJDNovSqzPdv, path: /v1/messages, type: authentication_error)
 2026-12-27T04:11:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-27T04:11:46+00:00  [scan] 36 markets pass filters, 36 not recently researched
 2026-12-27T04:11:46+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-27T05:42:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRhLkCqxCJfYw7SnVxgw, path: /v1/messages, type: authentication_error)
 2026-12-27T05:42:04+00:00  [research] Will AI-chip export licensing become law this year?
 2026-12-27T05:42:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRhLkVDdYCH5HQNRDM9S, path: /v1/messages, type: authentication_error)
+2026-12-27T05:42:24+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-27T05:42:27+00:00  [scan] 35 markets pass filters, 35 not recently researched
+2026-12-27T05:42:27+00:00  [research] US strike on Cuba by December 31?
+2026-12-27T05:42:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRhNVaqQiYdBWP4MmxtQ, path: /v1/messages, type: authentication_error)
+2026-12-27T05:42:28+00:00  [research] Will the average Ornn H200 rental price in December 2026 be above $5.50?
+2026-12-27T05:42:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRhNVzPbrqHs7eYTe62k, path: /v1/messages, type: authentication_error)
+2026-12-27T05:42:28+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-27T05:42:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRhNWGkgPWVMzXrEDSdf, path: /v1/messages, type: authentication_error)
 ```
