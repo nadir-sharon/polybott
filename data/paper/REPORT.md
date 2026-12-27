@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-27T16:45:36+00:00 UTC_
+_Updated 2026-12-27T17:15:42+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-27T15:14:43+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-27T15:14:46+00:00  [scan] 31 markets pass filters, 31 not recently researched
-2026-12-27T15:14:46+00:00  [research] US strike on Cuba by December 31?
-2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1m3YKFSid828TTY7t, path: /v1/messages, type: authentication_error)
-2026-12-27T15:14:47+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1mRciAz8DJjSBegxA, path: /v1/messages, type: authentication_error)
-2026-12-27T15:14:47+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1mtQ8KC6cFCTWTJtc, path: /v1/messages, type: authentication_error)
 2026-12-27T15:44:49+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-27T15:44:52+00:00  [scan] 29 markets pass filters, 29 not recently researched
 2026-12-27T15:44:52+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-27T16:45:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSZwTDSaqQrEMtcnK1fX, path: /v1/messages, type: authentication_error)
 2026-12-27T16:45:36+00:00  [research] Will Sheikh Hasina return to Bangladesh by December 31?
 2026-12-27T16:45:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSZwTb21s1uznyAUD48Q, path: /v1/messages, type: authentication_error)
+2026-12-27T17:15:38+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-27T17:15:41+00:00  [scan] 34 markets pass filters, 34 not recently researched
+2026-12-27T17:15:41+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-27T17:15:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiScEaiLmucnuPM1bqXNj, path: /v1/messages, type: authentication_error)
+2026-12-27T17:15:42+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-27T17:15:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiScEb9Pq5UfHYNwBf9Ha, path: /v1/messages, type: authentication_error)
+2026-12-27T17:15:42+00:00  [research] Will Sheikh Hasina return to Bangladesh by December 31?
+2026-12-27T17:15:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiScEbRWWgdSYFLDKGjCt, path: /v1/messages, type: authentication_error)
 ```
