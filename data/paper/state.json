@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-25T17:31:22+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-25T17:31:26+00:00  [scan] 33 markets pass filters, 33 not recently researched",
-  "2026-12-25T17:31:26+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-25T17:31:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNqpUUzhXo8GsArTUVnv, path: /v1/messages, type: authentication_error)",
-  "2026-12-25T17:31:28+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-25T17:31:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNqpV5xg3kEDJ4U7aRVK, path: /v1/messages, type: authentication_error)",
-  "2026-12-25T17:31:28+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-  "2026-12-25T17:31:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiNqpVYzA3kkg2jptmsPq, path: /v1/messages, type: authentication_error)",
   "2026-12-25T18:01:31+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-25T18:01:34+00:00  [scan] 31 markets pass filters, 31 not recently researched",
   "2026-12-25T18:01:34+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-27T14:44:41+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
   "2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQigHquSBwxDMXh8Wrm, path: /v1/messages, type: authentication_error)",
   "2026-12-27T14:44:41+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQigYxmYvKeB8mwJg4q, path: /v1/messages, type: authentication_error)"
+  "2026-12-27T14:44:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiSQigYxmYvKeB8mwJg4q, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T15:14:43+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-27T15:14:46+00:00  [scan] 31 markets pass filters, 31 not recently researched",
+  "2026-12-27T15:14:46+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1m3YKFSid828TTY7t, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T15:14:47+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1mRciAz8DJjSBegxA, path: /v1/messages, type: authentication_error)",
+  "2026-12-27T15:14:47+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
+  "2026-12-27T15:14:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiST1mtQ8KC6cFCTWTJtc, path: /v1/messages, type: authentication_error)"
  ]
 }
