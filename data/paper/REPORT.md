@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-28T07:50:09+00:00 UTC_
+_Updated 2026-12-28T08:20:14+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-28T06:19:22+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-28T06:19:24+00:00  [scan] 28 markets pass filters, 28 not recently researched
-2026-12-28T06:19:24+00:00  [research] US strike on Cuba by December 31?
-2026-12-28T06:19:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTdzv1o8i8kUZha5jyz9, path: /v1/messages, type: authentication_error)
-2026-12-28T06:19:26+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-28T06:19:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTdzvSM1azy24snEStqv, path: /v1/messages, type: authentication_error)
-2026-12-28T06:19:26+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-28T06:19:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTdzvezgC4zeCVLMGQd2, path: /v1/messages, type: authentication_error)
 2026-12-28T06:49:28+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-28T06:49:32+00:00  [scan] 27 markets pass filters, 27 not recently researched
 2026-12-28T06:49:32+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-28T07:50:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTkv833AiS97FLKdp1Qc, path: /v1/messages, type: authentication_error)
 2026-12-28T07:50:09+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
 2026-12-28T07:50:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTkv8MtD5Ef3mE18MpFf, path: /v1/messages, type: authentication_error)
+2026-12-28T08:20:11+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-28T08:20:13+00:00  [scan] 28 markets pass filters, 28 not recently researched
+2026-12-28T08:20:13+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-28T08:20:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiToDDJFboFiSwAfb4Fwu, path: /v1/messages, type: authentication_error)
+2026-12-28T08:20:14+00:00  [research] Miguel Díaz-Canel out as leader of Cuba by December 31?
+2026-12-28T08:20:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiToDDgKogebLegU8PU9N, path: /v1/messages, type: authentication_error)
+2026-12-28T08:20:14+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-28T08:20:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiToDDygK84gA7YE3Nf9a, path: /v1/messages, type: authentication_error)
 ```
