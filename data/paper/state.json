@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-26T02:34:28+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-26T02:34:31+00:00  [scan] 29 markets pass filters, 29 not recently researched",
-  "2026-12-26T02:34:31+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-26T02:34:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZELmqThocnhAPBbXHm, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T02:34:31+00:00  [research] Will Elon Musk post 65-89 tweets from December 24 to December 26, 2026?",
-  "2026-12-26T02:34:31+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEM5T2fJW8apgiqPVA, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T02:34:31+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-  "2026-12-26T02:34:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiPZEMJbN18MPpU667o2Z, path: /v1/messages, type: authentication_error)",
   "2026-12-26T03:04:33+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-26T03:04:36+00:00  [scan] 29 markets pass filters, 29 not recently researched",
   "2026-12-26T03:04:36+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-27T23:47:33+00:00  [research] Houthis capture Taiz city by December 31?",
   "2026-12-27T23:47:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT87fsTcQWdp1Su29Ngt, path: /v1/messages, type: authentication_error)",
   "2026-12-27T23:47:33+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-27T23:47:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT87gA4ywkbVrvCAURXt, path: /v1/messages, type: authentication_error)"
+  "2026-12-27T23:47:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiT87gA4ywkbVrvCAURXt, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T00:17:35+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-28T00:17:38+00:00  [scan] 38 markets pass filters, 38 not recently researched",
+  "2026-12-28T00:17:38+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQordJgSo5QXNX67RG, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T00:17:39+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQpLtnxxUoiVma6qem, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T00:17:39+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
+  "2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQpekaBVTy9XwNADzm, path: /v1/messages, type: authentication_error)"
  ]
 }
