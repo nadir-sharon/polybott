@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-26T09:36:11+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-26T09:36:14+00:00  [scan] 32 markets pass filters, 32 not recently researched",
-  "2026-12-26T09:36:14+00:00  [research] Will the U.S. invade Cuba in 2026?",
-  "2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZ5ypzN55DcrTqp49, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T09:36:15+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZT4FbAsWAZ7G9PUi, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T09:36:15+00:00  [research] Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
-  "2026-12-26T09:36:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQ7PZhwwAo4m58XQfQ88, path: /v1/messages, type: authentication_error)",
   "2026-12-26T09:36:38+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-26T09:36:42+00:00  [scan] 33 markets pass filters, 33 not recently researched",
   "2026-12-26T09:36:42+00:00  [research] Will the U.S. invade Cuba in 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-28T06:49:33+00:00  [research] Houthis capture Taiz city by December 31?",
   "2026-12-28T06:49:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgJ8i16brdKAsuVM1Pr, path: /v1/messages, type: authentication_error)",
   "2026-12-28T06:49:33+00:00  [research] Will Sheikh Hasina return to Bangladesh by December 31?",
-  "2026-12-28T06:49:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgJ8ve2PQmDqaY529GF, path: /v1/messages, type: authentication_error)"
+  "2026-12-28T06:49:33+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgJ8ve2PQmDqaY529GF, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T06:49:53+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-28T06:49:56+00:00  [scan] 27 markets pass filters, 27 not recently researched",
+  "2026-12-28T06:49:56+00:00  [research] US strike on Cuba by December 31?",
+  "2026-12-28T06:49:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgKrsJxwgxRqb9NVVnq, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T06:49:57+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-28T06:49:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgKsEsnEPKrGN1N65io, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T06:49:57+00:00  [research] Will Sheikh Hasina return to Bangladesh by December 31?",
+  "2026-12-28T06:49:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTgKsXyyr3yqz6E51ZoY, path: /v1/messages, type: authentication_error)"
  ]
 }
