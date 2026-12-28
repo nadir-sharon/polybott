@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-28T16:22:15+00:00 UTC_
+_Updated 2026-12-28T16:52:21+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-28T14:21:46+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-28T14:21:48+00:00  [scan] 28 markets pass filters, 28 not recently researched
-2026-12-28T14:21:48+00:00  [research] Israel military action against Lebanon on December 29?
-2026-12-28T14:21:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUGnV948iozUQUdc2ue4, path: /v1/messages, type: authentication_error)
-2026-12-28T14:21:50+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-28T14:21:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUGnVbquauKNrVExGk94, path: /v1/messages, type: authentication_error)
-2026-12-28T14:21:50+00:00  [research] Will Frank Ocean release a new song in 2026?
-2026-12-28T14:21:50+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUGnVvwMtc9VW7F1Hb8A, path: /v1/messages, type: authentication_error)
 2026-12-28T14:51:52+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-28T14:51:54+00:00  [scan] 21 markets pass filters, 21 not recently researched
 2026-12-28T14:51:54+00:00  [research] Israel military action against Lebanon on December 29?
@@ -117,4 +109,12 @@ _None._
 2026-12-28T16:22:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiURy6UA3NTcu3AFHCT3c, path: /v1/messages, type: authentication_error)
 2026-12-28T16:22:15+00:00  [research] Will Frank Ocean release a new song in 2026?
 2026-12-28T16:22:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiURy6kmcB3pQBBgFFQLB, path: /v1/messages, type: authentication_error)
+2026-12-28T16:52:17+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-28T16:52:20+00:00  [scan] 39 markets pass filters, 39 not recently researched
+2026-12-28T16:52:20+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGEQrGAQDgUvkFRwQf, path: /v1/messages, type: authentication_error)
+2026-12-28T16:52:21+00:00  [research] Will Frank Ocean release a new song in 2026?
+2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGErtAsEyBnkb7dvGL, path: /v1/messages, type: authentication_error)
+2026-12-28T16:52:21+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGF9Fv46VFpUJwq2u3, path: /v1/messages, type: authentication_error)
 ```

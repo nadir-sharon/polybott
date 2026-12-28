@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-26T19:09:07+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-26T19:09:10+00:00  [scan] 37 markets pass filters, 37 not recently researched",
-  "2026-12-26T19:09:10+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-26T19:09:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQs5a49tg2nGyh19Pf1c, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T19:09:11+00:00  [research] Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-  "2026-12-26T19:09:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQs5aREVs9QpKRQJL8D2, path: /v1/messages, type: authentication_error)",
-  "2026-12-26T19:09:11+00:00  [research] Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-  "2026-12-26T19:09:11+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiQs5adP9oUiUXVtJjsmJ, path: /v1/messages, type: authentication_error)",
   "2026-12-26T19:39:13+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-26T19:39:15+00:00  [scan] 34 markets pass filters, 34 not recently researched",
   "2026-12-26T19:39:15+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-28T16:22:15+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
   "2026-12-28T16:22:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiURy6UA3NTcu3AFHCT3c, path: /v1/messages, type: authentication_error)",
   "2026-12-28T16:22:15+00:00  [research] Will Frank Ocean release a new song in 2026?",
-  "2026-12-28T16:22:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiURy6kmcB3pQBBgFFQLB, path: /v1/messages, type: authentication_error)"
+  "2026-12-28T16:22:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiURy6kmcB3pQBBgFFQLB, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T16:52:17+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-28T16:52:20+00:00  [scan] 39 markets pass filters, 39 not recently researched",
+  "2026-12-28T16:52:20+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
+  "2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGEQrGAQDgUvkFRwQf, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T16:52:21+00:00  [research] Will Frank Ocean release a new song in 2026?",
+  "2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGErtAsEyBnkb7dvGL, path: /v1/messages, type: authentication_error)",
+  "2026-12-28T16:52:21+00:00  [research] Houthis capture Taiz city by December 31?",
+  "2026-12-28T16:52:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiUUGF9Fv46VFpUJwq2u3, path: /v1/messages, type: authentication_error)"
  ]
 }
