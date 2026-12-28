@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-28T01:48:30+00:00 UTC_
+_Updated 2026-12-28T02:18:36+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-28T00:17:35+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-28T00:17:38+00:00  [scan] 38 markets pass filters, 38 not recently researched
-2026-12-28T00:17:38+00:00  [research] US strike on Cuba by December 31?
-2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQordJgSo5QXNX67RG, path: /v1/messages, type: authentication_error)
-2026-12-28T00:17:39+00:00  [research] Houthis capture Taiz city by December 31?
-2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQpLtnxxUoiVma6qem, path: /v1/messages, type: authentication_error)
-2026-12-28T00:17:39+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-28T00:17:39+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTAQpekaBVTy9XwNADzm, path: /v1/messages, type: authentication_error)
 2026-12-28T00:47:41+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-28T00:47:44+00:00  [scan] 37 markets pass filters, 37 not recently researched
 2026-12-28T00:47:44+00:00  [research] US strike on Cuba by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-28T01:48:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTHLbHXuRGeRuiqmJF4J, path: /v1/messages, type: authentication_error)
 2026-12-28T01:48:30+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
 2026-12-28T01:48:30+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTHLbYfCX9LedbkiUszK, path: /v1/messages, type: authentication_error)
+2026-12-28T02:18:32+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-28T02:18:34+00:00  [scan] 35 markets pass filters, 35 not recently researched
+2026-12-28T02:18:34+00:00  [research] US strike on Cuba by December 31?
+2026-12-28T02:18:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTKdinScebnWE4QeGZCR, path: /v1/messages, type: authentication_error)
+2026-12-28T02:18:36+00:00  [research] Houthis capture Taiz city by December 31?
+2026-12-28T02:18:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTKdjDFCQ5ZPdH4mncbK, path: /v1/messages, type: authentication_error)
+2026-12-28T02:18:36+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-28T02:18:36+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTKdjRtdfbUSdrpZKW83, path: /v1/messages, type: authentication_error)
 ```
