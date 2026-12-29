@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-27T03:41:37+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-27T03:41:39+00:00  [scan] 37 markets pass filters, 37 not recently researched",
-  "2026-12-27T03:41:39+00:00  [research] US strike on Cuba by December 31?",
-  "2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAFy93jBZFXxgYaEyc, path: /v1/messages, type: authentication_error)",
-  "2026-12-27T03:41:41+00:00  [research] Houthis capture Taiz city by December 31?",
-  "2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGND4iB7VWDT96zDr, path: /v1/messages, type: authentication_error)",
-  "2026-12-27T03:41:41+00:00  [research] Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-  "2026-12-27T03:41:41+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiRYAGeKTpJDNovSqzPdv, path: /v1/messages, type: authentication_error)",
   "2026-12-27T04:11:43+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-27T04:11:46+00:00  [scan] 36 markets pass filters, 36 not recently researched",
   "2026-12-27T04:11:46+00:00  [research] US strike on Cuba by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-29T00:55:09+00:00  [research] Will Google have the best AI model at the end of December 2026?",
   "2026-12-29T00:55:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV75ZCxDkxZxiXBhbn3q, path: /v1/messages, type: authentication_error)",
   "2026-12-29T00:55:09+00:00  [research] Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
-  "2026-12-29T00:55:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV75ZW3s3Qf6DEgASdqt, path: /v1/messages, type: authentication_error)"
+  "2026-12-29T00:55:09+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV75ZW3s3Qf6DEgASdqt, path: /v1/messages, type: authentication_error)",
+  "2026-12-29T01:25:11+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-29T01:25:14+00:00  [scan] 25 markets pass filters, 25 not recently researched",
+  "2026-12-29T01:25:14+00:00  [research] Will Frank Ocean release a new song in 2026?",
+  "2026-12-29T01:25:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV9Nhi8dc4oT8f3T19dG, path: /v1/messages, type: authentication_error)",
+  "2026-12-29T01:25:15+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
+  "2026-12-29T01:25:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV9Ni8fitWPrpiyLXepr, path: /v1/messages, type: authentication_error)",
+  "2026-12-29T01:25:15+00:00  [research] Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
+  "2026-12-29T01:25:15+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiV9NiRnKSU5mC2PXnAnc, path: /v1/messages, type: authentication_error)"
  ]
 }
