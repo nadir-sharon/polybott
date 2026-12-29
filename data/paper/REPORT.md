@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-29T10:58:21+00:00 UTC_
+_Updated 2026-12-29T11:28:28+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-29T08:57:51+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-29T08:57:54+00:00  [scan] 30 markets pass filters, 30 not recently researched
-2026-12-29T08:57:54+00:00  [research] Will Frank Ocean release a new song in 2026?
-2026-12-29T08:57:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVjtokoeMduxRHbyENGq, path: /v1/messages, type: authentication_error)
-2026-12-29T08:57:55+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-29T08:57:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVjtpDLTgkyE74ro9oUg, path: /v1/messages, type: authentication_error)
-2026-12-29T08:57:55+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
-2026-12-29T08:57:55+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVjtpVxDei3D79y75JaJ, path: /v1/messages, type: authentication_error)
 2026-12-29T09:27:57+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-29T09:28:00+00:00  [scan] 29 markets pass filters, 29 not recently researched
 2026-12-29T09:28:00+00:00  [research] Will Frank Ocean release a new song in 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-29T10:58:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVu5TF7zEuBCXy5i2DHN, path: /v1/messages, type: authentication_error)
 2026-12-29T10:58:21+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
 2026-12-29T10:58:21+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVu5TXzTHANaHoRRFszj, path: /v1/messages, type: authentication_error)
+2026-12-29T11:28:23+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-29T11:28:26+00:00  [scan] 29 markets pass filters, 29 not recently researched
+2026-12-29T11:28:26+00:00  [research] Will Frank Ocean release a new song in 2026?
+2026-12-29T11:28:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVwNbYAEhaRDBDPkNyJQ, path: /v1/messages, type: authentication_error)
+2026-12-29T11:28:27+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
+2026-12-29T11:28:27+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVwNc1S2rSyY8QrAk3tA, path: /v1/messages, type: authentication_error)
+2026-12-29T11:28:27+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-29T11:28:28+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiVwNcHoAyzY1PyHVSnYP, path: /v1/messages, type: authentication_error)
 ```
