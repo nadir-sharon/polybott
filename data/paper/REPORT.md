@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-30T06:35:12+00:00 UTC_
+_Updated 2026-12-30T07:05:19+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-30T04:34:37+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-30T04:34:40+00:00  [scan] 27 markets pass filters, 27 not recently researched
-2026-12-30T04:34:40+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-30T04:34:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXHdVjQdSXhhN2Q1V2bK, path: /v1/messages, type: authentication_error)
-2026-12-30T04:34:42+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
-2026-12-30T04:34:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXHdWDvmrthwhmNQxi3o, path: /v1/messages, type: authentication_error)
-2026-12-30T04:34:42+00:00  [research] Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?
-2026-12-30T04:34:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXHdWZm41FD1ZYnHxNgK, path: /v1/messages, type: authentication_error)
 2026-12-30T05:04:44+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-30T05:04:48+00:00  [scan] 25 markets pass filters, 25 not recently researched
 2026-12-30T05:04:48+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-30T06:35:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXSpTrQZyUWJ8GP5Q9xk, path: /v1/messages, type: authentication_error)
 2026-12-30T06:35:12+00:00  [research] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?
 2026-12-30T06:35:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXSpUEDmVsPwF6tAwFnY, path: /v1/messages, type: authentication_error)
+2026-12-30T07:05:14+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-30T07:05:17+00:00  [scan] 26 markets pass filters, 26 not recently researched
+2026-12-30T07:05:17+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7ezpz1J2HisGd2mAQ, path: /v1/messages, type: authentication_error)
+2026-12-30T07:05:19+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
+2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7fUrVpyVJVRP7sBYV, path: /v1/messages, type: authentication_error)
+2026-12-30T07:05:19+00:00  [research] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?
+2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7fqgTbVXxSFvrt3aY, path: /v1/messages, type: authentication_error)
 ```

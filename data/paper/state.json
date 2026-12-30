@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-28T09:20:22+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-28T09:20:24+00:00  [scan] 25 markets pass filters, 25 not recently researched",
-  "2026-12-28T09:20:24+00:00  [research] Houthis capture Taiz city by December 31?",
-  "2026-12-28T09:20:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTsoQCFre5bD1kYJFWRb, path: /v1/messages, type: authentication_error)",
-  "2026-12-28T09:20:25+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
-  "2026-12-28T09:20:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTsoQaKNH7MZRZnxFm37, path: /v1/messages, type: authentication_error)",
-  "2026-12-28T09:20:25+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
-  "2026-12-28T09:20:25+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiTsoQsgGiYx719Rh93CE, path: /v1/messages, type: authentication_error)",
   "2026-12-28T09:50:27+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-28T09:50:30+00:00  [scan] 42 markets pass filters, 42 not recently researched",
   "2026-12-28T09:50:30+00:00  [research] Houthis capture Taiz city by December 31?",
@@ -4163,6 +4155,14 @@
   "2026-12-30T06:35:12+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
   "2026-12-30T06:35:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXSpTrQZyUWJ8GP5Q9xk, path: /v1/messages, type: authentication_error)",
   "2026-12-30T06:35:12+00:00  [research] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
-  "2026-12-30T06:35:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXSpUEDmVsPwF6tAwFnY, path: /v1/messages, type: authentication_error)"
+  "2026-12-30T06:35:12+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXSpUEDmVsPwF6tAwFnY, path: /v1/messages, type: authentication_error)",
+  "2026-12-30T07:05:14+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-30T07:05:17+00:00  [scan] 26 markets pass filters, 26 not recently researched",
+  "2026-12-30T07:05:17+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
+  "2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7ezpz1J2HisGd2mAQ, path: /v1/messages, type: authentication_error)",
+  "2026-12-30T07:05:19+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
+  "2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7fUrVpyVJVRP7sBYV, path: /v1/messages, type: authentication_error)",
+  "2026-12-30T07:05:19+00:00  [research] Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+  "2026-12-30T07:05:19+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXV7fqgTbVXxSFvrt3aY, path: /v1/messages, type: authentication_error)"
  ]
 }
