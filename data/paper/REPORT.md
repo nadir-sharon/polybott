@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-30T02:03:40+00:00 UTC_
+_Updated 2026-12-30T02:33:47+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-30T00:03:11+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-30T00:03:14+00:00  [scan] 27 markets pass filters, 27 not recently researched
-2026-12-30T00:03:14+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-30T00:03:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWvvzkBwCodwVxhHXNY9, path: /v1/messages, type: authentication_error)
-2026-12-30T00:03:16+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-30T00:03:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWvw11KBMJtMXgFAfm6Y, path: /v1/messages, type: authentication_error)
-2026-12-30T00:03:16+00:00  [research] Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?
-2026-12-30T00:03:16+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWvw19W1NwTvTMJpCDCt, path: /v1/messages, type: authentication_error)
 2026-12-30T00:33:18+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-30T00:33:20+00:00  [scan] 32 markets pass filters, 32 not recently researched
 2026-12-30T00:33:20+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-30T02:03:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiX67WsFgP9Uave6UmSBh, path: /v1/messages, type: authentication_error)
 2026-12-30T02:03:40+00:00  [research] NATO downs another Russian drone by December 31?
 2026-12-30T02:03:40+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiX67X1gAUjvJjRcSoQyi, path: /v1/messages, type: authentication_error)
+2026-12-30T02:33:42+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-30T02:33:45+00:00  [scan] 31 markets pass filters, 31 not recently researched
+2026-12-30T02:33:45+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
+2026-12-30T02:33:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiX8QiYRow2ub5SPu2LfQ, path: /v1/messages, type: authentication_error)
+2026-12-30T02:33:47+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-30T02:33:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiX8QiooihhCnUpmAw5wJ, path: /v1/messages, type: authentication_error)
+2026-12-30T02:33:47+00:00  [research] Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?
+2026-12-30T02:33:47+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiX8QiwjTGFc9uVAxdnWA, path: /v1/messages, type: authentication_error)
 ```
