@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-30T21:39:59+00:00 UTC_
+_Updated 2026-12-30T22:10:06+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-30T19:39:30+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-30T19:39:33+00:00  [scan] 38 markets pass filters, 38 not recently researched
-2026-12-30T19:39:33+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
-2026-12-30T19:39:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYUdeXXQzPzNVnRKdAdx, path: /v1/messages, type: authentication_error)
-2026-12-30T19:39:34+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
-2026-12-30T19:39:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYUdeyooZRCyiJ3S3Hft, path: /v1/messages, type: authentication_error)
-2026-12-30T19:39:34+00:00  [research] Israel x Iran ceasefire continues through January 5, 2027?
-2026-12-30T19:39:34+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYUdfHAx6o1H22AXr9Fw, path: /v1/messages, type: authentication_error)
 2026-12-30T20:09:36+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-30T20:09:39+00:00  [scan] 34 markets pass filters, 34 not recently researched
 2026-12-30T20:09:39+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
@@ -117,4 +109,12 @@ _None._
 2026-12-30T21:39:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYdpCqYNmzKdUhgx5AvL, path: /v1/messages, type: authentication_error)
 2026-12-30T21:39:59+00:00  [research] Israel x Iran ceasefire continues through January 5, 2027?
 2026-12-30T21:39:59+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYdpD8epXppD8RGkrgqY, path: /v1/messages, type: authentication_error)
+2026-12-30T22:10:01+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-30T22:10:05+00:00  [scan] 32 markets pass filters, 32 not recently researched
+2026-12-30T22:10:05+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?
+2026-12-30T22:10:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYg7QXUBKdzUQsf7ohgw, path: /v1/messages, type: authentication_error)
+2026-12-30T22:10:06+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
+2026-12-30T22:10:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYg7QxWLssBghhcXVtbY, path: /v1/messages, type: authentication_error)
+2026-12-30T22:10:06+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?
+2026-12-30T22:10:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiYg7S4Vdm67iwM6cfXfc, path: /v1/messages, type: authentication_error)
 ```
