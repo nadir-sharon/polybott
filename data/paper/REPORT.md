@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2026-12-30T04:34:42+00:00 UTC_
+_Updated 2026-12-30T05:04:49+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2026-12-30T03:03:49+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2026-12-30T03:03:53+00:00  [scan] 26 markets pass filters, 26 not recently researched
-2026-12-30T03:03:53+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
-2026-12-30T03:03:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXAhvDc1tJJymvqwLoqx, path: /v1/messages, type: authentication_error)
-2026-12-30T03:03:54+00:00  [research] Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?
-2026-12-30T03:03:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXAhvTVU8jk5abGfyQxc, path: /v1/messages, type: authentication_error)
-2026-12-30T03:03:54+00:00  [research] NATO downs another Russian drone by December 31?
-2026-12-30T03:03:54+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXAhvbBNP3kgwYqc4LkE, path: /v1/messages, type: authentication_error)
 2026-12-30T03:33:56+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2026-12-30T03:33:59+00:00  [scan] 27 markets pass filters, 27 not recently researched
 2026-12-30T03:33:59+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
@@ -117,4 +109,12 @@ _None._
 2026-12-30T04:34:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXHdWDvmrthwhmNQxi3o, path: /v1/messages, type: authentication_error)
 2026-12-30T04:34:42+00:00  [research] Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?
 2026-12-30T04:34:42+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXHdWZm41FD1ZYnHxNgK, path: /v1/messages, type: authentication_error)
+2026-12-30T05:04:44+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2026-12-30T05:04:48+00:00  [scan] 25 markets pass filters, 25 not recently researched
+2026-12-30T05:04:48+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?
+2026-12-30T05:04:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXKviTppVZeH1JM7RoSF, path: /v1/messages, type: authentication_error)
+2026-12-30T05:04:49+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
+2026-12-30T05:04:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXKvix72LXB3hojcpmUv, path: /v1/messages, type: authentication_error)
+2026-12-30T05:04:49+00:00  [research] NATO downs another Russian drone by December 31?
+2026-12-30T05:04:49+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXKvjJgmHP13WCqJKQUG, path: /v1/messages, type: authentication_error)
 ```
