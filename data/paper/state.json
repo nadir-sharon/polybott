@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-29T18:01:17+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-29T18:01:21+00:00  [scan] 28 markets pass filters, 28 not recently researched",
-  "2026-12-29T18:01:21+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
-  "2026-12-29T18:01:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWTLRpSvwRePKvGvqANu, path: /v1/messages, type: authentication_error)",
-  "2026-12-29T18:01:23+00:00  [research] Will Frank Ocean release a new song in 2026?",
-  "2026-12-29T18:01:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWTLSGUcm7ungBJRKJKe, path: /v1/messages, type: authentication_error)",
-  "2026-12-29T18:01:23+00:00  [research] US x Cuba effective ceasefire continues through December 31, 2026?",
-  "2026-12-29T18:01:23+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiWTLSd4To3kKD5B8dJtd, path: /v1/messages, type: authentication_error)",
   "2026-12-29T18:31:25+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-29T18:31:28+00:00  [scan] 35 markets pass filters, 35 not recently researched",
   "2026-12-29T18:31:28+00:00  [research] Will OpenAI have the best AI model at the end of December 2026?",
@@ -4163,6 +4155,14 @@
   "2026-12-31T15:16:25+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
   "2026-12-31T15:16:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia2NhyhJ12bNkbGm96gZ, path: /v1/messages, type: authentication_error)",
   "2026-12-31T15:16:26+00:00  [research] Israel x Iran ceasefire continues through January 2, 2027?",
-  "2026-12-31T15:16:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia2NiJHxSYvBVj5YLDzT, path: /v1/messages, type: authentication_error)"
+  "2026-12-31T15:16:26+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia2NiJHxSYvBVj5YLDzT, path: /v1/messages, type: authentication_error)",
+  "2026-12-31T15:46:27+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2026-12-31T15:46:31+00:00  [scan] 31 markets pass filters, 31 not recently researched",
+  "2026-12-31T15:46:31+00:00  [research] US x Iran effective ceasefire continues through December 31, 2026?",
+  "2026-12-31T15:46:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia4ft9MHkAU3Tt86vPyV, path: /v1/messages, type: authentication_error)",
+  "2026-12-31T15:46:32+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
+  "2026-12-31T15:46:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia4ftaPGf7bkK56Ugxkr, path: /v1/messages, type: authentication_error)",
+  "2026-12-31T15:46:32+00:00  [research] Israel x Iran ceasefire continues through January 2, 2027?",
+  "2026-12-31T15:46:32+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cia4ftuEZtSDjfFpSHxZa, path: /v1/messages, type: authentication_error)"
  ]
 }
