@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-30T03:33:56+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-30T03:33:59+00:00  [scan] 27 markets pass filters, 27 not recently researched",
-  "2026-12-30T03:33:59+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
-  "2026-12-30T03:34:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXD14fJpdhATor2gLtuo, path: /v1/messages, type: authentication_error)",
-  "2026-12-30T03:34:00+00:00  [research] Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?",
-  "2026-12-30T03:34:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXD14uguhJ1pf6k1jJ1Z, path: /v1/messages, type: authentication_error)",
-  "2026-12-30T03:34:00+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
-  "2026-12-30T03:34:00+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiXD153svHsw6E2rmKSYw, path: /v1/messages, type: authentication_error)",
   "2026-12-30T04:04:02+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-30T04:04:05+00:00  [scan] 26 markets pass filters, 26 not recently researched",
   "2026-12-30T04:04:05+00:00  [research] Will 4 Jensen Huang affairs be reported by December 31?",
@@ -4163,6 +4155,14 @@
   "2027-01-01T00:48:57+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
   "2027-01-01T00:48:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cian2sSY8JUkFwsSTXwHk, path: /v1/messages, type: authentication_error)",
   "2027-01-01T00:48:57+00:00  [research] Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?",
-  "2027-01-01T00:48:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cian2sn8XxMFNAiYkfAGM, path: /v1/messages, type: authentication_error)"
+  "2027-01-01T00:48:57+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cian2sn8XxMFNAiYkfAGM, path: /v1/messages, type: authentication_error)",
+  "2027-01-01T01:18:59+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2027-01-01T01:19:03+00:00  [scan] 24 markets pass filters, 24 not recently researched",
+  "2027-01-01T01:19:03+00:00  [research] Israel x Iran ceasefire continues through January 2, 2027?",
+  "2027-01-01T01:19:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiapL5eUBNV2EjUwxC35i, path: /v1/messages, type: authentication_error)",
+  "2027-01-01T01:19:04+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
+  "2027-01-01T01:19:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiapL6616UVNaMBeCDvvB, path: /v1/messages, type: authentication_error)",
+  "2027-01-01T01:19:04+00:00  [research] Will Elon Musk post 300-319 tweets from December 25 to January 1, 2027?",
+  "2027-01-01T01:19:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiapL6RbNW5R2E2QqPeEg, path: /v1/messages, type: authentication_error)"
  ]
 }
