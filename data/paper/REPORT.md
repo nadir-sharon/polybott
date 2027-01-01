@@ -1,6 +1,6 @@
 # Polybot report: PAPER mode
 
-_Updated 2027-01-01T06:20:58+00:00 UTC_
+_Updated 2027-01-01T06:51:04+00:00 UTC_
 
 ## Scoreboard
 
@@ -77,14 +77,6 @@ _None._
 ## Activity log (latest 40)
 
 ```
-2027-01-01T04:50:13+00:00  === run start (paper mode) cash $18.56, 0 open ===
-2027-01-01T04:50:17+00:00  [scan] 33 markets pass filters, 33 not recently researched
-2027-01-01T04:50:17+00:00  [research] Israel x Iran ceasefire continues through January 2, 2027?
-2027-01-01T04:50:17+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cib6SJyvhmip2pjDKuaAe, path: /v1/messages, type: authentication_error)
-2027-01-01T04:50:17+00:00  [research] Will Elon Musk post 300-319 tweets from December 25 to January 1, 2027?
-2027-01-01T04:50:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cib6SKVBnUKi33JMtfpjV, path: /v1/messages, type: authentication_error)
-2027-01-01T04:50:18+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
-2027-01-01T04:50:18+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cib6SKxDFWxWx53o1KM3S, path: /v1/messages, type: authentication_error)
 2027-01-01T05:20:20+00:00  === run start (paper mode) cash $18.56, 0 open ===
 2027-01-01T05:20:23+00:00  [scan] 29 markets pass filters, 29 not recently researched
 2027-01-01T05:20:23+00:00  [research] Israel x Iran ceasefire continues through January 2, 2027?
@@ -117,4 +109,12 @@ _None._
 2027-01-01T06:20:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CibDMMA5WeKDn2RqJsTPJ, path: /v1/messages, type: authentication_error)
 2027-01-01T06:20:58+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
 2027-01-01T06:20:58+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CibDMMJkq34ynaRMNfmxV, path: /v1/messages, type: authentication_error)
+2027-01-01T06:51:00+00:00  === run start (paper mode) cash $18.56, 0 open ===
+2027-01-01T06:51:02+00:00  [scan] 29 markets pass filters, 29 not recently researched
+2027-01-01T06:51:02+00:00  [research] Israel x Iran ceasefire continues through January 3, 2027?
+2027-01-01T06:51:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CibFeTWXWGZVqXNBdP7wG, path: /v1/messages, type: authentication_error)
+2027-01-01T06:51:04+00:00  [research] US x Iran effective ceasefire continues through January 2, 2027?
+2027-01-01T06:51:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CibFeTmeQUG3JBsNHaaHw, path: /v1/messages, type: authentication_error)
+2027-01-01T06:51:04+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?
+2027-01-01T06:51:04+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CibFeTw4Y3DDvpYtwyb87, path: /v1/messages, type: authentication_error)
 ```
