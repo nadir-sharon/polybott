@@ -3364,14 +3364,6 @@
  },
  "halted": null,
  "log": [
-  "2026-12-31T02:41:30+00:00  === run start (paper mode) cash $18.56, 0 open ===",
-  "2026-12-31T02:41:34+00:00  [scan] 24 markets pass filters, 24 not recently researched",
-  "2026-12-31T02:41:34+00:00  [research] US x Iran effective ceasefire continues through January 8, 2027?",
-  "2026-12-31T02:41:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiZ2p9gEDdSHKJx3wDW3n, path: /v1/messages, type: authentication_error)",
-  "2026-12-31T02:41:35+00:00  [research] Israel x Iran ceasefire continues through January 5, 2027?",
-  "2026-12-31T02:41:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiZ2pABErnzT98e6uweDV, path: /v1/messages, type: authentication_error)",
-  "2026-12-31T02:41:35+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
-  "2026-12-31T02:41:35+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011CiZ2pAaJ6F7moHF33r6Fx, path: /v1/messages, type: authentication_error)",
   "2026-12-31T03:11:37+00:00  === run start (paper mode) cash $18.56, 0 open ===",
   "2026-12-31T03:11:41+00:00  [scan] 27 markets pass filters, 27 not recently researched",
   "2026-12-31T03:11:41+00:00  [research] US x Iran effective ceasefire continues through January 8, 2027?",
@@ -4163,6 +4155,14 @@
   "2027-01-01T23:56:06+00:00  [research] US x Cuba effective ceasefire continues through January 8, 2027?",
   "2027-01-01T23:56:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cicbp4DRC7hGU2MH77EL4, path: /v1/messages, type: authentication_error)",
   "2027-01-01T23:56:06+00:00  [research] Will \"Jumanji: Open World\" gross at least $30M on its 2nd weekend?",
-  "2027-01-01T23:56:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cicbp4dyAEtCkFTj3uFXf, path: /v1/messages, type: authentication_error)"
+  "2027-01-01T23:56:06+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cicbp4dyAEtCkFTj3uFXf, path: /v1/messages, type: authentication_error)",
+  "2027-01-02T00:26:08+00:00  === run start (paper mode) cash $18.56, 0 open ===",
+  "2027-01-02T00:26:12+00:00  [scan] 21 markets pass filters, 21 not recently researched",
+  "2027-01-02T00:26:12+00:00  [research] US x Cuba effective ceasefire continues through January 5, 2027?",
+  "2027-01-02T00:26:13+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cice7JSdv3mu4DgKVtXw5, path: /v1/messages, type: authentication_error)",
+  "2027-01-02T00:26:13+00:00  [research] Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+  "2027-01-02T00:26:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cice7JxeKfD88XNMaNZcX, path: /v1/messages, type: authentication_error)",
+  "2027-01-02T00:26:14+00:00  [research] Will \"Jumanji: Open World\" gross at least $30M on its 2nd weekend?",
+  "2027-01-02T00:26:14+00:00  [research] failed: 401 invalid x-api-key (request_id: req_011Cice7KPBjVQGRtoDLSQuw, path: /v1/messages, type: authentication_error)"
  ]
 }
